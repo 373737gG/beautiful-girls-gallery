@@ -1385,17 +1385,19 @@ if(localStorage.getItem('dg_version') !== DATA_VERSION){
 }
 let data = (()=>{
   const base = JSON.parse(JSON.stringify(DEFAULT_DATA));
-  let up = null;
-  try{ up = JSON.parse(localStorage.getItem(USER_KEY)||'null'); }catch(e){}
-  if(!up || up.v!==2){
-    // 旧全量格式（dg_data 数组）一次性迁移：提取用户改动成 diff，收藏不丢
-    try{
-      const legacy = JSON.parse(localStorage.getItem('dg_data')||'null');
-      if(Array.isArray(legacy)){ up = buildUserPatch(legacy); localStorage.setItem(USER_KEY, JSON.stringify(up)); }
-    }catch(e){}
-  }
-  localStorage.removeItem('dg_data'); // 全量缓存已废弃（迁移后为空操作）
-  return applyUserPatch(base, up);
+  try{
+    let up = null;
+    try{ up = JSON.parse(localStorage.getItem(USER_KEY)||'null'); }catch(e){}
+    if(!up || up.v!==2){
+      // 旧全量格式（dg_data 数组）一次性迁移：提取用户改动成 diff，收藏不丢
+      try{
+        const legacy = JSON.parse(localStorage.getItem('dg_data')||'null');
+        if(Array.isArray(legacy)){ up = buildUserPatch(legacy); localStorage.setItem(USER_KEY, JSON.stringify(up)); }
+      }catch(e){}
+    }
+    localStorage.removeItem('dg_data'); // 全量缓存已废弃（迁移后为空操作）
+    return applyUserPatch(base, up);
+  }catch(e){ return base; } // 兜底：任何存储异常都退回默认数据，绝不白屏
 })();
 let currentImgIdx = {};
 let starFilter = false;
@@ -1759,6 +1761,7 @@ function loadMore(){
 function resolveImg(p){
   if(!p) return '';
   if(p.startsWith('http') || p.startsWith('data:')) return p;
+  if(p.startsWith('images/')) return p; // 幂等：已带前缀（上游传了解析过的路径）直接用，杜绝 images/images/ 双前缀
   return 'images/'+p;
 }
 // 破图统一占位：替换为条纹"图片加载失败"块
@@ -1773,7 +1776,8 @@ function imgFail(el){
 function thumbURL(p){
   if(!p) return '';
   if(p.startsWith('http')||p.startsWith('data:')||/\.gif$/i.test(p)) return resolveImg(p);
-  return 'images/thumbs/'+p.replace(/\.[^.]+$/,'')+'.webp';
+  const raw=p.replace(/^images\//,''); // 幂等：输入可能是已解析路径（images/龙族/x.jpg），先剥前缀再拼 thumbs
+  return 'images/thumbs/'+raw.replace(/\.[^.]+$/,'')+'.webp';
 }
 // 缩略图加载失败 → 自动回退原图（data-full 记录原图地址），原图也挂才占位
 function thumbFail(el){
