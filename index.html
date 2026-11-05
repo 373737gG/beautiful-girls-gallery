@@ -1348,13 +1348,55 @@ const DEFAULT_DATA = [
 ];
 
 // ===== 状态 =====
-// 版本号：每次HTML更新后改一下，自动清掉浏览器旧数据
+// 版本号：每次HTML更新后改一下
 const DATA_VERSION = '20261105-v84';
+// ===== 用户数据 diff 存储（v84 起）：收藏/编辑/删除只存与 DEFAULT_DATA 的差异 =====
+// 背景：全量缓存随角色数线性膨胀，会逼近 localStorage 5MB 上限；diff 存储体积恒定小
+// 且升版本不再清掉收藏（旧版行为：升版 removeItem('dg_data') 收藏全丢）
+const USER_KEY='dg_user';
+function buildUserPatch(cur){
+  const base={}; DEFAULT_DATA.forEach(c=>base[c.id]=c);
+  const curMap={}; (cur||[]).forEach(c=>curMap[c.id]=c);
+  const diff={}, del=[], add=[];
+  for(const c of (cur||[])){
+    const b=base[c.id];
+    if(!b){ add.push(c); continue; }
+    const d={};
+    const keys=new Set([...Object.keys(b),...Object.keys(c)]);
+    for(const k of keys){
+      if(k==='id') continue;
+      if(JSON.stringify(b[k])!==JSON.stringify(c[k])) d[k]=c[k];
+    }
+    if(Object.keys(d).length) diff[c.id]=d;
+  }
+  for(const id in base) if(!curMap[id]) del.push(base[id].id);
+  return {v:2, diff, del, add};
+}
+function applyUserPatch(base, up){
+  if(!up || up.v!==2) return base;
+  (up.del||[]).forEach(id=>{ const i=base.findIndex(x=>x.id===id); if(i>=0) base.splice(i,1); });
+  (up.add||[]).forEach(c=>base.push(JSON.parse(JSON.stringify(c))));
+  const idx={}; base.forEach(c=>idx[c.id]=c);
+  for(const id in (up.diff||{})){ const c=idx[id]; if(c) Object.assign(c, up.diff[id]); }
+  return base;
+}
 if(localStorage.getItem('dg_version') !== DATA_VERSION){
-  localStorage.removeItem('dg_data');
   localStorage.setItem('dg_version', DATA_VERSION);
 }
-let data = JSON.parse(localStorage.getItem('dg_data') || 'null') || JSON.parse(JSON.stringify(DEFAULT_DATA));
+let data = (()=>{
+  const base = JSON.parse(JSON.stringify(DEFAULT_DATA));
+  let up = null;
+  try{ up = JSON.parse(localStorage.getItem(USER_KEY)||'null'); }catch(e){}
+  if(!up || up.v!==2){
+    // 旧全量格式（dg_data 数组）一次性迁移：提取用户改动成 diff，收藏不丢
+    try{
+      const legacy = JSON.parse(localStorage.getItem('dg_data')||'null');
+      if(Array.isArray(legacy)){ up = buildUserPatch(legacy); localStorage.setItem(USER_KEY, JSON.stringify(up)); }
+    }catch(e){}
+  }
+  localStorage.removeItem('dg_data'); // 全量缓存已废弃（迁移后为空操作）
+  return applyUserPatch(base, up);
+})();
 let currentImgIdx = {};
 let starFilter = false;
 let activeTag = '';
@@ -1434,8 +1476,11 @@ let collageCharView = null;
 function getRace(c){return c.race || '龙族'}
 
 function save(){
-  localStorage.setItem('dg_data', JSON.stringify(data));
-  // 服务器模式下自动同步到HTML文件
+  // 用户改动只存 diff（收藏/编辑/删除/新增），体积恒定不随角色数膨胀
+  try{
+    localStorage.setItem(USER_KEY, JSON.stringify(buildUserPatch(data)));
+  }catch(e){ console.error('用户数据保存失败:', e); }
+  // 服务器模式下自动同步到HTML文件（需要全量）
   if(isServerMode()){
     fetch('/save', {
       method: 'POST',
