@@ -1,0 +1,2956 @@
+{
+ "Alice": [
+  {
+   "id": 2,
+   "name": {
+    "full": "Faye Valentine",
+    "native": "フェイ・バレンタイン"
+   },
+   "favourites": 6767,
+   "gender": "Female",
+   "age": "23 (Physical), 77 (Actual)",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Cowboy Bebop",
+       "english": "Cowboy Bebop",
+       "native": "カウボーイビバップ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2-0Iszg6Izgt4p.png"
+   }
+  },
+  {
+   "id": 75450,
+   "name": {
+    "full": "Alice Zuberg",
+    "native": "アリス・ツーベルク"
+   },
+   "favourites": 3402,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sword Art Online",
+       "english": "Sword Art Online",
+       "native": "ソードアート・オンライン"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75450-vDO1lQup1pe7.jpg"
+   }
+  },
+  {
+   "id": 88956,
+   "name": {
+    "full": "Alice Nakiri",
+    "native": "薙切アリス"
+   },
+   "favourites": 2470,
+   "gender": "Female",
+   "age": "15",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shokugeki no Souma",
+       "english": "Food Wars!",
+       "native": "食戟のソーマ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88956-RbwleCQc741G.png"
+   }
+  },
+  {
+   "id": 135022,
+   "name": {
+    "full": "Alice Asmodeus",
+    "native": "アスモデウス・アリス"
+   },
+   "favourites": 1426,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Mairimashita! Iruma-kun",
+       "english": "Welcome to Demon School! Iruma-kun",
+       "native": "魔入りました！入間くん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b135022-AAXddLdMdNh4.png"
+   }
+  },
+  {
+   "id": 13836,
+   "name": {
+    "full": "Alice",
+    "native": "アリス"
+   },
+   "favourites": 1217,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pandora Hearts",
+       "english": "PandoraHearts",
+       "native": "パンドラハーツ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13836-a7CzqtzhMLSS.jpg"
+   }
+  },
+  {
+   "id": 132921,
+   "name": {
+    "full": "Alice Lendrott",
+    "native": "アリス・レンドロット"
+   },
+   "favourites": 1073,
+   "gender": "Female",
+   "age": "18",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shinigami Bocchan to Kuro Maid",
+       "english": "The Duke of Death and His Maid",
+       "native": "死神坊ちゃんと黒メイド"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/n132921-8hMDlO4o47MA.png"
+   }
+  },
+  {
+   "id": 382,
+   "name": {
+    "full": "Alice Carroll",
+    "native": "アリス・キャロル"
+   },
+   "favourites": 959,
+   "gender": "Female",
+   "age": "14",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "ARIA The ANIMATION",
+       "english": "ARIA The ANIMATION",
+       "native": "ARIA The ANIMATION"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b382-vEjUZDfwwsdY.png"
+   }
+  },
+  {
+   "id": 61127,
+   "name": {
+    "full": "Alice Kuonji",
+    "native": "久遠寺有珠"
+   },
+   "favourites": 742,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kitsy8",
+       "english": null,
+       "native": "Kitsy8"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b61127-LemVV2jIZFb7.jpg"
+   }
+  },
+  {
+   "id": 170214,
+   "name": {
+    "full": "Aliceliese Lou Nebulis IX",
+    "native": "アリスリーゼ・ルゥ・ネビュリス9世"
+   },
+   "favourites": 726,
+   "gender": "Female",
+   "age": "17",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kimi to Boku no Saigo no Senjo, Arui wa Sekai ga Hajimaru Seisen",
+       "english": "Our Last Crusade or the Rise of a New World",
+       "native": "キミと僕の最後の戦場、あるいは世界が始まる聖戦"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b170214-xXIkbPqBZ4u4.png"
+   }
+  },
+  {
+   "id": 155191,
+   "name": {
+    "full": "Alice Kisaragi",
+    "native": "キサラギ＝アリス"
+   },
+   "favourites": 617,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sentouin, Hakenshimasu!",
+       "english": "Combatants Will Be Dispatched!",
+       "native": "戦闘員、派遣します！"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b155191-zoVESmqPgyS6.png"
+   }
+  },
+  {
+   "id": 129005,
+   "name": {
+    "full": "Ryouhei Arisu",
+    "native": "有栖良平"
+   },
+   "favourites": 507,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Imawa no Kuni no Alice",
+       "english": "Alice in Borderland",
+       "native": "今際の国のアリス"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129005-fqVI6zVObo8z.jpg"
+   }
+  },
+  {
+   "id": 282566,
+   "name": {
+    "full": "Alice Von Ataraxia",
+    "native": "엘리스 폰 아타락시아"
+   },
+   "favourites": 362,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Na Honja Mallep Newbie",
+       "english": "I’m the Max-Level Newbie",
+       "native": "나 혼자 만렙 뉴비"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b282566-k1qoh9xKrSr9.png"
+   }
+  },
+  {
+   "id": 191858,
+   "name": {
+    "full": "Korisu Morino",
+    "native": "杜乃こりす"
+   },
+   "favourites": 262,
+   "gender": "Female",
+   "age": "9",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Mahou Shoujo ni Akogarete",
+       "english": "Gushing over Magical Girls",
+       "native": "魔法少女にあこがれて"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b191858-VcAmTDFM9lQH.png"
+   }
+  },
+  {
+   "id": 7610,
+   "name": {
+    "full": "Arisu Mizuki",
+    "native": "瑞城ありす"
+   },
+   "favourites": 225,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "serial experiments lain",
+       "english": "Serial Experiments Lain",
+       "native": "serial experiments lain"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7610-vpsZ4tS74eDf.png"
+   }
+  },
+  {
+   "id": 41924,
+   "name": {
+    "full": "Yuuko Shionji",
+    "native": "紫苑寺有子"
+   },
+   "favourites": 223,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kamisama no Memochou",
+       "english": "Heaven's Memo Pad",
+       "native": "神様のメモ帳"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b41924-wRhyD6IV8nPf.png"
+   }
+  },
+  {
+   "id": 122425,
+   "name": {
+    "full": "Ako Hatoda",
+    "native": "亜子鳩田"
+   },
+   "favourites": 191,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Mahou Shoujo Ikusei Keikaku",
+       "english": "Magical Girl Raising Project",
+       "native": "魔法少女育成計画"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122425-4LTRumTtS3jr.jpg"
+   }
+  },
+  {
+   "id": 201420,
+   "name": {
+    "full": "Alice Stardia",
+    "native": "アリス・スタルジア"
+   },
+   "favourites": 184,
+   "gender": "Female",
+   "age": "15",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Ore dake Haireru Kakushi Dungeon: Kossori Kitaete Sekai Saikyou",
+       "english": "The Hidden Dungeon Only I Can Enter",
+       "native": "俺だけ入れる隠しダンジョン　～こっそり鍛えて世界最強～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b201420-zunmk2vh5qnQ.png"
+   }
+  },
+  {
+   "id": 21420,
+   "name": {
+    "full": "Abyss no Ishi",
+    "native": "アヴィスの意志"
+   },
+   "favourites": 182,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pandora Hearts",
+       "english": "PandoraHearts",
+       "native": "パンドラハーツ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/21420.jpg"
+   }
+  },
+  {
+   "id": 50227,
+   "name": {
+    "full": "Alice Carteret",
+    "native": "アリス・カータレット"
+   },
+   "favourites": 161,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kiniro Mosaic",
+       "english": "KINMOZA!",
+       "native": "きんいろモザイク"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b50227-1rzODyLp2heb.png"
+   }
+  },
+  {
+   "id": 212119,
+   "name": {
+    "full": "Alice",
+    "native": "アリス"
+   },
+   "favourites": 157,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Bibliomania",
+       "english": null,
+       "native": "ビブリオマニア"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b212119-BjJQz1gQre22.png"
+   }
+  },
+  {
+   "id": 292758,
+   "name": {
+    "full": "Alice Tendou",
+    "native": "天童アリス"
+   },
+   "favourites": 157,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Blue Archive Anime PVs",
+       "english": null,
+       "native": "ブルーアーカイブ アニメPVs"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b292758-8TCXiGyjOZ64.png"
+   }
+  },
+  {
+   "id": 90084,
+   "name": {
+    "full": "Alice Shimada",
+    "native": "島田愛里寿"
+   },
+   "favourites": 143,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Girls und Panzer Movie",
+       "english": "Girls und Panzer der Film",
+       "native": "ガールズ&パンツァー 劇場版"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/90084-UedLz7C2e37r.jpg"
+   }
+  },
+  {
+   "id": 87279,
+   "name": {
+    "full": "Nino Arisugawa",
+    "native": "有栖川仁乃"
+   },
+   "favourites": 133,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Fukumenkei Noise",
+       "english": "Anonymous Noise",
+       "native": "覆面系ノイズ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/87279-cW25mXjY5Dbv.jpg"
+   }
+  },
+  {
+   "id": 126840,
+   "name": {
+    "full": "Nagi Arisuin",
+    "native": "有栖院凪"
+   },
+   "favourites": 98,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Rakudai Kishi no Cavalry",
+       "english": "Chivalry of a Failed Knight",
+       "native": "落第騎士の英雄譚（キャバルリィ）"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/126840-pmsaPfps6tK7.jpg"
+   }
+  },
+  {
+   "id": 25342,
+   "name": {
+    "full": "Alice Maresato",
+    "native": "希里ありす"
+   },
+   "favourites": 90,
+   "gender": "Female",
+   "age": "7",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD",
+       "english": "High School of the Dead",
+       "native": "学園黙示録HIGHSCHOOL OF THE DEAD"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b25342-yG7tXRbou7TZ.png"
+   }
+  },
+  {
+   "id": 132746,
+   "name": {
+    "full": "Alice Rondo",
+    "native": "アリス・ロンド"
+   },
+   "favourites": 86,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Tensei Shitara Slime Datta Ken",
+       "english": "That Time I Got Reincarnated as a Slime",
+       "native": "転生したらスライムだった件"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b132746-OKMKDfnGuX7c.png"
+   }
+  },
+  {
+   "id": 161265,
+   "name": {
+    "full": "Alice Swayne",
+    "native": "アリス"
+   },
+   "favourites": 79,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Mahoutsukai no Yome",
+       "english": "The Ancient Magus' Bride",
+       "native": "魔法使いの嫁"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b161265-vKqji5ON23W7.jpg"
+   }
+  },
+  {
+   "id": 5582,
+   "name": {
+    "full": "Alice Margatroid",
+    "native": "アリス・マーガトロイド"
+   },
+   "favourites": 78,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Touhou Sangetsusei: Eastern and Little Nature Deity",
+       "english": null,
+       "native": "東方三月精 Eastern and Little Nature Deity"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5582-Z90Y6CV5JFB2.png"
+   }
+  },
+  {
+   "id": 12356,
+   "name": {
+    "full": "Alice Gehabich",
+    "native": "アリス・ゲーハビッチ"
+   },
+   "favourites": 74,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Bakugan Battle Brawlers",
+       "english": "Bakugan Battle Brawlers",
+       "native": "爆丸バトルブローラーズ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12356-W7AY6jYKtEz3.png"
+   }
+  },
+  {
+   "id": 19936,
+   "name": {
+    "full": "Malice@Doll",
+    "native": null
+   },
+   "favourites": 74,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Malice@doll",
+       "english": null,
+       "native": "Malice@doll マリスドール"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19936-JQeCrVwaaBcb.png"
+   }
+  },
+  {
+   "id": 354446,
+   "name": {
+    "full": "Alice",
+    "native": "アリス"
+   },
+   "favourites": 73,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Fuguushoku [Kanteishi] ga Jitsu wa Saikyou Datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+       "english": "Even Given the Worthless “Appraiser” Class, I’m Actually the Strongest",
+       "native": "不遇職【鑑定士】が実は最強だった～奈落で鍛えた最強の【神眼】で無双する～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b354446-fRlYlSdFxFQU.png"
+   }
+  },
+  {
+   "id": 315385,
+   "name": {
+    "full": "Alicerette Draqul",
+    "native": "アリスレート・ドラクル"
+   },
+   "favourites": 69,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+       "english": "The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible",
+       "native": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315385-xCtKJhOe0670.png"
+   }
+  },
+  {
+   "id": 163254,
+   "name": {
+    "full": "Alice Kurobane",
+    "native": "黒羽アリス"
+   },
+   "favourites": 67,
+   "gender": "Female",
+   "age": "12-",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shadowverse",
+       "english": "Shadowverse",
+       "native": "シャドウバース"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b163254-3FNjQw0C8Iym.png"
+   }
+  },
+  {
+   "id": 75222,
+   "name": {
+    "full": "Alice Yotsuba",
+    "native": "四葉ありす"
+   },
+   "favourites": 63,
+   "gender": "Female",
+   "age": "14",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Dokidoki! Precure",
+       "english": "Glitter Force Doki Doki",
+       "native": "ドキドキ! プリキュア"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75222-9eVpNIaIMPjn.png"
+   }
+  },
+  {
+   "id": 140676,
+   "name": {
+    "full": "Alice Corner",
+    "native": null
+   },
+   "favourites": 54,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kenja no Mago",
+       "english": null,
+       "native": "賢者の孫"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140676-NEmRHvKkjbNJ.jpg"
+   }
+  },
+  {
+   "id": 122474,
+   "name": {
+    "full": "Alicetaria February",
+    "native": "アリステリア・フェブラリィ"
+   },
+   "favourites": 53,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Re:CREATORS",
+       "english": "Re:CREATORS",
+       "native": "Re:CREATORS"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122474-Yd7yWEneN7Y4.jpg"
+   }
+  },
+  {
+   "id": 366740,
+   "name": {
+    "full": "Alice Suzunomiya",
+    "native": "鈴ノ宮愛莉珠"
+   },
+   "favourites": 46,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Rock wa Lady no Tashinami Deshite",
+       "english": "Rock is a Lady's Modesty",
+       "native": "ロックは淑女の嗜みでして"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b366740-zDnDDoPLux5o.png"
+   }
+  },
+  {
+   "id": 372999,
+   "name": {
+    "full": "Alice",
+    "native": "アリス"
+   },
+   "favourites": 45,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "LV999 no Murabito",
+       "english": null,
+       "native": "LV999の村人"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b372999-kvavwqRZUgwd.png"
+   }
+  },
+  {
+   "id": 124619,
+   "name": {
+    "full": "Tetsuko Arisugawa",
+    "native": "有栖川徹子"
+   },
+   "favourites": 44,
+   "gender": "Female",
+   "age": "14",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Hana to Alice Satsujin Jiken",
+       "english": "The Case of Hana & Alice",
+       "native": "花とアリス 殺人事件"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b124619-DABvLxld0zxY.png"
+   }
+  },
+  {
+   "id": 153698,
+   "name": {
+    "full": "Alipheese Fateburn",
+    "native": "アリスフィーズ・フェイタルベルン"
+   },
+   "favourites": 39,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Monmusu Quest",
+       "english": "Monster Girl Quest",
+       "native": "もんむす・くえすと!"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b153698-Uh2DMxGI4D1c.png"
+   }
+  },
+  {
+   "id": 242957,
+   "name": {
+    "full": "Alice Claudia",
+    "native": "爱丽丝"
+   },
+   "favourites": 36,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shiye Mowang",
+       "english": "The Laid Off Demon King",
+       "native": "失业魔王"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b242957-6Pf1QmAfvqzu.jpg"
+   }
+  },
+  {
+   "id": 86343,
+   "name": {
+    "full": "Alis Color",
+    "native": "アリス・カラー"
+   },
+   "favourites": 35,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kamisama no Inai Nichiyoubi",
+       "english": "Sunday Without God",
+       "native": "神さまのいない日曜日"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b86343-ON7NT40WRNRh.png"
+   }
+  },
+  {
+   "id": 289816,
+   "name": {
+    "full": "Alice",
+    "native": null
+   },
+   "favourites": 34,
+   "gender": "Female",
+   "age": "4 billion +",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Yuusha Shoukan ni Makikomareta kedo, Isekai wa Heiwa deshita",
+       "english": "I Got Caught Up In a Hero Summons, but the Other World was at Peace!",
+       "native": "勇者召喚に巻き込まれたけど、異世界は平和でした"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b289816-cLRTawqd5K64.jpg"
+   }
+  },
+  {
+   "id": 356910,
+   "name": {
+    "full": "Alice Leywin",
+    "native": "アリス・レイウィン"
+   },
+   "favourites": 32,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?",
+       "english": "The Beginning After the End",
+       "native": "最強の王様、二度目の人生は 何をする?"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b356910-o4Kh56kJ2M7B.png"
+   }
+  },
+  {
+   "id": 386546,
+   "name": {
+    "full": "Alice",
+    "native": "艾莉丝"
+   },
+   "favourites": 32,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Yuanshen: Chen Jian Xing Lu",
+       "english": "Genshin Impact \"Star Odyssey\"",
+       "native": "原神 尘间星旅"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b386546-WIWmRB3Xqz1j.jpg"
+   }
+  },
+  {
+   "id": 232235,
+   "name": {
+    "full": "Alice Douglas",
+    "native": "アリス・ダグラス"
+   },
+   "favourites": 30,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sayonara Rose Garden",
+       "english": "Goodbye, My Rose Garden",
+       "native": "さよならローズガーデン"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b232235-H8Yh0w51QigB.jpg"
+   }
+  },
+  {
+   "id": 4588,
+   "name": {
+    "full": "Alice Sakaguchi",
+    "native": "坂口亜梨子"
+   },
+   "favourites": 23,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Boku no Chikyuu wo Mamotte",
+       "english": "Please Save My Earth",
+       "native": "ぼくの地球を守って"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4588-QLmHN5YdKdIf.png"
+   }
+  },
+  {
+   "id": 50307,
+   "name": {
+    "full": "Alice Fujii",
+    "native": null
+   },
+   "favourites": 22,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Arachnid",
+       "english": "Arachnid",
+       "native": "アラクニド -ARACHNID-"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b50307-oglq5L3DpDXW.png"
+   }
+  },
+  {
+   "id": 18037,
+   "name": {
+    "full": "Alice Liddell",
+    "native": "アリス・リデル"
+   },
+   "favourites": 21,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Heart no Kuni no Alice: Wonderful Wonder World",
+       "english": null,
+       "native": "劇場版ハートの国のアリス～Wonderful Wonder World～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18037-e2SAm81qUZDw.png"
+   }
+  },
+  {
+   "id": 297073,
+   "name": {
+    "full": "Alice Okanega",
+    "native": "御金賀アリス"
+   },
+   "favourites": 21,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Puniru wa Kawaii Slime",
+       "english": "Puniru is a Kawaii Slime",
+       "native": "ぷにるはかわいいスライム"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b297073-o2QxdXds9e9i.png"
+   }
+  },
+  {
+   "id": 309484,
+   "name": {
+    "full": "Alice Wonderland",
+    "native": "アリス・ワンダーランド"
+   },
+   "favourites": 21,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Level 1 dakedo Unique Skill de Saikyou desu",
+       "english": "My Unique Skill Makes Me OP even at Level 1",
+       "native": "レベル１だけどユニークスキルで最強です"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b309484-W09gI5sjQWiF.jpg"
+   }
+  },
+  {
+   "id": 24700,
+   "name": {
+    "full": "Alice",
+    "native": "アリス"
+   },
+   "favourites": 19,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Are you Alice?",
+       "english": "Are You Alice?",
+       "native": "Are you Alice?"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/24700.jpg"
+   }
+  },
+  {
+   "id": 125358,
+   "name": {
+    "full": "Airi",
+    "native": "藍璃"
+   },
+   "favourites": 19,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Alice or Alice: Siscon Niisan to Futago no Imouto",
+       "english": null,
+       "native": "ありすorありす ～シスコン兄さんと双子の妹～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/125358-C6LKHzJg1DsU.jpg"
+   }
+  },
+  {
+   "id": 663,
+   "name": {
+    "full": "Alice L. Malvin",
+    "native": "アリス・L・マルヴィン"
+   },
+   "favourites": 16,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pumpkin Scissors",
+       "english": "Pumpkin Scissors",
+       "native": "パンプキン・シザーズ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b663-H8zxwte4VxmC.png"
+   }
+  },
+  {
+   "id": 125563,
+   "name": {
+    "full": "Alice",
+    "native": "艾抒丝"
+   },
+   "favourites": 16,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shiyan Pin Jiating",
+       "english": "Frankenstein Family",
+       "native": "实验品家庭"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/125563-i90CyrmXd5iT.jpg"
+   }
+  },
+  {
+   "id": 142437,
+   "name": {
+    "full": "Alice",
+    "native": null
+   },
+   "favourites": 16,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kingdom Hearts",
+       "english": "Kingdom Hearts",
+       "native": "キングダムハーツ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b142437-8EKDF2NtBzaa.png"
+   }
+  },
+  {
+   "id": 290871,
+   "name": {
+    "full": "Alice Anotherbible",
+    "native": "アリス＝アナザーバイブル"
+   },
+   "favourites": 15,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Souyaku Toaru Majutsu no Index",
+       "english": null,
+       "native": "創約とある魔術の禁書目録"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b290871-0PABSlF2V2NC.png"
+   }
+  },
+  {
+   "id": 290960,
+   "name": {
+    "full": "Su-Jeong O",
+    "native": "오수정"
+   },
+   "favourites": 15,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Jeolchinui Modeun Geot",
+       "english": "All About My Best Friend",
+       "native": "절친의 모든 것"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b290960-xRvjFX2nlfvb.png"
+   }
+  },
+  {
+   "id": 298963,
+   "name": {
+    "full": "Alice Stilza",
+    "native": "スティルザアリス"
+   },
+   "favourites": 14,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Gachiakuta",
+       "english": "Gachiakuta",
+       "native": "ガチアクタ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b298963-BEjtNOkIM70O.jpg"
+   }
+  },
+  {
+   "id": 125357,
+   "name": {
+    "full": "Rise",
+    "native": "璃星"
+   },
+   "favourites": 13,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Alice or Alice: Siscon Niisan to Futago no Imouto",
+       "english": null,
+       "native": "ありすorありす ～シスコン兄さんと双子の妹～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/125357-Rrw35Tn2WNig.jpg"
+   }
+  },
+  {
+   "id": 42564,
+   "name": {
+    "full": "Alice Blanche",
+    "native": "アリス・ブランシュ"
+   },
+   "favourites": 12,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Ikoku Meiro no Croisée",
+       "english": "Croisée in a Foreign Labyrinth ~ The Animation",
+       "native": "異国迷路のクロワーゼ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b42564-hEKjEM2t3S9Q.png"
+   }
+  },
+  {
+   "id": 161097,
+   "name": {
+    "full": "Alice Erzan",
+    "native": "アリス・エルザーン"
+   },
+   "favourites": 12,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "3Ping Lovers!☆Ippu Nisai no Sekai e Youkoso♪ THE ANIMATION",
+       "english": null,
+       "native": "3PingLovers!☆一夫二妻の世界へようこそ♪ THE ANIMATION"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b161097-aVlRdxCRPEst.png"
+   }
+  },
+  {
+   "id": 286925,
+   "name": {
+    "full": "Ellis",
+    "native": "エリス"
+   },
+   "favourites": 12,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
+       "english": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
+       "native": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b286925-frgiXUJiq2we.jpg"
+   }
+  }
+ ],
+ "Shiina": [
+  {
+   "id": 35253,
+   "name": {
+    "full": "Mayuri Shiina",
+    "native": "椎名まゆり"
+   },
+   "favourites": 5902,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate",
+       "english": "Steins;Gate",
+       "native": "シュタインズ・ゲート"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b35253-u6QVgLLyHq2W.png"
+   }
+  },
+  {
+   "id": 61371,
+   "name": {
+    "full": "Mashiro Shiina",
+    "native": "椎名ましろ"
+   },
+   "favourites": 4516,
+   "gender": "Female",
+   "age": "17",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Sakurasou no Pet na Kanojo",
+       "english": "The Pet Girl of Sakurasou",
+       "native": "さくら荘のペットな彼女"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b61371-rhWX0wz2DDs3.jpg"
+   }
+  },
+  {
+   "id": 195602,
+   "name": {
+    "full": "Mahiru Shiina",
+    "native": "椎名真昼"
+   },
+   "favourites": 3358,
+   "gender": "Female",
+   "age": "15-16",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+       "english": "The Angel Next Door Spoils Me Rotten",
+       "native": "お隣の天使様にいつの間にか駄目人間にされていた件"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b195602-Cc0vrUDl7r15.png"
+   }
+  },
+  {
+   "id": 163518,
+   "name": {
+    "full": "Hiyori Shiina",
+    "native": "椎名ひより"
+   },
+   "favourites": 613,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+       "english": "Classroom of the Elite",
+       "native": "ようこそ実力至上主義の教室へ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b163518-xnSqZflOp9Wm.png"
+   }
+  },
+  {
+   "id": 24506,
+   "name": {
+    "full": "Eri Shiina",
+    "native": "椎名枝里"
+   },
+   "favourites": 355,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Angel Beats!",
+       "english": "Angel Beats!",
+       "native": "Angel Beats!"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/24506.jpg"
+   }
+  },
+  {
+   "id": 302091,
+   "name": {
+    "full": "Taki Shiina",
+    "native": "椎名立希"
+   },
+   "favourites": 318,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kageiro Mai",
+       "english": "Silhouette Dance",
+       "native": "影色舞"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b302091-8MGXgLOAXbwt.png"
+   }
+  },
+  {
+   "id": 127135,
+   "name": {
+    "full": "Asahi Shiina",
+    "native": "椎名旭"
+   },
+   "favourites": 272,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "High☆Speed!: Free! Starting Days",
+       "english": "High Speed! -Free! Starting Days-",
+       "native": "映画ハイ☆スピード！ -Free! Starting Days-"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b127135-I2kB4awFrcII.jpg"
+   }
+  },
+  {
+   "id": 162043,
+   "name": {
+    "full": "Cain von Silford",
+    "native": "カイン・フォン・シルフォード"
+   },
+   "favourites": 171,
+   "gender": "Male",
+   "age": "12 (anime)",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito",
+       "english": "Chronicles of an Aristocrat Reborn in Another World",
+       "native": "転生貴族の異世界冒険録 ～自重を知らない神々の使徒～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b162043-PiMQgGrRSgTt.png"
+   }
+  },
+  {
+   "id": 39755,
+   "name": {
+    "full": "Miyako Shiina",
+    "native": "椎名京"
+   },
+   "favourites": 143,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Maji de Watashi ni Koi Shinasai!",
+       "english": "Majikoi: Oh! Samurai Girls",
+       "native": "真剣で私に恋しなさい！"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/39755-MD7GWrObVY39.jpg"
+   }
+  },
+  {
+   "id": 126104,
+   "name": {
+    "full": "Kagari Shiina",
+    "native": "椎名かがり"
+   },
+   "favourites": 101,
+   "gender": "Female",
+   "age": "10 (2036); 22 (2010)",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate 0",
+       "english": "Steins;Gate 0",
+       "native": "シュタインズ・ゲート ゼロ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126104-51UIwJ3ZnbTi.png"
+   }
+  },
+  {
+   "id": 224066,
+   "name": {
+    "full": "Niki Shiina",
+    "native": "椎名ニキ"
+   },
+   "favourites": 99,
+   "gender": "Male",
+   "age": "18-19",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Ensemble Stars!! 5th Anniversary ANIMATION PV",
+       "english": null,
+       "native": "あんさんぶるスターズ！！ 5th Anniversary ANIMATION PV"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b224066-pK2zy7HRHwJP.png"
+   }
+  },
+  {
+   "id": 334709,
+   "name": {
+    "full": "Shiina Usami",
+    "native": "宇佐美椎奈"
+   },
+   "favourites": 87,
+   "gender": "Female",
+   "age": "17",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo",
+       "english": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+       "native": "君のことが大大大大大好きな100人の彼女"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b334709-dioVU50UjFDF.jpg"
+   }
+  },
+  {
+   "id": 123734,
+   "name": {
+    "full": "Chieri Shiina",
+    "native": "椎名ちえり"
+   },
+   "favourites": 75,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Baka Dakedo Chinchin Shaburu no Dake wa Jouzu na Chii-chan",
+       "english": null,
+       "native": "バカだけどチンチンしゃぶるのだけはじょうずなちーちゃん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b123734-eknIiiMhNlPy.png"
+   }
+  },
+  {
+   "id": 205428,
+   "name": {
+    "full": "Mahiru Shiina",
+    "native": "椎奈真昼"
+   },
+   "favourites": 75,
+   "gender": "Female",
+   "age": "22",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "MILGRAM",
+       "english": "MILGRAM",
+       "native": "ミルグラム"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b205428-rLY6SGPWPUbN.jpg"
+   }
+  },
+  {
+   "id": 26150,
+   "name": {
+    "full": "Mafuyu Shiina",
+    "native": "椎名 真冬"
+   },
+   "favourites": 74,
+   "gender": "Female",
+   "age": "15",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": "Student Council's Discretion",
+       "native": "生徒会の一存"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/26150.jpg"
+   }
+  },
+  {
+   "id": 298577,
+   "name": {
+    "full": "Tsumugi Shiina",
+    "native": "椎名紬"
+   },
+   "favourites": 71,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Liar Liar",
+       "english": "Liar, Liar",
+       "native": "ライアー・ライアー"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b298577-jezAgossdqto.png"
+   }
+  },
+  {
+   "id": 257572,
+   "name": {
+    "full": "Chizuru Shiina",
+    "native": "椎名千鶴"
+   },
+   "favourites": 54,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Chii-chan Kaihatsu Nikki",
+       "english": "Chii-chan Development Diary",
+       "native": "ちーちゃん開発日記"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b257572-zYfklKvzniok.jpg"
+   }
+  },
+  {
+   "id": 26032,
+   "name": {
+    "full": "Minatsu Shiina",
+    "native": "椎名 深夏"
+   },
+   "favourites": 49,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": "Student Council's Discretion",
+       "native": "生徒会の一存"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/26032.jpg"
+   }
+  },
+  {
+   "id": 189055,
+   "name": {
+    "full": "Shiina Hinami",
+    "native": "雛見秕"
+   },
+   "favourites": 42,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Yakedo Shoujo",
+       "english": null,
+       "native": "火傷少女"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b189055-PTYxoEsFre4k.png"
+   }
+  },
+  {
+   "id": 126338,
+   "name": {
+    "full": "Aki Shiina",
+    "native": "椎名亜樹"
+   },
+   "favourites": 41,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sunoharasou no Kanrinin-san",
+       "english": null,
+       "native": "すのはら荘の管理人さん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126338-MX3ChAmhCZIR.png"
+   }
+  },
+  {
+   "id": 320639,
+   "name": {
+    "full": "Kaede Shiina",
+    "native": "椎名楓"
+   },
+   "favourites": 38,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Modaete yo, Adam-kun",
+       "english": "Adam's Sweet Agony",
+       "native": "悶えてよ、アダムくん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b320639-hFyrOiuYbnqf.png"
+   }
+  },
+  {
+   "id": 176000,
+   "name": {
+    "full": "Shiina",
+    "native": "椎名"
+   },
+   "favourites": 34,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Cuprum no Hanayome",
+       "english": "The Coppersmith's Bride",
+       "native": "クプルムの花嫁"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b176000-hBhVb2AVkivf.png"
+   }
+  },
+  {
+   "id": 88622,
+   "name": {
+    "full": "Shiina",
+    "native": "椎名"
+   },
+   "favourites": 31,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Koufuku Graffiti",
+       "english": "Gourmet Girl Graffiti",
+       "native": "幸腹グラフィティ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88622-9O6DRQPbDqNe.png"
+   }
+  },
+  {
+   "id": 2599,
+   "name": {
+    "full": "Shiina Tamai",
+    "native": null
+   },
+   "favourites": 27,
+   "gender": "Female",
+   "age": "12",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Narutaru: Mukuro Naru Hoshi Tama Taru Ko",
+       "english": "Shadow Star Narutaru",
+       "native": "なるたる ～骸なる星・珠たる子～"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/2599.jpg"
+   }
+  },
+  {
+   "id": 89515,
+   "name": {
+    "full": "Anzu Shiina",
+    "native": "椎名杏子"
+   },
+   "favourites": 25,
+   "gender": "Female",
+   "age": "13",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Flying Witch",
+       "english": "Flying Witch",
+       "native": "ふらいんぐうぃっち"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b89515-Ch8nkUDTLfiC.png"
+   }
+  },
+  {
+   "id": 363806,
+   "name": {
+    "full": "Rihito Shiina",
+    "native": "椎名理人"
+   },
+   "favourites": 22,
+   "gender": "Male",
+   "age": "18",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Dameo no Shiina-senpai to Yabao no Sasaki-kun",
+       "english": null,
+       "native": "ダメ男の椎名先輩とヤバ男の佐々木くん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b363806-CbqGjrtEdU3F.png"
+   }
+  },
+  {
+   "id": 120428,
+   "name": {
+    "full": "Shiina Murakami",
+    "native": "村上椎奈"
+   },
+   "favourites": 20,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Stella no Mahou",
+       "english": "Magic of Stella",
+       "native": "ステラのまほう"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/120428-KNipiSdQnD3p.jpg"
+   }
+  },
+  {
+   "id": 6297,
+   "name": {
+    "full": "Tsubasa Shiina",
+    "native": "椎名つばさ"
+   },
+   "favourites": 17,
+   "gender": null,
+   "age": "10",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Figure 17: Tsubasa & Hikaru",
+       "english": null,
+       "native": "フィギュア17 つばさ&ヒカル"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6297-QmRDIREg5X5F.jpg"
+   }
+  },
+  {
+   "id": 131731,
+   "name": {
+    "full": "Matsuri Shiina",
+    "native": "椎名茉莉"
+   },
+   "favourites": 17,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sunoharasou no Kanrinin-san",
+       "english": null,
+       "native": "すのはら荘の管理人さん"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/n131731-DYcxQpOmRbla.png"
+   }
+  },
+  {
+   "id": 487,
+   "name": {
+    "full": "Yuya Shiina",
+    "native": "椎名ゆや"
+   },
+   "favourites": 14,
+   "gender": "Female",
+   "age": "16",
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "SAMURAI DEEPER KYO",
+       "english": "SAMURAI DEEPER KYO",
+       "native": "SAMURAI DEEPER KYO"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/487.jpg"
+   }
+  },
+  {
+   "id": 140634,
+   "name": {
+    "full": "Shiina Chuujou",
+    "native": "中条椎菜"
+   },
+   "favourites": 14,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Amagi Brilliant Park",
+       "english": "Amagi Brilliant Park",
+       "native": "甘城ブリリアントパーク"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140634-cv9zWagjkav7.jpg"
+   }
+  },
+  {
+   "id": 155540,
+   "name": {
+    "full": "Mari Shiina",
+    "native": "椎名茉莉"
+   },
+   "favourites": 14,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Renai Boukun",
+       "english": "Love Tyrant",
+       "native": "恋愛暴君"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b155540-bBxb7lRECoth.png"
+   }
+  },
+  {
+   "id": 13758,
+   "name": {
+    "full": "Mitsuki Shiina",
+    "native": "椎名観月"
+   },
+   "favourites": 13,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Akane-iro ni Somaru Saka",
+       "english": "The Hill Dyed Rose Madder",
+       "native": "あかね色に染まる坂"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/13758.jpg"
+   }
+  },
+  {
+   "id": 30854,
+   "name": {
+    "full": "Shiina",
+    "native": "椎名"
+   },
+   "favourites": 13,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Oumagadoki Doubutsuen",
+       "english": null,
+       "native": "逢魔ヶ刻動物園"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b30854-5zWAjnM9fkH9.png"
+   }
+  },
+  {
+   "id": 169017,
+   "name": {
+    "full": "Kokomi  Shiina",
+    "native": "椎名心実"
+   },
+   "favourites": 12,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Girlfriend (Kari)",
+       "english": "Girl Friend BETA",
+       "native": "ガールフレンド(仮)"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b169017-xw9eXs4LTSAI.png"
+   }
+  },
+  {
+   "id": 472,
+   "name": {
+    "full": "Hikaru Shiina",
+    "native": "椎名ヒカル"
+   },
+   "favourites": 11,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Figure 17: Tsubasa & Hikaru",
+       "english": null,
+       "native": "フィギュア17 つばさ&ヒカル"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b472-NeRjJZFjYBQW.jpg"
+   }
+  },
+  {
+   "id": 12769,
+   "name": {
+    "full": "Shiina",
+    "native": "椎菜"
+   },
+   "favourites": 10,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Sekirei",
+       "english": null,
+       "native": "セキレイ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/12769.jpg"
+   }
+  },
+  {
+   "id": 14420,
+   "name": {
+    "full": "Shiina Amamiya",
+    "native": "天宮椎菜"
+   },
+   "favourites": 10,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Nogizaka Haruka no Himitsu",
+       "english": "Haruka Nogizaka's Secret",
+       "native": "乃木坂春香の秘密"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/14420.jpg"
+   }
+  },
+  {
+   "id": 121887,
+   "name": {
+    "full": "Kuroko Shiina",
+    "native": "椎名黒子"
+   },
+   "favourites": 10,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Aho-Girl",
+       "english": "Aho-Girl: Clueless Girl",
+       "native": "アホガール"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/121887-W5V2QrNfkgVj.png"
+   }
+  },
+  {
+   "id": 24575,
+   "name": {
+    "full": "Lithia Po Chiina",
+    "native": "リチア・ポ・チーナ"
+   },
+   "favourites": 9,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Isekai no Seikishi Monogatari",
+       "english": "Tenchi Muyo! War on Geminar",
+       "native": "異世界の聖機師物語"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/24575.jpg"
+   }
+  },
+  {
+   "id": 37107,
+   "name": {
+    "full": "Shiina Kamijou",
+    "native": "上条詩菜"
+   },
+   "favourites": 9,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Toaru Majutsu no Index",
+       "english": "A Certain Magical Index",
+       "native": "とある魔術の禁書目録"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/n37107-TJNtzOmPLNi3.jpg"
+   }
+  },
+  {
+   "id": 78123,
+   "name": {
+    "full": "Noriko Shiina",
+    "native": "椎名法子"
+   },
+   "favourites": 9,
+   "gender": "Female",
+   "age": "13",
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "iDOLM@STER Cinderella Girls Shuffle!!",
+       "english": null,
+       "native": "ぴよでれら"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b78123-ItphiNOaNHCT.png"
+   }
+  },
+  {
+   "id": 255325,
+   "name": {
+    "full": "Miho Shiina",
+    "native": "椎名美帆"
+   },
+   "favourites": 9,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Usotsuki Satsuki wa Shi ga Mieru",
+       "english": null,
+       "native": "ウソツキ皐月は死が視える"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b255325-D6mAWqlTPLRC.png"
+   }
+  },
+  {
+   "id": 78589,
+   "name": {
+    "full": "Shinya Shiina",
+    "native": "秕 シンヤ"
+   },
+   "favourites": 8,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Abnormal-kei Joshi",
+       "english": null,
+       "native": "危ノーマル系女子"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b78589-5Xo1YRUZR9Vo.png"
+   }
+  },
+  {
+   "id": 157160,
+   "name": {
+    "full": "Yuki Shiina",
+    "native": "椎名由希"
+   },
+   "favourites": 8,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Hello, Hello and Hello",
+       "english": null,
+       "native": "Hello,Hello and Hello"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b157160-KvzNErSEsrOJ.png"
+   }
+  },
+  {
+   "id": 206618,
+   "name": {
+    "full": "Shiina Yonokawa",
+    "native": "夜之川しいな"
+   },
+   "favourites": 8,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kawaii Shounen wa Suki desu ka?",
+       "english": null,
+       "native": "かわいい少年は好きですか？"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b206618-PO7cGeV5IGsk.jpg"
+   }
+  },
+  {
+   "id": 221856,
+   "name": {
+    "full": "Yuika Shiina",
+    "native": "椎名唯華"
+   },
+   "favourites": 8,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Chocosanji",
+       "english": "Snack Time!",
+       "native": "ちょこさんじ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b221856-t4wCtanpIsaa.png"
+   }
+  },
+  {
+   "id": 122418,
+   "name": {
+    "full": "Kokoro Shiina",
+    "native": "椎名心"
+   },
+   "favourites": 6,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Hajimete no Gal",
+       "english": "My First Girlfriend is a Gal",
+       "native": "はじめてのギャル"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/122418-vxs6NH4SUnkt.jpg"
+   }
+  },
+  {
+   "id": 187550,
+   "name": {
+    "full": "Shiina  Alisa",
+    "native": "椎名ありさ"
+   },
+   "favourites": 5,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kengan Omega",
+       "english": "Kengan Omega",
+       "native": "ケンガンオメガ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b187550-n6Dt83XLYZbe.png"
+   }
+  },
+  {
+   "id": 192103,
+   "name": {
+    "full": "Ren Shiina",
+    "native": "椎名連"
+   },
+   "favourites": 5,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Blue Hearts",
+       "english": "Blue Hearts",
+       "native": "ブルー・ハーツ"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b192103-J7lABXJhTYbr.png"
+   }
+  },
+  {
+   "id": 281455,
+   "name": {
+    "full": "Muzuka Shiina",
+    "native": "椎名むずか"
+   },
+   "favourites": 5,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Komi-san wa, Komyushou desu.",
+       "english": "Komi Can't Communicate",
+       "native": "古見さんは、コミュ症です。"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b281455-z2VrHeK1b5iB.png"
+   }
+  },
+  {
+   "id": 42279,
+   "name": {
+    "full": "Nami Shiina",
+    "native": "椎名 なみ"
+   },
+   "favourites": 4,
+   "gender": null,
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Iczer-Girl Iczelion",
+       "english": "Iczelion",
+       "native": "戦-少女[イクサーガール]イクセリオン"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/42279.jpg"
+   }
+  },
+  {
+   "id": 17114,
+   "name": {
+    "full": "Tsubasa Shiina",
+    "native": "椎名翼"
+   },
+   "favourites": 3,
+   "gender": "Male",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Whistle!",
+       "english": null,
+       "native": "ホイッスル！"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/17114.jpg"
+   }
+  },
+  {
+   "id": 208789,
+   "name": {
+    "full": "Akane Shiina",
+    "native": "椎名茜"
+   },
+   "favourites": 3,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "High☆Speed!: Free! Starting Days",
+       "english": "High Speed! -Free! Starting Days-",
+       "native": "映画ハイ☆スピード！ -Free! Starting Days-"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/b208789-hJ9OeMsTuCsf.png"
+   }
+  },
+  {
+   "id": 995,
+   "name": {
+    "full": "Sakurako Shiina",
+    "native": "椎名桜子"
+   },
+   "favourites": 2,
+   "gender": "Female",
+   "age": null,
+   "media": {
+    "nodes": [
+     {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Mahou Sensei Negima!",
+       "english": "Negima!",
+       "native": "魔法先生 ネギま！"
+      }
+     }
+    ]
+   },
+   "image": {
+    "large": "https://s4.anilist.co/file/anilistcdn/character/large/995.jpg"
+   }
+  }
+ ]
+}

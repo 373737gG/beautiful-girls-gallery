@@ -1,0 +1,2291 @@
+{
+ "75450": {
+  "id": 75450,
+  "name": {
+   "full": "Alice Zuberg",
+   "native": "アリス・ツーベルク"
+  },
+  "favourites": 3402,
+  "gender": "Female",
+  "age": null,
+  "description": "The heroine of Sword Art Online's fourth story arc, Alicization. She is a childhood friend of [Kirito](https://anilist.co/character/36765/Kirigaya-Kazuto) and [Eugeo](https://anilist.co/character/70899/Eugeo). 11 years ago, she broke a taboo in the Taboo Index by entering the Dark Territory by accident, and was later captured by an Integrity Knight of the Axiom Church, the entity that rules the Human World. ~!She later returned as \"Alice Synthesis Thirty\", devoid of memories before her capture, to arrest Kirito and Eugeo, both who have violated a taboo.!~\n\n~!She is the very first bottom-up AI developed in the real world, created by RATH, and also the object of interest of the American military.!~",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75450-vDO1lQup1pe7.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sword Art Online",
+       "english": "Sword Art Online",
+       "native": "ソードアート・オンライン"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sword Art Online: Project Alicization",
+       "english": "Sword Art Online: Project Alicization",
+       "native": "ソードアート・オンライン プロジェクト・アリシゼーション"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ai Kayano"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Sword Art Online: Alicization",
+       "english": "Sword Art Online: Alicization",
+       "native": "ソードアート・オンライン アリシゼーション"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "88956": {
+  "id": 88956,
+  "name": {
+   "full": "Alice Nakiri",
+   "native": "薙切アリス"
+  },
+  "favourites": 2470,
+  "gender": "Female",
+  "age": "15",
+  "description": "Alice Nakiri is a 92nd Tōtsuki Generation student and [Erina Nakiri](https://anilist.co/character/75284/Nakiri-Erina)'s cousin, whose cooking style is specialized in Molecular Gastronomy. \n\nUnlike her cousin though, Alice is much more friendly and cheery. She even will talk to her rivals casually, sometimes merely to poke fun at them, something she inherited from her mother. She is also a modern girl, eager to talk about love and gossip, even with the incredibly socially dense Erina. She is also very cunning, able to manipulate Erina using reverse psychology to keep her at a local public pool despite the latter's initial disgust at the location. She is quite bossy with [Ryō](https://anilist.co/character/88972/Kurokiba-Ryou), usually ordering him to do nearly everything for her. She tends to overreact when she is unhappy, throwing fits or snapping back at people. However, most of these are temporary and she will quickly return to normal in a few minutes.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88956-RbwleCQc741G.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Chinatsu Akasaki"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shokugeki no Souma",
+       "english": "Food Wars!",
+       "native": "食戟のソーマ"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Chinatsu Akasaki"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shokugeki no Souma: Ni no Sara",
+       "english": "Food Wars! The Second Plate",
+       "native": "食戟のソーマ 弍ノ皿"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Chinatsu Akasaki"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shokugeki no Souma OVA",
+       "english": "Food Wars! Shokugeki no Soma OVA",
+       "native": "食戟のソーマ OVA"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "132921": {
+  "id": 132921,
+  "name": {
+   "full": "Alice Lendrott",
+   "native": "アリス・レンドロット"
+  },
+  "favourites": 1073,
+  "gender": "Female",
+  "age": "18",
+  "description": "Alice is a maid who assists the protagonist of the story, [Duke](https://anilist.co/character/132920/Bocchan), with his daily life. She is responsible for maintaining Duke's mansion and helping him with his day-to-day functions along with the family butler, [Rob](https://anilist.co/character/132924/Rob).",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/n132921-8hMDlO4o47MA.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shinigami Bocchan to Kuro Maid",
+       "english": "The Duke of Death and His Maid",
+       "native": "死神坊ちゃんと黒メイド"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayumi Mano"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shinigami Bocchan to Kuro Maid",
+       "english": "The Duke of Death and His Maid",
+       "native": "死神坊ちゃんと黒メイド"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayumi Mano"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shinigami Bocchan to Kuro Maid 2nd Season",
+       "english": "The Duke of Death and His Maid Season 2",
+       "native": "死神坊ちゃんと黒メイド 第2期"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "382": {
+  "id": 382,
+  "name": {
+   "full": "Alice Carroll",
+   "native": "アリス・キャロル"
+  },
+  "favourites": 959,
+  "gender": "Female",
+  "age": "14",
+  "description": "__Height:__ 145 cm \n\nA girl introduced in volume 3, Alice is a trainee for Orange Planet, a company who currently holds the first place in the water guide business. She first appears as a very standoffish, snotty young girl; however, exposure to [Akari](https://anilist.co/character/378/Mizunashi-Akari)'s mood begins to lighten her up as the series progresses. This does not stop her from telling the other girls to be quiet when they argue, however.  \n\nShe is just a trainee when Akari and [Aika](https://anilist.co/character/380/Granzchesta-S-Aika) are apprentices, but is already showing a talent for rowing that might surpass both of them (in fact, this is the reason why she was scouted by Orange Planet despite her age). Despite this (and the fact that Akari and Aika are from rival businesses), she often joins the two in joint practice sessions, and she sincerely enjoys their company.\n\nAlice speaks in a very deadpan manner, and tends to use the word dekkai (でっかい - meaning \"huge\") often in the course of speaking. Aika also commonly addresses her as \"Kohai-chan\" (後輩ちゃん - or \"junior\" said in a friendly manner).",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b382-vEjUZDfwwsdY.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ryou Hirohashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "ARIA The ANIMATION",
+       "english": "ARIA The ANIMATION",
+       "native": "ARIA The ANIMATION"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ryou Hirohashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "ARIA The NATURAL",
+       "english": "ARIA The NATURAL",
+       "native": "ARIA The NATURAL"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ryou Hirohashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "ARIA The OVA: ARIETTA",
+       "english": "ARIA The OVA ~ARIETTA~",
+       "native": "ARIA The OVA ~ARIETTA~"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "155191": {
+  "id": 155191,
+  "name": {
+   "full": "Alice Kisaragi",
+   "native": "キサラギ＝アリス"
+  },
+  "favourites": 617,
+  "gender": "Female",
+  "age": null,
+  "description": "A high-spec android developed with the latest technology the Kisaragi Corporation has to offer. Her internal reactor will melt down and self-destruct if exposed to excessive levels of violence.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b155191-zoVESmqPgyS6.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sentouin, Hakenshimasu!",
+       "english": "Combatants Will Be Dispatched!",
+       "native": "戦闘員、派遣します！"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Sentouin, Hakenshimasu!",
+       "english": "Combatants Will Be Dispatched!",
+       "native": "戦闘員、派遣します！"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Miyu Tomita"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Sentouin, Hakenshimasu!",
+       "english": "Combatants Will Be Dispatched!",
+       "native": "戦闘員、派遣します！"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "50227": {
+  "id": 50227,
+  "name": {
+   "full": "Alice Carteret",
+   "native": "アリス・カータレット"
+  },
+  "favourites": 161,
+  "gender": "Female",
+  "age": "16",
+  "description": "An English girl who transfers into Shinobu's school and stays at her house. She loves Japanese culture.  Alice is a cute petit girl who is fluent in both English and Japanese (though it is mentioned that during Shinobu's homestay in England, the both of them communicated with each other only using the words, \"thank you\" and \"konnichiwa\").  Alice is very close to Shinobu and often tries to catch her attention, even to the point where she would try to one-up herself from Karasuma-sensei so Shinobu could see that Alice's English is better than Karasuma's.  Alice is one of the most level headed people in the group, though she often finds herself embarrassed or in strange situations whenever she tries to win over Shinobu's attention.  Alice has shown slight jealousy towards Karen and even Karasuma-sensei because Karen often pushes herself onto Shinobu and Shinobu admires Karasuma-sensei.  Nevertheless, Alice's more negative feelings are often used in a joking manner within the series rather than a spiteful one.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b50227-1rzODyLp2heb.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Manami Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kiniro Mosaic",
+       "english": "KINMOZA!",
+       "native": "きんいろモザイク"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Manami Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Hello!! Kiniro Mosaic",
+       "english": "Hello!! KINMOZA!",
+       "native": "ハロー!!きんいろモザイク"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Manami Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kiniro Mosaic: Pretty Days",
+       "english": "KINMOZA! Pretty Days",
+       "native": "きんいろモザイク Pretty Days"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "7610": {
+  "id": 7610,
+  "name": {
+   "full": "Arisu Mizuki",
+   "native": "瑞城ありす"
+  },
+  "favourites": 225,
+  "gender": "Female",
+  "age": null,
+  "description": "Lain&#039;s classmate and her only true friend throughout the series, Alice is a devoted confident and has a simple, sincere personality. She is the first to attempt to help Lain socialize by taking her to a nightclub, and from this point always tries to protect and take care of her. Alice is introduced as the shyest part of a junior high school trio, but her character development shows a fearless dedication to her friends.\n\nAlice's name, along with her friends Juri and Reika, were taken by [Chiaki Konaka](https://anilist.co/staff/101160/) from his previous work, [*Alice in Cyberland*](https://anilist.co/anime/5330/). Both characters also share the same voice actress by request.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7610-vpsZ4tS74eDf.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Youko Asada"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "serial experiments lain",
+       "english": "Serial Experiments Lain",
+       "native": "serial experiments lain"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "201420": {
+  "id": 201420,
+  "name": {
+   "full": "Alice Stardia",
+   "native": "アリス・スタルジア"
+  },
+  "favourites": 184,
+  "gender": "Female",
+  "age": "15",
+  "description": "__Race:__ Human\n\nDespite being [Noir](https://anilist.co/character/187865/Stardia-Noir)'s younger sister, she's very possessive and protective of him, and although Alice is very popular with the opposite sex, she is only interested in Noir and has a Brother Complex.\n\n",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b201420-zunmk2vh5qnQ.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Ore dake Haireru Kakushi Dungeon: Kossori Kitaete Sekai Saikyou",
+       "english": "The Hidden Dungeon Only I Can Enter",
+       "native": "俺だけ入れる隠しダンジョン　～こっそり鍛えて世界最強～"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Ore dake Haireru Kakushi Dungeon: Kossori Kitaete Sekai Saikyou",
+       "english": "The Hidden Dungeon Only I Can Enter",
+       "native": "俺だけ入れる隠しダンジョン　～こっそり鍛えて世界最強～"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yuki Nagano"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Ore dake Haireru Kakushi Dungeon",
+       "english": "The Hidden Dungeon Only I Can Enter",
+       "native": "俺だけ入れる隠しダンジョン"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "25342": {
+  "id": 25342,
+  "name": {
+   "full": "Alice Maresato",
+   "native": "希里ありす"
+  },
+  "favourites": 90,
+  "gender": "Female",
+  "age": "7",
+  "description": "Only 7 years old she was saved from being attacked by several undead by Takashi after her father was killed by members of a household who wouldn't allow them safety. Innocent and passive, Alice is the only member of the group that maintains a cheerful attitude despite all their troubles and the loss of her parents. Looking up to everyone in the group as a bigger brother and sister, she is unwilling to leave them even if it's for her own safety.  Alice is often seen playing around with a small dog named Zeke whom they had picked up while saving Alice, and Kohta who she has grown fairly attached too. Presiding over her as a mother figure is Saya whom she has also grown attached too. Later in the series, Alice often aids Kouta by handing him magazines for his firearm while the group is under attack. \n\n (Source: Wikipedia)",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b25342-yG7tXRbou7TZ.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayana Taketatsu"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD",
+       "english": "High School of the Dead",
+       "native": "学園黙示録HIGHSCHOOL OF THE DEAD"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayana Taketatsu"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD - Drifters of the Dead",
+       "english": "High School of the Dead: Drifters of the Dead",
+       "native": "学園黙示録HIGHSCHOOL OF THE DEAD ドリフターズ・オブ・ザ・デッド"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD",
+       "english": "Highschool of the Dead",
+       "native": "学園黙示録 HIGHSCHOOL OF THE DEAD"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "75222": {
+  "id": 75222,
+  "name": {
+   "full": "Alice Yotsuba",
+   "native": "四葉ありす"
+  },
+  "favourites": 63,
+  "gender": "Female",
+  "age": "14",
+  "description": "Alice is the mistress and heiress of Yotsuba Enterprises, an extremely successful business conglomerate. She is gentle and quiet, has a somewhat bubbly manner and is always calm. Due to her upbringing, she is a girl of many talents, however she sometimes says or does things which deviate from popular sentiment, shocking her friends. Despite her quiet nature, her anger is something to be wary of\n\nCure Rosetta is Alice's Pretty Cure alter ego. She represents warmth.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75222-9eVpNIaIMPjn.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mai Fuchigami"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Dokidoki! Precure",
+       "english": "Glitter Force Doki Doki",
+       "native": "ドキドキ! プリキュア"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mai Fuchigami"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Dokidoki! Precure: Mana Kekkon!!? Mirai ni Tsunagu Kibou no Dress",
+       "english": null,
+       "native": "ドキドキ! プリキュア マナ結婚!!? 未来につなぐ希望のドレス"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mai Fuchigami"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Precure All Stars New Stage 3: Eien no Tomodachi",
+       "english": null,
+       "native": "プリキュアオールスターズNewStage3 永遠のともだち"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "12356": {
+  "id": 12356,
+  "name": {
+   "full": "Alice Gehabich",
+   "native": "アリス・ゲーハビッチ"
+  },
+  "favourites": 74,
+  "gender": "Female",
+  "age": null,
+  "description": "Attribute user: Unknown \nGuardian Bakugan: Unknown ~! (Alpha Hydranoid)!~\nShe is vital to the team, and as the oldest, she has a deep knowledge of battle techniques. She is also the granddaughter of the man named Dr. Michael Gehabich. Alice Gehabich is one of the main characters in the anime Bakugan Battle Brawlers. She along with Shun will probally be the only main adult brawlers in Mechtanium Surge.     Alice was born and raised in Moscow, Russia. She used to live alone in a small house until her grandfather came for her. She went back to living there when he disappeared. ~!She also has an aunt and uncle whom she lived with during her period of hiding from the Brawlers. !~ It is presumed her parents have died so she is home educated by her grandfather due to no schools accessible near her house area. She is closest to Runo and frequently worries about Dan and Shun. She can be quite gullible due to her being over trusting of others, ~!shown when she was tricked by Lync.!~ Alice is a natural beauty, but she is not as concerned about her appearance as Julie. Alice is very polite, often doing errands for others, and rarely chooses to bother others with her problems unless they ask her or it is of the upmost importance to the task at hand for them.     She has always been afraid to play Bakugan, although she knows all the rules, it might be because she always underestimates herself and because she is afraid of losing, which sometimes makes her feel useless. Instead, Alice just gives advice and strategy to the other members of the group. She is pretty good with strategy and knows which abilities and Bakugan to use at a certain time. While some find this to be a nuisance, her advice has actually helped the Brawlers a great deal. ~!Although she plays now, she still struggles with her past history and in both of her losses these feelings somehow contributed to the battle. It is shown that she had grown a little more confident after her battle with Shadow.!~ Alice is seen as one of the most mature of in the group, the other being Shun, considering they both are the oldest. She hates causing trouble for her friends, and also dislikes it when Dan and Runo fight, because she wants the group to stay together. She can &quot;read&quot; the others&#039; emotions, as shown in episode 28, when she was able to sense that something is wrong with Shun and after he said &quot;No, nothing.&quot;, she insisted him to tell them because she knew that he was lying. She seems to like Shun in the first series but it was never proven though. She was one of the people who were suspected to be a spy for Masquerade along with Joe and Shun, but she was able to clear her name by helping Runo and Dan in a battle. \n~! Later, when Julie apologized to Shun about mistaking his grandfather for Hal-G and Dan blamed him about not telling them that he was in town, Alice was the first one to defend Shun.!~\n~! She is ranked number 2. The only problem is that she doesn&#039;t like fighting. Alice&#039;s Guardian Bakugan is Alpha Hydranoid. She is also known to have fought Klaus with his Bakugan such as a Ventus Bee Striker, Subterra Mantris, and Darkus Centipoid (which she was afraid to use). Michael Gehabich&#039;s lab in Russia has been the suspect of being uneasy of the group&#039;s Guardian Bakugan. In the lab, they learned through a video recording that he has been working with cross-dimension research to Vestroia. They also saw another video where they learned, much to their shock, that Michael transformed into a monster, Hal-G. With this, Alice became extremely worried about her grandfather, and hoped to save him. She was very happy when her grandfather was freed from Naga&#039;s control.!~",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12356-W7AY6jYKtEz3.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mamiko Noto"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Bakugan Battle Brawlers",
+       "english": "Bakugan Battle Brawlers",
+       "native": "爆丸バトルブローラーズ"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mamiko Noto"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Bakugan Battle Brawlers: New Vestroia",
+       "english": "Bakugan: New Vestroia",
+       "native": "爆丸バトルブローラーズ  New Vestroia"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "663": {
+  "id": 663,
+  "name": {
+   "full": "Alice L. Malvin",
+   "native": "アリス・L・マルヴィン"
+  },
+  "favourites": 16,
+  "gender": null,
+  "age": null,
+  "description": "The main female protagonist. Second in command and field leader of the Pumpkin Scissors. An inexperienced soldier of noble origin who graduated in the academy just before the ceasefire (the ceasefire was announced literally in the middle of the graduation ceremony for the class of officers she was in at military academy); Alice&#039;s hot-tempered and reckless demeanor tends to sometimes put her and her subordinates in danger. She has a strong sense of duty and justice and tries to live up to her family&#039;s military traditions, contrary to her father and sisters&#039; belief that she must assume a more feminine behavior. While she is the current heir to her family, she will likely lose this position once her younger brother comes of age.        Contrary to her subordinates who always engage in combat with firearms, Alice&#039;s weapon of choice is a short-sword with her family crest engraved on it, but in some occasions she shows her true skills in battle when brandishing her special weapon, a long double-bladed cavalry sword called Mahne. Another curious trait of hers is that sometimes she feels chills on her neck when something very good or very bad is about to happen. Alice is engaged to another noble, Lionel Taylor, who apparently supports her ideals. However, there are apparently are some feelings between her and Randel Oland as hinted throughout the series, particularly in episode 22.   -wikipedia     ~!One more special things about her is that she is left-handed but trained to use right hand for all routine things and left only than it comes to serious fighting.  She decide so to trick her opponents as explained in last eps. of the series. !~",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b663-H8zxwte4VxmC.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Shizuka Itou"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pumpkin Scissors",
+       "english": "Pumpkin Scissors",
+       "native": "パンプキン・シザーズ"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Pumpkin Scissors",
+       "english": "Pumpkin Scissors",
+       "native": "パンプキン シザーズ"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "18037": {
+  "id": 18037,
+  "name": {
+   "full": "Alice Liddell",
+   "native": "アリス・リデル"
+  },
+  "favourites": 21,
+  "gender": "Female",
+  "age": null,
+  "description": "Alice finds herself very plain, and constantly compares herself to her sister.\n\nOne day Alice falls asleep while waiting for her sister to get a card game. She is later awoken, and sees a white rabbit dressed in coat, and vest with a chain watch. Alice refuses to follow the rabbit muttering to herself that this is a dream, and attempts to go back to sleep. The rabbit gets annoyed and turns into a human, and carries Alice off. They both fall into a black hole and land in Wonderland. Now Alice's adventure begins with characters like no others. Mafia, royalty, clock makers, and crazy hoodlums, who all fall for her. Follow her adventure as she attempts to leave this dream and go back to reality, or will she fall in love this world?\n\nAlice reacts to everything a little bit more realistically than the original Alice, questioning her surroundings, however she is still dreamy and absent minded. Many of the other characters note that Alice unintentionally leads them on. Her views on life in general have made her a valuable part of wonderland life. The inhabitants fall in love with her because she values life, not like the people who live there. She often considers returning home, but is dissuaded by painful memories of her sisters Edith and Lorina that are induced by Nightmare. She chooses to reside in the neutral Clock Tower with Julius Monrey.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18037-e2SAm81qUZDw.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Rie Kugimiya"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Heart no Kuni no Alice: Wonderful Wonder World",
+       "english": null,
+       "native": "劇場版ハートの国のアリス～Wonderful Wonder World～"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Heart no Kuni no Alice: Wonderful Wonder World",
+       "english": "Alice in the Country of Hearts",
+       "native": "ハートの国のアリス～Wonderful Wonder World～"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Clover no Kuni no Alice: Bloody Twins",
+       "english": "Alice in the Country of Clover: Bloody Twins",
+       "native": "クローバーの国のアリス~ブラッディ・ツインズ~"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "161265": {
+  "id": 161265,
+  "name": {
+   "full": "Alice Swayne",
+   "native": "アリス"
+  },
+  "favourites": 79,
+  "gender": null,
+  "age": null,
+  "description": "Sorcerer and Renfred's apprentice.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b161265-vKqji5ON23W7.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Mahoutsukai no Yome",
+       "english": "The Ancient Magus' Bride",
+       "native": "魔法使いの嫁"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Mutsumi Tamura"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Mahoutsukai no Yome",
+       "english": "The Ancient Magus' Bride",
+       "native": "魔法使いの嫁"
+      }
+     }
+    },
+    {
+     "characterRole": "BACKGROUND",
+     "voiceActors": [],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Mahoyome",
+       "english": null,
+       "native": "まほよめ"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "140676": {
+  "id": 140676,
+  "name": {
+   "full": "Alice Corner",
+   "native": null
+  },
+  "favourites": 54,
+  "gender": null,
+  "age": null,
+  "description": null,
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140676-NEmRHvKkjbNJ.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kenja no Mago",
+       "english": null,
+       "native": "賢者の孫"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kenja no Mago",
+       "english": null,
+       "native": "賢者の孫"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Miyu Kubota"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kenja no Mago",
+       "english": "Wise Man’s Grandchild",
+       "native": "賢者の孫"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "309484": {
+  "id": 309484,
+  "name": {
+   "full": "Alice Wonderland",
+   "native": "アリス・ワンダーランド"
+  },
+  "favourites": 21,
+  "gender": "Female",
+  "age": null,
+  "description": null,
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b309484-W09gI5sjQWiF.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Level 1 dakedo Unique Skill de Saikyou desu",
+       "english": "My Unique Skill Makes Me OP even at Level 1",
+       "native": "レベル１だけどユニークスキルで最強です"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Level 1 dakedo Unique Skill de Saikyou desu",
+       "english": "My Unique Skill Makes Me OP even at Level 1",
+       "native": "レベル1だけどユニークスキルで最強です"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kanon Takao"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Level 1 dakedo Unique Skill de Saikyou desu",
+       "english": "My Unique Skill Makes Me OP even at Level 1",
+       "native": "レベル1だけどユニークスキルで最強です"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "315385": {
+  "id": 315385,
+  "name": {
+   "full": "Alicerette Draqul",
+   "native": "アリスレート・ドラクル"
+  },
+  "favourites": 69,
+  "gender": "Female",
+  "age": null,
+  "description": "A pure-blooded vampire girl. Nicknamed the \"The Demon Child of Devastation\", she is the continent's strongest super-genius offensive magician. Rick has been killed numerous times during training while she innocently toys around, unleashing tremendous offensive magic that carves into mountains and the earth. She is a glutton, which is difficult to believe given her appearance.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315385-xCtKJhOe0670.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+       "english": "The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible",
+       "native": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+       "english": null,
+       "native": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Misaki Kuno"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru.",
+       "english": "The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible",
+       "native": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "163254": {
+  "id": 163254,
+  "name": {
+   "full": "Alice Kurobane",
+   "native": "黒羽アリス"
+  },
+  "favourites": 67,
+  "gender": "Female",
+  "age": "12-",
+  "description": "A hugely popular idol at the peak of her fame and a user of the Necromancer class. \n\nShe is somewhat weary of her own \"special\" status. Although she usually keeps it a secret, she actually likes scary things, such as ghosts. \n\nHer mother serves as her manager, but their relationship does not appear to be good; she is dissatisfied with things like having her mother listed simply as \"Manager\" in her smartphone contacts and being unable to use the cards she wants to play due to her mother's orders.\n\n",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b163254-3FNjQw0C8Iym.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yui Ogura"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shadowverse",
+       "english": "Shadowverse",
+       "native": "シャドウバース"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yui Ogura"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shadowverse Flame",
+       "english": "Shadowverse Flame",
+       "native": "シャドウバースF（フレイム）"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yui Ogura"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Shadowverse Flame: Seven Shadows-hen",
+       "english": "Shadowverse Flame: Seven Shadows Arc",
+       "native": "シャドウバースF セブンシャドウズ編"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "86343": {
+  "id": 86343,
+  "name": {
+   "full": "Alis Color",
+   "native": "アリス・カラー"
+  },
+  "favourites": 35,
+  "gender": null,
+  "age": null,
+  "description": null,
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b86343-ON7NT40WRNRh.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kouki Uchiyama"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kamisama no Inai Nichiyoubi",
+       "english": "Sunday Without God",
+       "native": "神さまのいない日曜日"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kouki Uchiyama"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kamisama no Inai Nichiyoubi: Kioku",
+       "english": null,
+       "native": "神さまのいない日曜日 記憶"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Kamisama no Inai Nichiyoubi",
+       "english": null,
+       "native": "神さまのいない日曜日"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "132746": {
+  "id": 132746,
+  "name": {
+   "full": "Alice Rondo",
+   "native": "アリス・ロンド"
+  },
+  "favourites": 86,
+  "gender": "Female",
+  "age": null,
+  "description": "One of the children who were incompletely summoned. At 9 years old, Alice is the youngest of the group, and she's also a bit of a tomboy.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b132746-OKMKDfnGuX7c.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Tensei Shitara Slime Datta Ken",
+       "english": "That Time I Got Reincarnated as a Slime",
+       "native": "転生したらスライムだった件"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Tensei Shitara Slime datta Ken",
+       "english": "That Time I Got Reincarnated as a Slime",
+       "native": "転生したらスライムだった件"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Haruka Shiraishi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Tensei Shitara Slime Datta Ken",
+       "english": "That Time I Got Reincarnated as a Slime",
+       "native": "転生したらスライムだった件"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "292758": {
+  "id": 292758,
+  "name": {
+   "full": "Alice Tendou",
+   "native": "天童アリス"
+  },
+  "favourites": 157,
+  "gender": "Female",
+  "age": null,
+  "description": "**Height**: 152cm\n\nAlice Tendou is a student of Millennium and member of the Game development club.\n\nShe is a mysterious girl who was found sleeping inside some ruins. All information regarding her origin and age is unknown. Currently, she enjoys playing videogames with [Momoi](https://anilist.co/character/292756/Momoi-Saiba), [Midori](https://anilist.co/character/292757/Midori-Saiba) and [Yuzu](https://anilist.co/character/292759/Yuzu-Hanaoka) and has become a serious video game fanatic.\n\nThe majority of her inarticulate speech is comprised of dialogue from retro games.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b292758-8TCXiGyjOZ64.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Minami Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Blue Archive Anime PVs",
+       "english": null,
+       "native": "ブルーアーカイブ アニメPVs"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Minami Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "beautiful day dreamer",
+       "english": "beautiful day dreamer",
+       "native": "beautiful day dreamer"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Gongsik 4-keot Manhwa",
+       "english": "Blue Archive 4-panel Manga",
+       "native": "블루아카4컷만화"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "13836": {
+  "id": 13836,
+  "name": {
+   "full": "Alice",
+   "native": "アリス"
+  },
+  "favourites": 1217,
+  "gender": "Female",
+  "age": null,
+  "description": "__Name:__ Alice/ B-Rabbit  \n__Height:__ 150 cm  \n__Affiliation:__ Pandora's Member  \n__Base of Operations:__ Vessalius Mansion, Rainsworth Mansion, Pandora Headquarters  \n__Occupation:__ Chain  \n__Contractor:__ [Oz Vessalius](https://anilist.co/character/13835/Vessalius-Oz) \n\nThe heroine of the story. Alice first appears as a chain that persuades Oz to form a contract with her in the Abyss. In fact, she is actually the infamous B-Rabbit (Bloodstained Black Rabbit), the strongest chain in the Abyss. \n\nAlice's goal is to find her lost memories, which play a major role in the story. She has a huge appetite and loves meat especially. She is hotheaded, loud spoken and says what she thinks without regard to the consequence. Despite this, she has a soft side, especially when Oz is involved. She hates when Oz leaves her alone, but to hide it she usually says, \"I'm in a contract with you. You are my manservant, and as a manservant, what were you thinking, leaving me behind!?\" or she just hits Oz and says, \"Shut up\".",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13836-a7CzqtzhMLSS.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayako Kawasumi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pandora Hearts",
+       "english": "PandoraHearts",
+       "native": "パンドラハーツ"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ayako Kawasumi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Pandora Hearts Specials",
+       "english": null,
+       "native": "パンドラハーツ スペシャル"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Pandora Hearts",
+       "english": "Pandora Hearts",
+       "native": "パンドラハーツ"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "35253": {
+  "id": 35253,
+  "name": {
+   "full": "Mayuri Shiina",
+   "native": "椎名まゆり"
+  },
+  "favourites": 5902,
+  "gender": "Female",
+  "age": "16",
+  "description": "__Height:__ 151 cm  (4'11\")\n\nSecond year in Kasensou Private Prepatory Academy. Childhood friend of [Rintarou's](https://anilist.co/character/35252/Okabe-Rintarou), and slow by nature. Speaks in a very wavy manner, and seems to always be smiling and having fun. She's quite the optimist. She has trouble understanding complicated theories, but doesn't mind as long as it's enjoyable. Doesn't like people arguing, and is depressed when things are unpleasant. Though she'd like to ease the situation in such cases, she's not really good at reading between the lines. She often went with her grandmother to see the stars on her grandmother's back. Because of that, she has a habit of reaching her arm out to the sky at times, which has led Rintarou to naming it the \"Stardust Shakehand\". She abruptly does this (even if she's talking with someone), which surprises everyone around her.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b35253-u6QVgLLyHq2W.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kana Hanazawa"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate",
+       "english": "Steins;Gate",
+       "native": "シュタインズ・ゲート"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kana Hanazawa"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate: Oukoubakko no Poriomania",
+       "english": "Steins;Gate: Egoistic Poriomania",
+       "native": "シュタインズ・ゲート 横行跋扈のポリオマニア"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kana Hanazawa"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate: Fuka Ryouiki no Déjà vu",
+       "english": "Steins;Gate The Movie – Load Region of Déjà Vu",
+       "native": "劇場版 シュタインズゲート 負荷領域のデジャヴ"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "163518": {
+  "id": 163518,
+  "name": {
+   "full": "Hiyori Shiina",
+   "native": "椎名ひより"
+  },
+  "favourites": 613,
+  "gender": "Female",
+  "age": "16",
+  "description": "Hiyori Shiina is one of the students of Class 1-C who is a loner.\n\nShe's a quiet girl, though sometimes she is seen occasionally smiling. She always carries books with her in her bag in case she meets someone who shares the same interest in literature as her. Since nobody in class 1-C is into literature, she doesn't have anyone to talk to. She always speaks politely. She dislikes how the classes are competing with each other, wanting everyone to be friends.\n\n~! She encounters Kiyotaka in the library, and they find themselves having the same taste in books. As she always wanted a friend who has similar interests as her, their friendship gradually blossoms and she refers to him as her \"reading buddy\". She slowly starts developing romantic feelings for Kiyotaka.!~\n",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b163518-xnSqZflOp9Wm.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+       "english": "Classroom of the Elite",
+       "native": "ようこそ実力至上主義の教室へ"
+      }
+     }
+    },
+    {
+     "characterRole": "BACKGROUND",
+     "voiceActors": [],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+       "english": "Classroom of the Elite",
+       "native": "ようこそ実力至上主義の教室へ"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e: 2-nensei-hen",
+       "english": "Classroom of the Elite: Year 2",
+       "native": "ようこそ実力至上主義の教室へ　２年生編"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "24506": {
+  "id": 24506,
+  "name": {
+   "full": "Eri Shiina",
+   "native": "椎名枝里"
+  },
+  "favourites": 355,
+  "gender": "Female",
+  "age": null,
+  "description": "Shiina is a \"self-proclaimed female ninja\" who fights with traditional Japanese weapons such as dual-wielding kodachi and shuriken.  Shiina also wears the special uniform of the SSS, along with a long black scarf covering the bottom part of her face and her neck. Her skirt is slightly different from the usual, as it has two short slits which is probably to aid her in movement.  She usually puts up a tough and quiet front, but she is extremely fond of cute things, especially stuffed animals.   She is able to sense when danger is coming. She is very strict in her training and would continue with her training even when she is needed to do something else. Shiina's training mostly consist of balancing objects such as broomsticks, scissors and mops on her fingertip, sometimes balancing one on each of her fingers simultaneously while doing something else.   She also usually says the phrase \"how shallow-minded\" when she remarks on her colleagues' actions.   ~!It is revealed in Chapter 24 in Angel Beats: Heaven's Door that Shiina is from ancient Japan. She said she didn't make up a name for herself, so she went by her callsign C7. Yuri invented the name \"Shiina\" because of the simalarity of the pronunciation of C7. Her life was to train everyday on how to kill people.!~",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/24506.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Fuuko Saitou"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Angel Beats!",
+       "english": "Angel Beats!",
+       "native": "Angel Beats!"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Fuuko Saitou"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Angel Beats! Tokubetsu-hen",
+       "english": "Angel Beats! Specials",
+       "native": "エンジェルビーツ 特別篇"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Angel Beats! Track Zero",
+       "english": "Angel Beats! Track Zero",
+       "native": "エンジェルビーツ!"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "126104": {
+  "id": 126104,
+  "name": {
+   "full": "Kagari Shiina",
+   "native": "椎名かがり"
+  },
+  "favourites": 101,
+  "gender": "Female",
+  "age": "10 (2036); 22 (2010)",
+  "description": "\n~!Adopted daughter of Shiina Mayuri from the year 2036. She travels with Suzuha Amane in the time machine back to 1998 and is separated, causing her to be 22 years old in 2010. She's found with amnesia.!~",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126104-51UIwJ3ZnbTi.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Megumi Han"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate 0",
+       "english": "Steins;Gate 0",
+       "native": "シュタインズ・ゲート ゼロ"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Megumi Han"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Steins;Gate 0: Kesshou Takei no Valentine - Bittersweet Day",
+       "english": "Steins;Gate 0: Valentine's of Crystal Polymorphism -Bittersweet Intermedio-",
+       "native": "シュタインズ・ゲート ゼロ 結晶多形のバレンタイン"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "39755": {
+  "id": 39755,
+  "name": {
+   "full": "Miyako Shiina",
+   "native": "椎名京"
+  },
+  "favourites": 143,
+  "gender": "Female",
+  "age": null,
+  "description": "**Height:** 155 cm \n**Weapon of Choice:** Bow  \n\nOne of Yamato's childhood friends. She seems cute and shy at first glance, but is actually quite assertive. Miyako is hopelessly in love with Yamato despite his refusals to her advances and does her best to catch him off guard. She often wakes him up in ways most men can only dream of...",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/39755-MD7GWrObVY39.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Kumiko Yokote"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Maji de Watashi ni Koi Shinasai!",
+       "english": "Majikoi: Oh! Samurai Girls",
+       "native": "真剣で私に恋しなさい！"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Maji de Watashi ni Koi Shinasai!",
+       "english": null,
+       "native": "真剣で私に恋しなさい！"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Magi-Cu 4-koma: Maji de Watashi ni Koi Shinasai!",
+       "english": null,
+       "native": "マジキュー4コマ 真剣で私に恋しなさい!"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "26150": {
+  "id": 26150,
+  "name": {
+   "full": "Mafuyu Shiina",
+   "native": "椎名 真冬"
+  },
+  "favourites": 74,
+  "gender": "Female",
+  "age": "15",
+  "description": "__Height:__ 162 cm\n__Class:__ 1st year\n__Council Position:__ Treasurer\n\nMinatsu's sister who is a swaying bishoujo, and is afraid of males. Ken thought her to be \"the easiest character to see the ending\" but later turns out to be the most feared one by some reason.   She's an avid gamer and was seen playing her handheld console (most likely a \"PSP®\") in most times. She likes to play all kinds of RPGs, and devotes a lot of her time to writing BL fanfics starring Ken Sugisaki and Yoshiki Nakameguro, a megane classmate of theirs. She also wrote the wiki tutorial for a game named \"Chasseur Monstre\" which means \"Monster Hunter\" in French.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/26150.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yuki Horinaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": "Student Council's Discretion",
+       "native": "生徒会の一存"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Iori Nomizu"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon Lv.2",
+       "english": "Student Council's Discretion Level 2",
+       "native": "生徒会の一存 Lv.2"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": null,
+       "native": "生徒会の一存"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "26032": {
+  "id": 26032,
+  "name": {
+   "full": "Minatsu Shiina",
+   "native": "椎名 深夏"
+  },
+  "favourites": 49,
+  "gender": "Female",
+  "age": "16",
+  "description": "__Height:__ 166 cm\n__Class:__ 2nd year\n__Council Position:__ Vice President\n\nMinatsu is a bold character and Student Council Vice-president. A tomboy with impressive athletic skills, and is surprisingly also good in math, which Ken considers to be uncharacteristic of her. She's popular among girls and has a bit of a yuri taste. She's in the same class with Ken but she's an orthodox tsundere without any 'dere' (short for dere-dere (でれでれ?)) to be found. She also has a little sister, Mafuyu. She's very protective of Mafuyu and despises anyone who tries to hurt her. She is into a lot of Shōnen manga as most of her suggestions tend to be based on typical Shōnen manga plots. Minatsu and Ken met in the summer. Because of how she was, he looked up to her and to be like her. Their meeting taught him not to be lazy and work if he desires something. Like the season she represents, she's fired up and is always ready to take action, especially when it has something to do with anime or manga.   \n\n(Source: Wikipedia)",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/26032.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Misuzu Togashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": "Student Council's Discretion",
+       "native": "生徒会の一存"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Misuzu Togashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Seitokai no Ichizon Lv.2",
+       "english": "Student Council's Discretion Level 2",
+       "native": "生徒会の一存 Lv.2"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Seitokai no Ichizon",
+       "english": null,
+       "native": "生徒会の一存"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "298577": {
+  "id": 298577,
+  "name": {
+   "full": "Tsumugi Shiina",
+   "native": "椎名紬"
+  },
+  "favourites": 71,
+  "gender": "Female",
+  "age": null,
+  "description": null,
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b298577-jezAgossdqto.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Liar Liar",
+       "english": "Liar, Liar",
+       "native": "ライアー・ライアー"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Liar Liar: Usotsuki Tenkousei wa Ikasama Cheat chan to Game wo Seisuru sou desu",
+       "english": "Liar, Liar",
+       "native": "ライアー・ライアー 嘘つき転校生はイカサマチートちゃんとゲームを制するそうです"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yurika Moriyama"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Liar Liar",
+       "english": "Liar, Liar",
+       "native": "ライアー・ライアー"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "89515": {
+  "id": 89515,
+  "name": {
+   "full": "Anzu Shiina",
+   "native": "椎名杏子"
+  },
+  "favourites": 25,
+  "gender": "Female",
+  "age": "13",
+  "description": "She's a junior high school student with a passion for archaeology. She also helps out at her mother's café.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b89515-Ch8nkUDTLfiC.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yuka Iguchi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Flying Witch",
+       "english": "Flying Witch",
+       "native": "ふらいんぐうぃっち"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Flying Witch",
+       "english": "Flying Witch",
+       "native": "ふらいんぐうぃっち"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "487": {
+  "id": 487,
+  "name": {
+   "full": "Yuya Shiina",
+   "native": "椎名ゆや"
+  },
+  "favourites": 14,
+  "gender": "Female",
+  "age": "16",
+  "description": "Shiina Yuya is a bounty hunter interested in the largest bounty she can find, that of 1,000,000 ryo that is on the head of Demon Eyes Kyo. She decides to follow Kyoshiro, bonding with him until he is \"put to sleep\" by the reappearance of Kyo. When Kyo wakes up completely, she follows him. In spite of his attitude, she comes to trust and believe in Kyo. In the forest of Aokigahara, she learns that Kyoshiro killed her older brother and decides to wait until he returns to the surface in order to get an explanation from him. Yuya is thus interested in Kyo and Kyoshiro. Somewhere deep in her heart, she knows the valuable secret of the Mibu Clan, a secret that her brother Nozomu shared with her when she was very young. The Aka no Ou also comes to believe that she is a seer, but this is neither confirmed nor disproven. In Chapter 229 of the manga, while telling her brother that she would not forgive him if he killed Kyo, she admitted out loud in front of everybody that she was in love with Kyo.  Despite being very temperamental and even violent if irritated, Yuya has a gentle and kind personality. Besides Kyo, Benitora and Akira have a crush on her. Many other characters come to enjoy her company and regard her as an important friend whom they will protect. At the very end of the manga, Yuya is searching for Kyo and in the bonus chapter Kyo and Yuya live together.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/487.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Yui Horie"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "SAMURAI DEEPER KYO",
+       "english": "SAMURAI DEEPER KYO",
+       "native": "SAMURAI DEEPER KYO"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "SAMURAI DEEPER KYO",
+       "english": "Samurai Deeper Kyo",
+       "native": "SAMURAI DEEPER KYO"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "13758": {
+  "id": 13758,
+  "name": {
+   "full": "Mitsuki Shiina",
+   "native": "椎名観月"
+  },
+  "favourites": 13,
+  "gender": "Female",
+  "age": null,
+  "description": "Mitsuki Shiina is the president of the student council at the school that Jun&#039;ichi attends. She is a third year student and very popular amongst the student body. She likes to use Jun&#039;ichi as her lapdog getting him to do favors for her or perform activities for the student body.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/13758.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Rie Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Akane-iro ni Somaru Saka",
+       "english": "The Hill Dyed Rose Madder",
+       "native": "あかね色に染まる坂"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Rie Tanaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Akane-iro ni Somaru Saka OVA",
+       "english": "The Hill Dyed Rose Madder OVA",
+       "native": "あかね色に染まる坂 OVA"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "MANGA",
+      "title": {
+       "romaji": "Akane-iro ni Somaru Saka",
+       "english": null,
+       "native": "あかね色に染まる坂"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "995": {
+  "id": 995,
+  "name": {
+   "full": "Sakurako Shiina",
+   "native": "椎名桜子"
+  },
+  "favourites": 2,
+  "gender": "Female",
+  "age": null,
+  "description": "Seat Number: 17\nSign: Gemini\nLikes: Karaoke, Cookie and biscuit (her cats) Hates: black stuff that turns up in the kitchen (doesn't like it when the cats come in) Belongs to: Mahora cheerleading team",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/995.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Akane Omae"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Mahou Sensei Negima!",
+       "english": "Negima!",
+       "native": "魔法先生 ネギま！"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Akane Omae"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Negima!?",
+       "english": "Negima!? Magister Negi Magi",
+       "native": "ネギま!?"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Akane Omae"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Negima!? Haru Special!?",
+       "english": "Negima!? Magister Negi Magi: Spring",
+       "native": "ネギま!?春 スペシャル!?"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "302091": {
+  "id": 302091,
+  "name": {
+   "full": "Taki Shiina",
+   "native": "椎名立希"
+  },
+  "favourites": 318,
+  "gender": "Female",
+  "age": null,
+  "description": "**Height:** 156 cm\n\nTaki Shiina is a first-year student at Hanasakigawa Girls' High School and the drummer and composer of **[MyGO!!!!!](https://anilist.co/staff/292754/MyGO)**.\n\nTaki is a loner who enjoys being all alone. She works part-time at RiNG, but due to her blunt personality, short temper and the fact she has a tendency to glare at people, she isn't good at customer service. She is a bit of a perfectionist, but at the same time has an inferiority complex towards her older sister.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b302091-8MGXgLOAXbwt.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Kageiro Mai",
+       "english": "Silhouette Dance",
+       "native": "影色舞"
+      }
+     }
+    },
+    {
+     "characterRole": "MAIN",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Coco Hayashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "BanG Dream! It's MyGO!!!!!",
+       "english": "BanG Dream! It's MyGO!!!!!",
+       "native": "BanG Dream! It's MyGO!!!!!"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Coco Hayashi"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "BanG Dream! Ave Mujica",
+       "english": "Ave Mujica - The Die is Cast -",
+       "native": "BanG Dream! Ave Mujica"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "757": {
+  "id": 757,
+  "name": {
+   "full": "Aerith Gainsborough",
+   "native": "エアリス・ゲインズブール"
+  },
+  "favourites": 605,
+  "gender": "Female",
+  "age": null,
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b757-XgHQOxpK4L6k.png"
+  },
+  "media": {
+   "nodes": [
+    {
+     "type": "ANIME",
+     "title": {
+      "romaji": "Final Fantasy VII: Advent Children",
+      "english": null,
+      "native": "ファイナルファンタジーVII アドベントチルドレン"
+     }
+    },
+    {
+     "type": "ANIME",
+     "title": {
+      "romaji": "Final Fantasy VII: Advent Children Complete",
+      "english": "FINAL FANTASY VII: ADVENT CHILDREN COMPLETE",
+      "native": "ファイナルファンタジーVII アドベント チルドレン コンプリート"
+     }
+    }
+   ]
+  }
+ },
+ "388244": {
+  "id": 388244,
+  "name": {
+   "full": "Alice",
+   "native": "ありす"
+  },
+  "favourites": 3,
+  "gender": "Female",
+  "age": null,
+  "description": "Nursery Rhyme's Master in <i>Fate/EXTRA</i>",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b388244-AqPAc1DyCN2d.jpg"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Ai Nonaka"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Fate/EXTRA Last Encore",
+       "english": "Fate/EXTRA Last Encore",
+       "native": "Fate/EXTRA Last Encore"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "42564": {
+  "id": 42564,
+  "name": {
+   "full": "Alice Blanche",
+   "native": "アリス・ブランシュ"
+  },
+  "favourites": 12,
+  "gender": null,
+  "age": null,
+  "description": "An eccentric energetic girl, Alice is obsessed by anything related to Japan. She befriends Yune and has a lot of fights with Claude.  Alice is more free minded than her older sister, Camille, but the two have a very close relationship.",
+  "image": {
+   "large": "https://s4.anilist.co/file/anilistcdn/character/large/b42564-hEKjEM2t3S9Q.png"
+  },
+  "media": {
+   "edges": [
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Aoi Yuuki"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Ikoku Meiro no Croisée",
+       "english": "Croisée in a Foreign Labyrinth ~ The Animation",
+       "native": "異国迷路のクロワーゼ"
+      }
+     }
+    },
+    {
+     "characterRole": "SUPPORTING",
+     "voiceActors": [
+      {
+       "name": {
+        "full": "Aoi Yuuki"
+       }
+      }
+     ],
+     "node": {
+      "type": "ANIME",
+      "title": {
+       "romaji": "Ikoku Meiro no Croisée Special",
+       "english": "Croisée in a Foreign Labyrinth OVA",
+       "native": "異国迷路のクロワーゼ"
+      }
+     }
+    }
+   ]
+  }
+ }
+}
