@@ -1349,7 +1349,7 @@ const DEFAULT_DATA = [
 
 // ===== 状态 =====
 // 版本号：每次HTML更新后改一下，自动清掉浏览器旧数据
-const DATA_VERSION = '20261105-v83';
+const DATA_VERSION = '20261105-v84';
 if(localStorage.getItem('dg_version') !== DATA_VERSION){
   localStorage.removeItem('dg_data');
   localStorage.setItem('dg_version', DATA_VERSION);
@@ -1546,7 +1546,7 @@ function renderBdayModal(){
     html+='<div class="bday-rows">'+rows.map(c=>{
       const img=c.images&&c.images.length?resolveImg(c.images[0]):'';
       const today=isBdayToday(c);
-      const av=img?`<img src="${img}" loading="lazy" onerror="this.style.visibility='hidden'">`
+      const av=img?`<img src="${thumbURL(img)}" data-full="${resolveImg(img)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`
         :'<div style="width:40px;height:40px;border-radius:8px;background:var(--border);flex-shrink:0"></div>';
       return `<div class="bday-row ${today?'today':''}" onclick="closeModal('bdayModal');openView(${c.id})">
         ${av}
@@ -1665,7 +1665,7 @@ function cardHtml(c){
   const bdayLine = birthParts(c) ? `<div class="card-bday ${bToday?'is-today':''}">生日：${fmtBirth(c)}${bToday?' · 今天生日！🎂':''}</div>` : '';
   return `<div class="card ${missing?'missing':''} ${bToday?'today-card':''}" onclick="openView(${c.id})">
     <div class="card-img-wrap">
-      ${img?`<img class="card-img" src="${img}" loading="lazy" decoding="async" onerror="imgFail(this)">`:'<div class="img-fallback">无图</div>'}
+      ${img?`<img class="card-img" src="${thumbURL(img)}" data-full="${resolveImg(img)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div class="img-fallback">无图</div>'}
       <button class="card-star ${c.star?'on':''}" data-star-id="${c.id}" onclick="event.stopPropagation();toggleStar(${c.id})">${c.star?'★':'☆'}</button>
       ${pc>1?`<span class="card-pcount">${pc}P</span>`:''}
     </div>
@@ -1722,6 +1722,19 @@ function imgFail(el){
   d.className='img-fallback';
   d.textContent='图片加载失败';
   el.replaceWith(d);
+}
+// ===== 缩略图体系（2026-11-05）：列表用 thumbs/ 小图，详情/全屏/轮播/拼图永远原图 =====
+// 缩略图路径：thumbs/ 镜像原路径结构，扩展名统一 .webp；外链/gif 直接用原图
+function thumbURL(p){
+  if(!p) return '';
+  if(p.startsWith('http')||p.startsWith('data:')||/\.gif$/i.test(p)) return resolveImg(p);
+  return 'images/thumbs/'+p.replace(/\.[^.]+$/,'')+'.webp';
+}
+// 缩略图加载失败 → 自动回退原图（data-full 记录原图地址），原图也挂才占位
+function thumbFail(el){
+  const full=el.dataset.full;
+  if(full && el.src!==full && el.getAttribute('src')!==full){ el.src=full; return; }
+  imgFail(el);
 }
 // 高频标签：被 ≥2 个角色使用的标签（筛选区只列这些；纯统计，不动数据）
 function highFreqTags(){
@@ -1906,7 +1919,7 @@ function renderView(id){
     const ch=data.find(x=>x.id===h); if(!ch) return '';
     const hi=ch.images&&ch.images.length?resolveImg(ch.images[0]):'';
     return `<div class="history-item" onclick="openView(${ch.id})">
-      ${hi?`<img src="${hi}" loading="lazy" onerror="imgFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
+      ${hi?`<img src="${thumbURL(hi)}" data-full="${resolveImg(hi)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
       <span>${ch.name}</span></div>`;
   }).join('');
 
