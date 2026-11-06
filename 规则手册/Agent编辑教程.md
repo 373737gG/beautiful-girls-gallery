@@ -96,7 +96,7 @@ print("rows:", len(ids), "maxid:", max(ids), "dupid:", len(ids) - len(set(ids)))
 - 启动顺序：先绑端口（失败重试3次）→ 延迟 0.5s 再开浏览器（根治"拒绝连接"）。
 - 排查接口实测：Windows 下 SO_REUSEADDR 允许双绑定不报错，行为诡异先 `netstat -ano | findstr 8899` 杀旧进程。
 - 改 server.py 后必须重启 bat 才生效。
-- **缩略图机制（2026-11-07 起）**：thumbs/ 由三条路自动生成——页面上传（server.py /upload 内置）、加图处理.bat（add_images.py）、批量脚本；灰度/线稿图自动用 q92。thumbs 缺失会导致列表回退加载大图（首屏慢、滚动漂移），**不要手工删 thumbs 里的文件**（删原图会连带删缩略图）。前端 thumbURL/resolveImg 是幂等的，imgRetry 会自动重试大图加载。
+- **缩略图机制（2026-11-07 起）**：缩略图目录是 `images/thumbs/`（镜像 images/ 的种族子目录结构，非顶级 thumbs/；前端 thumbURL 生成 `images/thumbs/<race>/<名>.webp`），由三条路自动生成——页面上传（server.py /upload 内置）、加图处理.bat（add_images.py）、批量脚本；灰度/线稿图自动用 q92。缩略图缺失会导致列表回退加载大图（首屏慢、滚动漂移），**不要手工删 thumbs 里的文件**（删原图会连带删缩略图）。前端 thumbURL/resolveImg 是幂等的，imgRetry 会自动重试大图加载。
 
 ---
 

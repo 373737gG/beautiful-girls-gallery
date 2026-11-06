@@ -299,7 +299,7 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 <div class="tag-bar" id="subTypeBar" style="display:none;padding-top:0"></div>
 
 <div class="toolbar">
-  <input type="text" id="searchBox" placeholder="搜索: 角色名/出处/标签/CV/设定/剧情/生日" oninput="render()" onkeyup="if(event.key==='/')event.preventDefault()">
+  <input type="text" id="searchBox" placeholder="搜索: 角色名/出处/标签/CV/设定/剧情/生日" oninput="searchDebounced()" onkeyup="if(event.key==='/')event.preventDefault()">
   <select id="filterSource" onchange="render()"><option value="">全部出处</option></select>
   <select id="filterType" onchange="render()"><option value="">全部类型</option></select>
   <select id="sortBy" onchange="render()">
@@ -1452,6 +1452,7 @@ let curFiltered = [];          // 当前筛选结果（loadMore 依据）
 let shownCount = 0;            // 已渲染数量
 let pagLoading = false;        // 防重复触发标志
 let pagerIO = null;            // 哨兵 IntersectionObserver
+let filtersKey = '';           // 筛选下拉重建签名（数据集变化才重建，搜索热路径跳过）
 // ===== 种族固定顺序与细分标签（任务3：兽耳娘/精灵） =====
 let activeSubType = '';
 const RACE_ORDER = ['龙族','吸血鬼','机娘','魔女','兽耳娘','精灵','魔族','天使','魔法少女','人族'];
@@ -1470,6 +1471,10 @@ const SUBTYPES = {
 let collageCharView = null;
 
 function getRace(c){return c.race || '龙族'}
+
+// 搜索防抖：每字符全量 render（896人筛选+排序+下拉重建）约8ms，连打时降频到停顿后一次
+let _searchTimer=null;
+function searchDebounced(){ clearTimeout(_searchTimer); _searchTimer=setTimeout(render,180); }
 
 function save(){
   // 用户改动只存 diff（收藏/编辑/删除/新增），体积恒定不随角色数膨胀
@@ -1641,11 +1646,16 @@ function render(reset){
   curFiltered = filtered;
   if(reset) shownCount = Math.min(PAGE_SIZE, curFiltered.length);
 
-  // 筛选选项
+  // 筛选下拉只在数据集变化时重建（出处 option 有 400+，搜索热路径跳过重建最省；
+  // 同签名下选项集合不变，selected 由 select 自身保持，行为等价）
   const sources=[...new Set(data.map(c=>c.source))].sort();
   const types=[...new Set(data.map(c=>c.type))].sort();
-  document.getElementById('filterSource').innerHTML='<option value="">全部出处</option>'+sources.map(s=>`<option ${s===fs?'selected':''}>${s}</option>`).join('');
-  document.getElementById('filterType').innerHTML='<option value="">全部类型</option>'+types.map(t=>`<option ${t===ft?'selected':''}>${t}</option>`).join('');
+  const dataKey=data.length+':'+sources.length+':'+types.length;
+  if(dataKey!==filtersKey){
+    filtersKey=dataKey;
+    document.getElementById('filterSource').innerHTML='<option value="">全部出处</option>'+sources.map(s=>`<option ${s===fs?'selected':''}>${s}</option>`).join('');
+    document.getElementById('filterType').innerHTML='<option value="">全部类型</option>'+types.map(t=>`<option ${t===ft?'selected':''}>${t}</option>`).join('');
+  }
   document.getElementById('searchBox').value=q;
   document.getElementById('sortBy').value=sort;
 
@@ -2054,10 +2064,22 @@ function renderView(id){
   `;
 }
 
+// 翻图预加载：把相邻两张原图塞进浏览器缓存，左右切换免白屏等待（仅在用户开始翻图后触发）
+function prefetchImgs(id){
+  const c=data.find(x=>x.id===id);
+  if(!c||!c.images||c.images.length<2) return;
+  const idx=currentImgIdx[id]||0;
+  [idx+1,idx-1].forEach(i=>{
+    const im=new Image();
+    im.src=resolveImg(c.images[((i%c.images.length)+c.images.length)%c.images.length]);
+  });
+}
+
 function navImg(id,d){
   const c=data.find(x=>x.id===id);
   currentImgIdx[id]=((currentImgIdx[id]||0)+d+c.images.length)%c.images.length;
   renderView(id);
+  prefetchImgs(id);
 }
 
 function copyChar(id){
@@ -2588,6 +2610,7 @@ function fsNav(d,e){
   const fimg=document.getElementById('fsImg');
   fimg.dataset.retry=0;
   fimg.src=resolveImg(c.images[idx]);
+  prefetchImgs(fsCharId);
 }
 
 // ===== 随机 =====
