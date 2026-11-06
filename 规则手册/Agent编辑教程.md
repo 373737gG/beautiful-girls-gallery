@@ -28,7 +28,7 @@
 ├─ assets/                 # 站点静态资源
 ├─ 工具脚本/                # 正式工具（接图助手.py、更新音乐列表.py、check_*.py）
 │  └─ 一次性任务/           # 历史一次性/临时脚本（已归档，勿再使用）
-└─ 归档-20261027/          # 历史归档（保留不动）
+└─ 归档-20261027/          # 历史归档（2026-11-05 已清理旧任务书/历史备份，仅剩研究数据+一次性脚本）
 ```
 
 **部署形态两套，内容同源：**
@@ -53,7 +53,18 @@ let data = JSON.parse(localStorage.getItem('dg_data') || 'null') || DEFAULT_DATA
 2. 升版本副作用：收藏、页面自改信息重置为文件内容；dg_history 最近浏览不受影响。提前告知用户。
 3. localStorage 按 origin 隔离：localhost:8899 与 file:// 是两份缓存。
 
-版本演进：v37（20261027 七项优化前）→ v38（椰子挂图）→ v39（引用规范化）→ v40-v48（生日功能分批实现+生日数据查证合并）→ **v49（生日功能收尾，当前）**。
+版本演进：v37（20261027 七项优化前）→ v38（椰子挂图）→ v39（引用规范化）→ v40-v48（生日功能分批实现+生日数据查证合并）→ v49（生日功能收尾）→ 此后多路 AI 并行加角色至 **v83（2026-11-05 实测 911 人）**。
+> ⚠️ 版本号/人数**以实测为准**（常驻文档不写死，实测命令见下）；v66-v78 十二批并发入库约 500 人，是否全部校正见《交接任务书-筛查校正》。
+
+实测命令（复制即跑，防过时）：
+```python
+import io, re, os
+base = r"D:\zhumian\工作区\项目归档\美少女图鉴"
+t = io.open(os.path.join(base, "index.html"), encoding="utf-8").read()
+print("version:", re.findall(r"DATA_VERSION\s*=\s*'([^']*)'", t))
+ids = [int(x) for x in re.findall(r"\{id:(\d+),name:", t)]
+print("rows:", len(ids), "maxid:", max(ids), "dupid:", len(ids) - len(set(ids)))
+```
 
 ---
 
