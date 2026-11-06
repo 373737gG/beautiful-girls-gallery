@@ -88,14 +88,15 @@ print("rows:", len(ids), "maxid:", max(ids), "dupid:", len(ids) - len(set(ids)))
 | 接口 | 说明 |
 |---|---|
 | `/save` (POST JSON) | 全量替换 DEFAULT_DATA 块（括号配对定位）。**写回是全量的：浏览器 data 是什么文件就变什么**——外部编辑文件后必须让用户刷新页面（或升版本强制清缓存）再操作页面，否则旧数据覆盖回来 |
-| `/upload` (multipart) | 字段：image/filename/race/**charname**。文件名自动 `角色名_YYYYMMDD_HHMMSS_序号`；浏览器默认流水名一律替换；扩展名白名单 |
-| `/delete/相对路径` | **按完整相对路径精确删除**（2026-10-27 修复：旧版按文件名全局递归删，曾误删 02 的同名图）；仅文件名回退时要求唯一匹配，多处同名返回 409 拒删 |
+| `/upload` (multipart) | 字段：image/filename/race/**charname**。文件名自动 `角色名_YYYYMMDD_HHMMSS_序号`；浏览器默认流水名一律替换；扩展名白名单。**保存后自动生成缩略图**（2026-11-07 起：长边360 WebP；**灰度/线稿图 q92**——q80 压黑白线稿只剩像素） |
+| `/delete/相对路径` | **按完整相对路径精确删除**（2026-10-27 修复：旧版按文件名全局递归删，曾误删 02 的同名图）；仅文件名回退时要求唯一匹配，多处同名返回 409 拒删。**删图时同步删除对应缩略图**（2026-11-07 起，防旧压缩图残留） |
 | `/orphans` (GET) | 磁盘有但数据未引用的图 |
 | `/selfcheck` (POST 页面data) | 保存自检（只读）：页面↔index.html 十字段逐角色核对 + 图片三方核对，返回 issues 数组 |
 
 - 启动顺序：先绑端口（失败重试3次）→ 延迟 0.5s 再开浏览器（根治"拒绝连接"）。
 - 排查接口实测：Windows 下 SO_REUSEADDR 允许双绑定不报错，行为诡异先 `netstat -ano | findstr 8899` 杀旧进程。
 - 改 server.py 后必须重启 bat 才生效。
+- **缩略图机制（2026-11-07 起）**：thumbs/ 由三条路自动生成——页面上传（server.py /upload 内置）、加图处理.bat（add_images.py）、批量脚本；灰度/线稿图自动用 q92。thumbs 缺失会导致列表回退加载大图（首屏慢、滚动漂移），**不要手工删 thumbs 里的文件**（删原图会连带删缩略图）。前端 thumbURL/resolveImg 是幂等的，imgRetry 会自动重试大图加载。
 
 ---
 

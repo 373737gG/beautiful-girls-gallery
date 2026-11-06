@@ -12,6 +12,43 @@ from datetime import datetime
 PORT = 8899
 DIR = os.path.dirname(os.path.abspath(__file__))
 
+# ===== 缩略图生成（上传后自动；与 add_images.py 同参数：长边360 WebP，灰度/线稿图 q92 防压烂） =====
+try:
+    from PIL import Image as _PILImage
+except ImportError:
+    _PILImage = None
+
+def make_thumb(rel_path):
+    """为 images/<race>/<file> 生成 thumbs/<race>/<file>.webp。灰度图用 q92（线稿 q80 会只剩像素）。失败静默，不影响上传。"""
+    if _PILImage is None:
+        return
+    src = os.path.join(DIR, 'images', rel_path)
+    dst = os.path.join(DIR, 'images', 'thumbs', os.path.splitext(rel_path)[0] + '.webp')
+    if not os.path.isfile(src) or os.path.isfile(dst):
+        return
+    try:
+        im = _PILImage.open(src)
+        im.load()
+        low = im.convert('RGB').resize((64, 64))
+        diff = sum(max(r, g, b) - min(r, g, b) for r, g, b in low.getdata()) / (64 * 64)
+        gray = im.mode in ('L', 'LA') or diff < 8
+        if not (im.mode in ('RGBA', 'LA', 'PA') or 'transparency' in im.info):
+            im = im.convert('RGB')
+        im.thumbnail((360, 360), _PILImage.LANCZOS)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        im.save(dst, 'WEBP', quality=92 if gray else 80, method=4)
+    except Exception:
+        pass
+
+def delete_thumb(rel_path):
+    """删图时同步删除对应缩略图（防旧压缩图残留）。失败静默。"""
+    dst = os.path.join(DIR, 'images', 'thumbs', os.path.splitext(rel_path)[0] + '.webp')
+    try:
+        if os.path.isfile(dst):
+            os.remove(dst)
+    except Exception:
+        pass
+
 def parse_default_data(text):
     """从 index.html 文本中解析 DEFAULT_DATA 数组为 Python list（括号配对定位，与布局无关）。
     解析失败抛异常。仅供 /selfcheck 只读核对使用，不修改任何文件。"""
@@ -418,6 +455,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 self.send_header('Content-Type', 'application/json; charset=utf-8')
                 self.end_headers()
                 rel_path = f"{race}/{os.path.basename(save_path)}"
+                make_thumb(rel_path)
                 self.wfile.write(json.dumps({'ok': True, 'filename': rel_path}).encode())
                 return
 
@@ -434,6 +472,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if in_root and os.path.isfile(cand):
                 try:
                     os.remove(cand)
+                    delete_thumb(os.path.relpath(cand, img_root))
                     self.send_response(200)
                     self.send_header('Content-Type', 'application/json')
                     self.end_headers()
@@ -451,6 +490,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if len(matches) == 1:
                 try:
                     os.remove(matches[0])
+                    delete_thumb(os.path.relpath(matches[0], img_root))
                     self.send_response(200)
                     self.send_header('Content-Type', 'application/json')
                     self.end_headers()

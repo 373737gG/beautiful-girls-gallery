@@ -69,10 +69,14 @@ def main():
             try:
                 im = Image.open(src); im.load()
                 has_alpha = im.mode in ('RGBA', 'LA', 'PA') or 'transparency' in im.info
+                # 灰度/线稿检测：彩色极差均值<8 用 q92（q80 压黑白线稿只剩像素）
+                low = im.convert('RGB').resize((64, 64))
+                diff = sum(max(r, g, b) - min(r, g, b) for r, g, b in low.getdata()) / (64 * 64)
+                gray = im.mode in ('L', 'LA') or diff < 8
                 im = im.convert('RGBA' if has_alpha else 'RGB')
                 im.thumbnail((360, 360), Image.LANCZOS)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
-                im.save(dst, 'WEBP', quality=80, method=4)
+                im.save(dst, 'WEBP', quality=92 if gray else 80, method=4)
                 gen += 1
             except Exception as e:
                 print(f"    [FAIL] {rel}: {e}")
