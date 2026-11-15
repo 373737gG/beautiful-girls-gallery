@@ -2682,14 +2682,15 @@ function cleanOrphans(){
   if(!isServerMode()){toast('请用「启动图鉴.bat」服务器模式打开后再清理');return}
   fetch('/orphans').then(r=>r.json()).then(res=>{
     if(!res.ok){toast('读取失败：'+(res.error||'未知错误'));return}
-    if(!res.orphans.length){toast('没有孤儿图片，很干净 ✨');return}
-    const preview=res.orphans.slice(0,10).join('\n')+(res.orphans.length>10?`\n……共 ${res.orphans.length} 张`:'');
-    if(!confirm(`发现 ${res.orphans.length} 张未被任何角色引用的孤儿图片：\n${preview}\n\n确定全部删除？`)) return;
+    const orphans=res.orphans.filter(rel=>!rel.startsWith('thumbs/')); // 双保险：缩略图是派生文件，绝不可当孤儿清理
+    if(!orphans.length){toast('没有孤儿图片，很干净 ✨');return}
+    const preview=orphans.slice(0,10).join('\n')+(orphans.length>10?`\n……共 ${orphans.length} 张`:'');
+    if(!confirm(`发现 ${orphans.length} 张未被任何角色引用的孤儿图片：\n${preview}\n\n确定全部删除？`)) return;
     let done=0;
-    res.orphans.forEach(rel=>{
+    orphans.forEach(rel=>{
       fetch('/delete/'+encodeURIComponent(rel),{method:'DELETE'})
         .catch(()=>{})
-        .finally(()=>{done++;if(done===res.orphans.length)toast(`已清理 ${res.orphans.length} 张孤儿图片`)});
+        .finally(()=>{done++;if(done===orphans.length)toast(`已清理 ${orphans.length} 张孤儿图片`)});
     });
   }).catch(()=>toast('请求失败，请确认服务器已启动'));
 }

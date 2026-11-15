@@ -149,6 +149,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 orphans = []
                 img_root = os.path.join(DIR, 'images')
                 for root, dirs, files in os.walk(img_root):
+                    dirs[:] = [d for d in dirs if d != 'thumbs']  # 缩略图是派生文件，永不进数据引用，不参与孤儿审计（防「清理孤儿图」误删）
                     for fn in files:
                         if fn.startswith('_'):
                             continue
@@ -340,6 +341,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 disk = set()
                 img_root = os.path.join(DIR, 'images')
                 for root, dirs, files in os.walk(img_root):
+                    dirs[:] = [d for d in dirs if d != 'thumbs']  # 缩略图是派生文件，不参与引用核对（防 2000+ 条孤儿误报淹没真问题）
                     for fn in files:
                         if fn.startswith('_'): continue
                         disk.add(os.path.relpath(os.path.join(root, fn), img_root).replace(os.sep, '/'))
@@ -466,6 +468,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if self.path.startswith('/delete/'):
             rel_path = urllib.parse.unquote(self.path[len('/delete/'):])
             img_root = os.path.join(DIR, 'images')
+            # 0) 缩略图防线：thumbs/ 是派生文件，只随原图删除联动销毁（delete_thumb），不接受任何指名删除
+            norm_rel = rel_path.replace('\\', '/')
+            if norm_rel.startswith('thumbs/') or '/thumbs/' in norm_rel:
+                self._send_json(403, {'ok': False, 'error': '缩略图是派生文件，不接受直接删除（删原图时会自动联动删除）'})
+                return
             # 1) 优先按完整相对路径精确删除（如 兽耳娘/xxx.jpg），杜绝跨目录误删同名文件
             cand = os.path.normpath(os.path.join(img_root, rel_path))
             in_root = cand.startswith(img_root + os.sep)   # 防路径穿越
@@ -485,6 +492,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             only_name = os.path.basename(rel_path)
             matches = []
             for root, dirs, files in os.walk(img_root):
+                dirs[:] = [d for d in dirs if d != 'thumbs']  # 缩略图不参与文件名回退匹配（防同名缩略图被误删）
                 if only_name in files:
                     matches.append(os.path.join(root, only_name))
             if len(matches) == 1:
