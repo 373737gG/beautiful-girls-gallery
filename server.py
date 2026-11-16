@@ -28,6 +28,8 @@ def make_thumb(rel_path):
         return
     try:
         im = _PILImage.open(src)
+        if getattr(im, 'is_animated', False):
+            im.seek(0)  # 动图（gif/webp 动图）只取第一帧，否则 thumbnail/save 报错被静默吞掉
         im.load()
         low = im.convert('RGB').resize((64, 64))
         diff = sum(max(r, g, b) - min(r, g, b) for r, g, b in low.getdata()) / (64 * 64)
