@@ -109,6 +109,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=DIR, **kwargs)
 
+    def end_headers(self):
+        # 禁用启发式缓存：index.html 更新后普通刷新即可拿到最新版（304 协商，代价极小）。
+        # 此前无缓存头，浏览器自作主张用旧缓存，导致"页面显示 896 人/文件已 986 人"的代差。
+        self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
+
     def _send_json(self, code, obj):
         self.send_response(code)
         self.send_header('Content-Type', 'application/json; charset=utf-8')
