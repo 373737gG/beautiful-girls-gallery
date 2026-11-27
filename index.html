@@ -1618,7 +1618,11 @@ function renderBdayModal(){
     return `<div class="bday-month-btn ${mo===bdaySelMonth?'active':''}" onclick="bdaySelMonth=${mo};renderBdayModal()">${mo}月<span class="mcnt">${counts[mo]}人</span></div>`;
   }).join('')+'</div>';
   const rows=data.filter(c=>{const p=birthParts(c);return p&&p.m===bdaySelMonth})
-    .sort((a,b)=>birthParts(a).d-birthParts(b).d);
+    .sort((a,b)=>{
+      const ta=isBdayToday(a), tb=isBdayToday(b);
+      if(ta!==tb) return ta?-1:1;               // 今天生日的排最前（20261127 任务F）
+      return birthParts(a).d-birthParts(b).d;   // 其余保持日号升序
+    });
   if(!rows.length){
     html+=`<div style="color:var(--text2);font-size:13px;padding:12px 0">${bdaySelMonth}月暂无有生日数据的角色</div>`;
   }else{
