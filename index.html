@@ -2232,7 +2232,7 @@ function deleteImage(id,idx){
   save();
   currentImgIdx[id]=0;
   renderView(id);
-  render();
+  refreshCardInPlace(id);   // 原地替换单张卡片（20261127 任务C）：原 render() 会重置分页致关闭弹窗后跳位
   // 本地服务器模式：同时删除本地文件
   if(isServerMode() && img && !img.startsWith('data:')){
     // 是本地文件，调用删除接口
@@ -2247,7 +2247,7 @@ function setCover(id,idx){
   save();
   currentImgIdx[id]=0;
   renderView(id);
-  render();
+  refreshCardInPlace(id);   // 原地替换单张卡片（20261127 任务C）：原 render() 会重置分页致关闭弹窗后跳位
   toast('已设为封面');
 }
 
