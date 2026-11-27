@@ -70,6 +70,7 @@ button,input,select,textarea{font-family:inherit}
 .tag{background:var(--bg2);border:1px solid rgba(88,166,255,.4);color:var(--text2);padding:3px 11px;border-radius:999px;font-size:12px;cursor:pointer;transition:all .15s}
 .tag:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
 .tag.active{background:var(--grad-btn);color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(31,111,235,.3)}
+.tag .sub-count{font-size:10px;opacity:.75;margin-left:4px;font-weight:normal}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;padding:24px}
 .card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .25s ease,border-color .2s,box-shadow .25s;position:relative}
 .card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 12px 32px rgba(0,0,0,.4)}
@@ -1485,20 +1486,18 @@ let shownCount = 0;            // 已渲染数量
 let pagLoading = false;        // 防重复触发标志
 let pagerIO = null;            // 哨兵 IntersectionObserver
 let filtersKey = '';           // 筛选下拉重建签名（数据集变化才重建，搜索热路径跳过）
-// ===== 种族固定顺序与细分标签（任务3：兽耳娘/精灵） =====
+// ===== 种族固定顺序与细分标签（20261127 任务A：细分行改数据驱动，硬编码 SUBTYPES 已删） =====
 let activeSubType = '';
+let subTypesExpanded = false;   // 子类型行「展开全部」状态（切种族时重置）
 const RACE_ORDER = ['龙族','吸血鬼','机娘','魔女','兽耳娘','精灵','魔族','天使','魔法少女','人族'];
-const SUBTYPES = {
-  '兽耳娘':['狐娘','猫娘','犬娘','狼娘','马娘','兔娘','猫又','黎博利'],
-  '机娘':['机械少女','AI','人偶','人造人'],
-  '龙族':['龙娘','龙之巫女','真龙'],
-  '魔女':['魔女','魔法使'],
-  '魔族':['魔族','恶魔','萨卡兹'],
-  '天使':['天使','萨科塔','堕天使'],
-  '吸血鬼':['吸血鬼','吸血忍者'],
-  '魔法少女':['魔法少女','光之美少女','水手战士','猫猫战士','见习魔女','魔导师','装者'],
-  '人族':['歌姬','偶像','麻将少女','女武神','舞台少女','大小姐']
-};
+// 按当前种族从数据收集全部 type：去重 + 人数降序（同数按名序），1 人的类型也保留；
+// 编辑/新增/删除角色后随 render 即时反映
+function collectSubTypes(race){
+  if(!race) return [];
+  const cnt={};
+  data.forEach(c=>{ if(getRace(c)===race && c.type) cnt[c.type]=(cnt[c.type]||0)+1; });
+  return Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a] || a.localeCompare(b,'zh'));
+}
 // ===== 拼图两级选择（蔚蓝档案式：先角色封面 → 再选外观） =====
 let collageCharView = null;
 
@@ -1701,13 +1700,23 @@ function render(reset){
     `<button class="race-tab ${!activeRace?'active':''}" onclick="setRace('')">全部<span class="count">${data.length}</span></button>`+
     raceList.map(r=>`<button class="race-tab ${r===activeRace?'active':''}" onclick="setRace('${r}')">${r}<span class="count">${raceCounts[r]||0}</span></button>`).join('');
 
-  // 细分标签行（仅兽耳娘有狐/猫/犬/狼小分类；其余种族隐藏该行）
+  // 细分标签行（数据驱动，任务A 20261127）：按当前种族从数据收集 type（去重+人数降序带计数）；
+  // >12 种时折叠为前 12 高频 + 「展开全部(K)」，展开后含仅 1 人的类型；
+  // type 可能含中文括号/中点等特殊字符，一律 data-* 传参，不拼内联字符串
   const subBar=document.getElementById('subTypeBar');
-  const subs=SUBTYPES[activeRace]||[];
+  const subs=collectSubTypes(activeRace);
   if(subs.length){
     subBar.style.display='flex';
+    const cnt={};
+    data.forEach(c=>{ if(getRace(c)===activeRace && c.type) cnt[c.type]=(cnt[c.type]||0)+1; });
+    const shown = (subs.length<=12 || subTypesExpanded) ? subs : subs.slice(0,12);
+    const moreBtn = (subs.length>12 && !subTypesExpanded)
+      ? `<span class="tag" style="border-style:dashed;color:var(--text2)" onclick="toggleSubTypes()">展开全部(${subs.length}) ▼</span>` : '';
+    const lessBtn = (subs.length>12 && subTypesExpanded)
+      ? `<span class="tag" style="border-style:dashed;color:var(--text2)" onclick="toggleSubTypes()">收起 ▲</span>` : '';
     subBar.innerHTML=`<span class="tag ${!activeSubType?'active':''}" onclick="setSubType('')">全部</span>`
-      +subs.map(t=>`<span class="tag ${t===activeSubType?'active':''}" onclick="setSubType('${t}')">${t}</span>`).join('');
+      +shown.map(t=>`<span class="tag ${t===activeSubType?'active':''}" data-t="${esc(t)}" onclick="setSubType(this.dataset.t)">${esc(t)}<span class="sub-count">${cnt[t]}</span></span>`).join('')
+      +moreBtn+lessBtn;
   }else{
     subBar.style.display='none'; subBar.innerHTML='';
   }
@@ -2007,8 +2016,9 @@ function gmSave(){
 function toggleTags(){tagsExpanded=!tagsExpanded;render()}
 function toggleHistory(){historyExpanded=!historyExpanded;if(currentViewId)renderView(currentViewId)}
 function setTag(t){activeTag=t;render()}
-function setRace(r){activeRace=r;activeSubType='';render()}
-function setSubType(t){activeSubType=t;render()}
+function setRace(r){activeRace=r;activeSubType='';subTypesExpanded=false;render()}
+function setSubType(t){activeSubType=(activeSubType===t?'':t);render()}   // 再点已选中的可取消
+function toggleSubTypes(){subTypesExpanded=!subTypesExpanded;render()}
 function toggleStarFilter(){starFilter=!starFilter;document.getElementById('starFilterBtn').style.background=starFilter?'var(--accent2)':'';document.getElementById('starFilterBtn').style.color=starFilter?'#fff':'';render()}
 // 收藏：原地更新星标（不整页重渲染，避免分页重置跳回顶部）
 function toggleStar(id){
