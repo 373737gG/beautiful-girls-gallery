@@ -1,0 +1,1282 @@
+{
+ "さくらの雲＊スカアレットの恋": {
+  "v26664": {
+   "n": 16,
+   "chars": [
+    {
+     "cid": "/c90688",
+     "latin": "Kazami Tsukasa",
+     "kanji": "風見 司",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/08/109308.jpg",
+     "hair": "Brown, Short, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c90689",
+     "latin": "Chief",
+     "kanji": "所長",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/09/109309.jpg",
+     "hair": "Blond, Hair Beads, Sidehair, Spiky Bangs, Straight, Waist Length+"
+    },
+    {
+     "cid": "/c90691",
+     "latin": "Melissa",
+     "kanji": "メリッサ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/11/109311.jpg",
+     "hair": "Pink, Shoulder-length, Twin Tails"
+    },
+    {
+     "cid": "/c90692",
+     "latin": "Minakami Ren",
+     "kanji": "水神 蓮",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/12/109312.jpg",
+     "hair": "Brown, Long, Ponytail, Sidehair, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c90690",
+     "latin": "Shiraide Tooko",
+     "kanji": "不知出 遠子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/10/109310.jpg",
+     "hair": "Blue, Blunt Bangs, Curtained, Long, Sidehair, Straight, Twin Tails"
+    },
+    {
+     "cid": "/c91571",
+     "latin": "Araragi",
+     "kanji": "アララギ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/73/110373.jpg",
+     "hair": "Twin Tails, Waist Length+, White"
+    },
+    {
+     "cid": "/c91578",
+     "latin": "Captain Katou",
+     "kanji": "加藤大尉",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/80/110380.jpg",
+     "hair": "Black, Short"
+    },
+    {
+     "cid": "/c90698",
+     "latin": "Goudouji Chiyo",
+     "kanji": "郷堂寺 ちよ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/20/109320.jpg",
+     "hair": "Long, Violet"
+    },
+    {
+     "cid": "/c91577",
+     "latin": "Li-Mei",
+     "kanji": "リーメイ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/78/110378.jpg",
+     "hair": "Black, Odango, Parted to Side"
+    },
+    {
+     "cid": "/c91573",
+     "latin": "Makiri Kagetora",
+     "kanji": "真霧 影虎",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/75/110375.jpg",
+     "hair": "Long, Violet"
+    },
+    {
+     "cid": "/c91575",
+     "latin": "Nakamori",
+     "kanji": "中森",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/77/110377.jpg",
+     "hair": "Grey, Short"
+    },
+    {
+     "cid": "/c91576",
+     "latin": "Narita Gonzou",
+     "kanji": "成田 権造",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/79/110379.jpg",
+     "hair": "Grey, Moustache, Short"
+    },
+    {
+     "cid": "/c90697",
+     "latin": "Saegusa Mai",
+     "kanji": "三枝 マイ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/21/109321.jpg",
+     "hair": "Blue, Shoulder-length"
+    },
+    {
+     "cid": "/c91574",
+     "latin": "Sakurai Yukiha",
+     "kanji": "櫻井 雪葉",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/76/110376.jpg",
+     "hair": "Pink, Shoulder-length"
+    },
+    {
+     "cid": "/c91572",
+     "latin": "Shikura Bansai",
+     "kanji": "伏倉 万斎",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/87/110387.jpg",
+     "hair": "Brown, Shaggy, Short, Stubble"
+    },
+    {
+     "cid": "/c91579",
+     "latin": "Yagira Kazumi",
+     "kanji": "柳楽 一美",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/81/110381.jpg",
+     "hair": "Black, Short"
+    }
+   ]
+  },
+  "v33175": {
+   "n": 17,
+   "chars": [
+    {
+     "cid": "/c104900",
+     "latin": "Souma Jace",
+     "kanji": "ソーマ・ジェイス",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/66/126366.jpg",
+     "hair": "Blue, Short"
+    },
+    {
+     "cid": "/c104902",
+     "latin": "Arianna Heartbell",
+     "kanji": "アリアンナ・ハートベル",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/68/126368.jpg",
+     "hair": "Blue, Long, Side Bun"
+    },
+    {
+     "cid": "/c104905",
+     "latin": "Berka Triade",
+     "kanji": "ベルカ・トリアーデ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/70/126370.jpg",
+     "hair": "Black, Shoulder-length"
+    },
+    {
+     "cid": "/c104910",
+     "latin": "Mare Ashley-Pecker",
+     "kanji": "メア・アシュリーペッカー",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/72/126372.jpg",
+     "hair": "Ankle Length, Brown"
+    },
+    {
+     "cid": "/c104918",
+     "latin": "Ruby",
+     "kanji": "ルビイ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/79/126379.jpg",
+     "hair": "Black, Long, Multicolored, Red"
+    },
+    {
+     "cid": "/c104916",
+     "latin": "Carla Sylvia Quinburn",
+     "kanji": "カーラ・S・クィンバーン",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/77/126377.jpg",
+     "hair": "Pink, Ringlet, Waist Length+"
+    },
+    {
+     "cid": "/c104915",
+     "latin": "Carolina McLachlan",
+     "kanji": "キャロライナ・マクラクラン",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/76/126376.jpg",
+     "hair": "Braid, Violet, Waist Length+"
+    },
+    {
+     "cid": "/c104913",
+     "latin": "Charlotte Jerome",
+     "kanji": "シャーロット・ジェローム",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/75/126375.jpg",
+     "hair": "Brown, Waist Length+"
+    },
+    {
+     "cid": "/c141166",
+     "latin": "Dr. Gesellmann Ⅲ",
+     "kanji": "Dr.ゲゼルマンⅢ世",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/72/177672.jpg",
+     "hair": "Grey, Long"
+    },
+    {
+     "cid": "/c141169",
+     "latin": "Gimel Lordbane",
+     "kanji": "ギメル・ロードベイン",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/71/177671.jpg",
+     "hair": "Blond, Long"
+    },
+    {
+     "cid": "/c141164",
+     "latin": "Kirsten Hollowgrave",
+     "kanji": "キルスティン・ホロウグレイヴ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/73/177673.jpg",
+     "hair": "Long, Ponytail, White"
+    },
+    {
+     "cid": "/c104912",
+     "latin": "Markus von Leonstein",
+     "kanji": "マークス・フォン・レオンシュタイン",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/74/126374.jpg",
+     "hair": "Blond, Short"
+    },
+    {
+     "cid": "/c141162",
+     "latin": "Maynart Sky",
+     "kanji": "メイナート・スカイ",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/70/177670.jpg",
+     "hair": "Brown, Short"
+    },
+    {
+     "cid": "/c104917",
+     "latin": "Noa von Leonstein",
+     "kanji": "ノア・フォン・レオンシュタイン",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/78/126378.jpg",
+     "hair": "Blond, Long"
+    },
+    {
+     "cid": "/c141174",
+     "latin": "Sgt. Nestor",
+     "kanji": "ネスター軍曹",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/67/177667.jpg",
+     "hair": "Beard, Brown, Moustache, Short"
+    },
+    {
+     "cid": "/c104911",
+     "latin": "Veo",
+     "kanji": "ヴェオ",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/73/126373.jpg",
+     "hair": "Grey, Shoulder-length"
+    },
+    {
+     "cid": "/c141173",
+     "latin": "Victor Ray",
+     "kanji": "ヴィクター・レイ",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/69/177669.jpg",
+     "hair": "Brown, Short"
+    }
+   ]
+  }
+ },
+ "LOVELY×CATION": {
+  "v6682": {
+   "n": 5,
+   "chars": [
+    {
+     "cid": "/c10746",
+     "latin": "Amagase Yuuki",
+     "kanji": "天ヶ瀬 優希",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/87/12087.jpg",
+     "hair": "Curtained, Parted in Middle, Pink, Sidehair, Side Tail"
+    },
+    {
+     "cid": "/c10748",
+     "latin": "Inubousaki Aya",
+     "kanji": "犬吠埼 綾",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/88/12088.jpg",
+     "hair": "Intake, Ponytail, Shoulder-length, Sidehair"
+    },
+    {
+     "cid": "/c10750",
+     "latin": "Kurokawa Sera",
+     "kanji": "黒川 瀬良",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/90/12090.jpg",
+     "hair": "Asymmetrical Sidehair, Blue, Curtained, No Bangs, Parted in Middle, Short, Shoulder-length, Sidehair"
+    },
+    {
+     "cid": "/c10745",
+     "latin": "Nanasawa Yuni",
+     "kanji": "七沢 由仁",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/86/12086.jpg",
+     "hair": "Blue, Short, Sidehair, Straight"
+    },
+    {
+     "cid": "/c10749",
+     "latin": "Tsukioka Misasa",
+     "kanji": "月岡 三朝",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/89/12089.jpg",
+     "hair": "Blond, Sidehair, Spiky Bangs, Waist Length+, Wavy"
+    }
+   ]
+  },
+  "v10288": {
+   "n": 4,
+   "chars": [
+    {
+     "cid": "/c12592",
+     "latin": "Izumi Wakoto",
+     "kanji": "出水 和琴",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/07/15007.jpg",
+     "hair": "Ahoge, Black, Long, Parted to Side, Straight"
+    },
+    {
+     "cid": "/c12222",
+     "latin": "Narukawa Hime",
+     "kanji": "成川 姫",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/01/14401.jpg",
+     "hair": "Curtained, Long, Ponytail, Sidehair, Violet"
+    },
+    {
+     "cid": "/c12590",
+     "latin": "Nirasaki Hinata",
+     "kanji": "韮崎 日向",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/05/15005.jpg",
+     "hair": "Long, Pink, Straight, Twin Tails, Waist Length+"
+    },
+    {
+     "cid": "/c12591",
+     "latin": "Yoshinoya Seine",
+     "kanji": "吉野谷 星音",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/06/15006.jpg",
+     "hair": "Blond, Parted to Side, Sidehair, Straight, Waist Length+"
+    }
+   ]
+  }
+ },
+ "ご主人様、セイラに夢みたいないちゃラブご奉仕": {
+  "v37016": {
+   "n": 1,
+   "chars": [
+    {
+     "cid": "/c112138",
+     "latin": "Seira",
+     "kanji": "セイラ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/56/164456.jpg",
+     "hair": "Intake, Long, Twin Braids, Violet"
+    }
+   ]
+  }
+ },
+ "サヤガタリ-妖刀の約束-": {
+  "v64038": {
+   "n": 3,
+   "chars": [
+    {
+     "cid": "/c169567",
+     "latin": "Kanemori Touya",
+     "kanji": "鐘守 刀哉",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/33/199833.jpg",
+     "hair": ""
+    },
+    {
+     "cid": "/c169568",
+     "latin": "Aozakura Saya",
+     "kanji": "蒼桜 サヤ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/63/207563.jpg",
+     "hair": "Long, White"
+    },
+    {
+     "cid": "/c169569",
+     "latin": "Kanemori Rinko",
+     "kanji": "鐘守 凛子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/64/207564.jpg",
+     "hair": "Black, Waist Length+"
+    }
+   ]
+  }
+ },
+ "ディメンション凸ラバース!!": {
+  "v60663": {
+   "n": 9,
+   "chars": [
+    {
+     "cid": "/c161706",
+     "latin": "Houzuki Enju",
+     "kanji": "崩月 槐",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/14/192614.jpg",
+     "hair": "Black, Short"
+    },
+    {
+     "cid": "/c161705",
+     "latin": "Houzuki Suisen",
+     "kanji": "崩月 水仙",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/15/192615.jpg",
+     "hair": "Blue, Gradient Colored Hair, Grey, Waist Length+"
+    },
+    {
+     "cid": "/c161703",
+     "latin": "Kaiman Katan",
+     "kanji": "海漫 華淡",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/16/192616.jpg",
+     "hair": "Expressive Ahoge, Long, Red, Twin Tails"
+    },
+    {
+     "cid": "/c161704",
+     "latin": "Sophia Lancaster",
+     "kanji": "ソフィア・ランカスター",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/17/192617.jpg",
+     "hair": "Blond, Long"
+    },
+    {
+     "cid": "/c161702",
+     "latin": "Yoruno Sakura",
+     "kanji": "夜乃 桜",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/18/192618.jpg",
+     "hair": "Pink, Waist Length+, White"
+    },
+    {
+     "cid": "/c164969",
+     "latin": "Hatori Mio",
+     "kanji": "羽鳥 ミオ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/27/194427.jpg",
+     "hair": ""
+    },
+    {
+     "cid": "/c164971",
+     "latin": "Houzuki Hinoki",
+     "kanji": "崩月 桧木",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/32/194432.jpg",
+     "hair": "Grey"
+    },
+    {
+     "cid": "/c164970",
+     "latin": "Houzuki Kaede",
+     "kanji": "崩月 清楓",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/28/194428.jpg",
+     "hair": "Black"
+    },
+    {
+     "cid": "/c165910",
+     "latin": "Morimichi Yumeakira",
+     "kanji": "森道 夢明",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/14/195514.jpg",
+     "hair": ""
+    }
+   ]
+  }
+ },
+ "プラマイウォーズ": {
+  "v16339": {
+   "n": 13,
+   "chars": [
+    {
+     "cid": "/c41322",
+     "latin": "Kita Chihaya",
+     "kanji": "喜多 千早",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/48/73748.jpg",
+     "hair": "Black, Short, Straight, V Bangs"
+    },
+    {
+     "cid": "/c30653",
+     "latin": "Jinguu Aisa",
+     "kanji": "神宮 藍咲",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/32/36832.jpg",
+     "hair": "Blue, Long, Waist Length+"
+    },
+    {
+     "cid": "/c30654",
+     "latin": "Jinguu Minori",
+     "kanji": "神宮 実乃璃",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/33/36833.jpg",
+     "hair": "Long, Multiple Tails, Pink, Twin Tails"
+    },
+    {
+     "cid": "/c30652",
+     "latin": "Jinguu Tomoe",
+     "kanji": "神宮 巴",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/31/36831.jpg",
+     "hair": "Sidehair, Waist Length+, White"
+    },
+    {
+     "cid": "/c30650",
+     "latin": "Kita Kyouko",
+     "kanji": "喜多 境子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/29/36829.jpg",
+     "hair": "Orange, Twin Tails, Waist Length+"
+    },
+    {
+     "cid": "/c30651",
+     "latin": "Kita Mei",
+     "kanji": "喜多 メイ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/30/36830.jpg",
+     "hair": "Brown, Shaggy, Short"
+    },
+    {
+     "cid": "/c57180",
+     "latin": "Minazuki Mina",
+     "kanji": "水無月 未菜",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/96/73796.jpg",
+     "hair": "Long, Violet"
+    },
+    {
+     "cid": "/c30658",
+     "latin": "Minazuki Tokino",
+     "kanji": "水無月 時野",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/37/36837.jpg",
+     "hair": "Short, Violet"
+    },
+    {
+     "cid": "/c30656",
+     "latin": "Jinguu Naru",
+     "kanji": "神宮 夏瑠",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/35/36835.jpg",
+     "hair": "Curtained, Long, Red, Wavy"
+    },
+    {
+     "cid": "/c32595",
+     "latin": "Jinguu Tetsu",
+     "kanji": "神宮 哲",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/87/38987.jpg",
+     "hair": "Brown"
+    },
+    {
+     "cid": "/c31915",
+     "latin": "Kita Seijuurou",
+     "kanji": "喜多 清十郎",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/80/38180.jpg",
+     "hair": "Black"
+    },
+    {
+     "cid": "/c30655",
+     "latin": "Kita Shiho",
+     "kanji": "喜多 志保",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/34/36834.jpg",
+     "hair": "Blond, Short, Side Tail, Straight"
+    },
+    {
+     "cid": "/c31916",
+     "latin": "Kita Takashi",
+     "kanji": "喜多 たかし",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/81/38181.jpg",
+     "hair": "Black"
+    }
+   ]
+  }
+ },
+ "花束を君に贈ろう-Kinsenka-": {
+  "v54048": {
+   "n": 9,
+   "chars": [
+    {
+     "cid": "/c146474",
+     "latin": "Kanbara Tatsuki",
+     "kanji": "鎌原 竜起",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/94/171894.jpg",
+     "hair": "Red"
+    },
+    {
+     "cid": "/c146471",
+     "latin": "Tachibana Sai",
+     "kanji": "橘 才",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/91/171891.jpg",
+     "hair": "Black"
+    },
+    {
+     "cid": "/c146476",
+     "latin": "Andou Meme",
+     "kanji": "杏道 目々",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/96/171896.jpg",
+     "hair": "Black, Eye Covering, Twin Tails"
+    },
+    {
+     "cid": "/c146472",
+     "latin": "Benio Matsuri",
+     "kanji": "紅緒 祀",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/92/171892.jpg",
+     "hair": "White"
+    },
+    {
+     "cid": "/c146479",
+     "latin": "Benio Tsui",
+     "kanji": "紅緒 終",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/99/171899.jpg",
+     "hair": "Hime Cut, Violet"
+    },
+    {
+     "cid": "/c146473",
+     "latin": "Hitodenashi",
+     "kanji": "ヒトデナシ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/93/171893.jpg",
+     "hair": "White"
+    },
+    {
+     "cid": "/c146478",
+     "latin": "Kandori Yozora",
+     "kanji": "神鳥 夜空",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/98/171898.jpg",
+     "hair": "Braid, Gradient Colored Hair"
+    },
+    {
+     "cid": "/c146477",
+     "latin": "Kirishima Tsuyu",
+     "kanji": "霧島 梅雨",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/97/171897.jpg",
+     "hair": "Gradient Colored Hair, Green, Orange, Ponytail"
+    },
+    {
+     "cid": "/c146475",
+     "latin": "Tsukahara Ao",
+     "kanji": "塚原 碧",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/95/171895.jpg",
+     "hair": "Grey, Short"
+    }
+   ]
+  }
+ },
+ "Clover Day's": {
+  "v13325": {
+   "n": 14,
+   "chars": [
+    {
+     "cid": "/c17693",
+     "latin": "Takakura Yuuto",
+     "kanji": "鷹倉 優人",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/26/22526.jpg",
+     "hair": "Brown, Short, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c17620",
+     "latin": "Kagami Hekiru",
+     "kanji": "加賀美 ヘキル",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/51/22251.jpg",
+     "hair": "Long, Sidehair, Spiky Bangs, Twin Tails, Wavy, White"
+    },
+    {
+     "cid": "/c17621",
+     "latin": "Kagami Hikaru",
+     "kanji": "加賀美 ヒカル",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/52/22252.jpg",
+     "hair": "Braided Crown, Braid Hair Tie, Bun, Long, Sidehair, Spiky Bangs, Wavy, White"
+    },
+    {
+     "cid": "/c17686",
+     "latin": "Rindou Tsubame",
+     "kanji": "竜胆 つばめ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/24/22324.jpg",
+     "hair": "Ahoge, Curtained, Long, Parted to Side, Pink, Sidehair, Spiky Bangs, V Bangs, Wavy"
+    },
+    {
+     "cid": "/c17471",
+     "latin": "Takakura Anri",
+     "kanji": "鷹倉 杏璃",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/54/22254.jpg",
+     "hair": "Sidehair, Spiky Bangs, Straight, Twin Tails, Violet, Waist Length+"
+    },
+    {
+     "cid": "/c17470",
+     "latin": "Takakura Anzu",
+     "kanji": "鷹倉 杏鈴",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/53/22253.jpg",
+     "hair": "Ahoge, Blond, Ponytail, Sidehair, Spiky Bangs, Straight, V Bangs, Waist Length+"
+    },
+    {
+     "cid": "/c17685",
+     "latin": "Yuibashi Izumi",
+     "kanji": "結橋 泉",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/23/22323.jpg",
+     "hair": "Ahoge, Brown, Shoulder-length, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c17692",
+     "latin": "Asuka Rin",
+     "kanji": "飛鳥 凛",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/30/22330.jpg",
+     "hair": "Long, Ponytail, Sidehair, Spiky Bangs, Violet, Wavy"
+    },
+    {
+     "cid": "/c17694",
+     "latin": "Nodoka",
+     "kanji": "和",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/32/22332.jpg",
+     "hair": "Black, Parted in Middle, Shoulder-length, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c17691",
+     "latin": "Nogisaka Shion",
+     "kanji": "乃木坂 紫苑",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/29/22329.jpg",
+     "hair": "Black, Short, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c17688",
+     "latin": "Rindou Torakichi",
+     "kanji": "竜胆 虎吉",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/26/22326.jpg",
+     "hair": "Ahoge, Blond, Curtained, Dyed, Parted to Side, Short, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c17690",
+     "latin": "Saionji",
+     "kanji": "西園寺",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/28/22328.jpg",
+     "hair": "Blond, Long, No Bangs, Slicked Back, Straight"
+    },
+    {
+     "cid": "/c17687",
+     "latin": "Saionji Mizuho",
+     "kanji": "西園寺 瑞穂",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/25/22325.jpg",
+     "hair": "Blunt Bangs, Brown, Long, Straight, Twin Tails"
+    },
+    {
+     "cid": "/c17689",
+     "latin": "Takakura Yoshiomi",
+     "kanji": "鷹倉 義臣",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/27/22327.jpg",
+     "hair": "Brown, Goatee, Moustache, No Bangs, Short, Slicked Back, Straight"
+    }
+   ]
+  }
+ },
+ "顔のない月": {
+  "v240": {
+   "n": 11,
+   "chars": [
+    {
+     "cid": "/c20142",
+     "latin": "Hayama Kouichi",
+     "kanji": "羽山 浩一",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/85/24985.jpg",
+     "hair": "Brown, Short"
+    },
+    {
+     "cid": "/c20141",
+     "latin": "Azuma Io",
+     "kanji": "東 衣緒",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/49/165049.jpg",
+     "hair": "Blue, Short"
+    },
+    {
+     "cid": "/c20134",
+     "latin": "Harukawa Tomomi",
+     "kanji": "春川 知美",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/50/165050.jpg",
+     "hair": "Brown, Curtained, Parted in Middle, Shoulder-length, Twin Tails"
+    },
+    {
+     "cid": "/c20133",
+     "latin": "Kuraki Suzuna",
+     "kanji": "倉木 鈴菜",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/51/165051.jpg",
+     "hair": "Hime Cut, Ponytail, Straight, Violet, Waist Length+"
+    },
+    {
+     "cid": "/c20138",
+     "latin": "Kuraki Yuriko",
+     "kanji": "倉木 由利子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/52/165052.jpg",
+     "hair": "Grey, Ponytail, Sidehair, Waist Length+"
+    },
+    {
+     "cid": "/c20135",
+     "latin": "Kurihara Sayaka",
+     "kanji": "栗原 沙也加",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/53/165053.jpg",
+     "hair": "Blond, Intake, Short"
+    },
+    {
+     "cid": "/c20139",
+     "latin": "Sawaguchi Chikako",
+     "kanji": "沢口 千賀子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/54/165054.jpg",
+     "hair": "Green, Short, Spiky Bangs, Wavy"
+    },
+    {
+     "cid": "/c81354",
+     "latin": "Harukawa Gohei",
+     "kanji": "春川 五平",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/55/165055.jpg",
+     "hair": "Eye Covering, Goatee, Grey, Moustache, Parted to Side, Shoulder-length, Thick Eyebrows"
+    },
+    {
+     "cid": "/c81355",
+     "latin": "Harukawa Ippei",
+     "kanji": "春川 一平",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/56/165056.jpg",
+     "hair": "Goatee, Grey, Moustache, Short, Thick Eyebrows"
+    },
+    {
+     "cid": "/c81362",
+     "latin": "Kuraki Chiyo",
+     "kanji": "倉木 チヨ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/57/165057.jpg",
+     "hair": "Grey, Long, Sidehair, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c81358",
+     "latin": "Professor Motoyama",
+     "kanji": "本山教授",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/58/165058.jpg",
+     "hair": "Brown, Moustache, No Bangs, Short, Slicked Back"
+    }
+   ]
+  },
+  "v50076": {
+   "n": 11,
+   "chars": [
+    {
+     "cid": "/c155612",
+     "latin": "Hayama Kouichi",
+     "kanji": "羽山 浩一",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/87/184887.jpg",
+     "hair": "Brown"
+    },
+    {
+     "cid": "/c155620",
+     "latin": "Azuma Io",
+     "kanji": "東　衣緒",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/91/184891.jpg",
+     "hair": ""
+    },
+    {
+     "cid": "/c155614",
+     "latin": "Harukawa Tomomi",
+     "kanji": "春川 知美",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/89/184889.jpg",
+     "hair": "Brown, Curtained, Twin Tails"
+    },
+    {
+     "cid": "/c155613",
+     "latin": "Kuraki Suzuna",
+     "kanji": "倉木 鈴菜",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/88/184888.jpg",
+     "hair": "Black, Hime Cut, Ponytail"
+    },
+    {
+     "cid": "/c155622",
+     "latin": "Kuraki Yuriko",
+     "kanji": "倉木 由利子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/92/184892.jpg",
+     "hair": "Blond, Ponytail, Sidehair, Waist Length+"
+    },
+    {
+     "cid": "/c155615",
+     "latin": "Kurihara Sayaka",
+     "kanji": "栗原 沙也加",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/90/184890.jpg",
+     "hair": "Blond, Short"
+    },
+    {
+     "cid": "/c155623",
+     "latin": "Sawaguchi Chikako",
+     "kanji": "沢口 千賀子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/93/184893.jpg",
+     "hair": "Green, Short"
+    },
+    {
+     "cid": "/c159441",
+     "latin": "Harukawa Gohei",
+     "kanji": "春川五平",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/77/187777.jpg",
+     "hair": "Beard"
+    },
+    {
+     "cid": "/c159440",
+     "latin": "Harukawa Ippei",
+     "kanji": "春川一平",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/76/187776.jpg",
+     "hair": "Beard"
+    },
+    {
+     "cid": "/c159443",
+     "latin": "Kuraki Chiyo",
+     "kanji": "倉木チヨ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/79/187779.jpg",
+     "hair": "White"
+    },
+    {
+     "cid": "/c159439",
+     "latin": "Motoyama Shingo",
+     "kanji": "本山晋吾",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/75/187775.jpg",
+     "hair": ""
+    }
+   ]
+  }
+ },
+ "LOVEPICAL-POPPY！": {
+  "v48420": {
+   "n": 9,
+   "chars": [
+    {
+     "cid": "/c153845",
+     "latin": "Yaotome Tetsuya",
+     "kanji": "八乙女 哲也",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/13/180913.jpg",
+     "hair": ""
+    },
+    {
+     "cid": "/c133162",
+     "latin": "Kinugawa Miu",
+     "kanji": "衣川 美卯",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/33/156733.jpg",
+     "hair": "Black, Kemonomimi, Waist Length+"
+    },
+    {
+     "cid": "/c133163",
+     "latin": "Kotobuki Tamaki",
+     "kanji": "寿 珠祈",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/34/156734.jpg",
+     "hair": "Ankle Length, Blond, Blunt Bangs, Braid"
+    },
+    {
+     "cid": "/c133160",
+     "latin": "Oumi Nozomi",
+     "kanji": "近江 希未",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/31/156731.jpg",
+     "hair": "Ahoge, Braid, Pink, Shoulder-length"
+    },
+    {
+     "cid": "/c133161",
+     "latin": "Yaotome Suzuka",
+     "kanji": "八乙女 涼花",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/32/156732.jpg",
+     "hair": "Blue, Waist Length+"
+    },
+    {
+     "cid": "/c156241",
+     "latin": "Arakuma Yoshiharu",
+     "kanji": "荒熊 義春",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/81/190581.jpg",
+     "hair": "Bald, Goatee"
+    },
+    {
+     "cid": "/c133164",
+     "latin": "Okai Tanpopo",
+     "kanji": "岡井 たんぽぽ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/35/156735.jpg",
+     "hair": "Antenna, Blue, Gradient Colored Hair, Long, Thick Eyebrows, Twin Tails, Violet"
+    },
+    {
+     "cid": "/c133165",
+     "latin": "Urushihara Ayako",
+     "kanji": "漆原 綾子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/36/156736.jpg",
+     "hair": "Blue, Shoulder-length"
+    },
+    {
+     "cid": "/c156240",
+     "latin": "Friend",
+     "kanji": "友人",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/40/190740.jpg",
+     "hair": ""
+    }
+   ]
+  },
+  "v53208": {
+   "n": 7,
+   "chars": [
+    {
+     "cid": "/c153845",
+     "latin": "Yaotome Tetsuya",
+     "kanji": "八乙女 哲也",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/13/180913.jpg",
+     "hair": ""
+    },
+    {
+     "cid": "/c133162",
+     "latin": "Kinugawa Miu",
+     "kanji": "衣川 美卯",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/33/156733.jpg",
+     "hair": "Black, Kemonomimi, Waist Length+"
+    },
+    {
+     "cid": "/c133163",
+     "latin": "Kotobuki Tamaki",
+     "kanji": "寿 珠祈",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/34/156734.jpg",
+     "hair": "Ankle Length, Blond, Blunt Bangs, Braid"
+    },
+    {
+     "cid": "/c133164",
+     "latin": "Okai Tanpopo",
+     "kanji": "岡井 たんぽぽ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/35/156735.jpg",
+     "hair": "Antenna, Blue, Gradient Colored Hair, Long, Thick Eyebrows, Twin Tails, Violet"
+    },
+    {
+     "cid": "/c133160",
+     "latin": "Oumi Nozomi",
+     "kanji": "近江 希未",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/31/156731.jpg",
+     "hair": "Ahoge, Braid, Pink, Shoulder-length"
+    },
+    {
+     "cid": "/c133165",
+     "latin": "Urushihara Ayako",
+     "kanji": "漆原 綾子",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/36/156736.jpg",
+     "hair": "Blue, Shoulder-length"
+    },
+    {
+     "cid": "/c133161",
+     "latin": "Yaotome Suzuka",
+     "kanji": "八乙女 涼花",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/32/156732.jpg",
+     "hair": "Blue, Waist Length+"
+    }
+   ]
+  }
+ },
+ "てんぷれっ！！": {
+  "v22357": {
+   "n": 9,
+   "chars": [
+    {
+     "cid": "/c66911",
+     "latin": "Fujimiya Rinne",
+     "kanji": "藤宮 凜音",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/40/80540.jpg",
+     "hair": "Black, Blunt Bangs, Intake, Kemonomimi, Long, Odango, Tiny Braid"
+    },
+    {
+     "cid": "/c66909",
+     "latin": "Koiwai Sena",
+     "kanji": "恋祝 星七",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/38/80538.jpg",
+     "hair": "Braided Headband, Hair Loopies, Odango, Pink, Sidehair, Straight, V Bangs, Waist Length+, Wavy"
+    },
+    {
+     "cid": "/c66910",
+     "latin": "Kosaka Miyori",
+     "kanji": "古坂 未依",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/39/80539.jpg",
+     "hair": "Antenna, Kemonomimi, Parted to Side, Sidehair, Straight, Twin Tails, V Bangs, Violet, Waist Length+"
+    },
+    {
+     "cid": "/c66908",
+     "latin": "Sakurai Shio",
+     "kanji": "櫻井 詩央",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/37/80537.jpg",
+     "hair": "Intake, Orange, Shoulder-length, Straight, Twin Tails, V Bangs"
+    },
+    {
+     "cid": "/c68423",
+     "latin": "Komatsu Yuuki",
+     "kanji": "小松 優希",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/73/82473.jpg",
+     "hair": "Red, Shoulder-length, Side Tail, Wavy"
+    },
+    {
+     "cid": "/c68424",
+     "latin": "Manaka Wakaba",
+     "kanji": "真中 若葉",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/74/82474.jpg",
+     "hair": "Ahoge, Brown, Short, Sidehair, Side Tail"
+    },
+    {
+     "cid": "/c67245",
+     "latin": "Matsuri",
+     "kanji": "茉理お嬢様",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/72/80972.jpg",
+     "hair": "Blue, Parted to Side, Sidehair, Twin Tails, Wavy"
+    },
+    {
+     "cid": "/c67246",
+     "latin": "Mochizuki Ruri",
+     "kanji": "望月 ルリ",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/73/80973.jpg",
+     "hair": "Green, Intake, Sidehair, V Bangs, Waist Length+"
+    },
+    {
+     "cid": "/c67247",
+     "latin": "Sugino Shuuta",
+     "kanji": "杉野 柊太",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/74/80974.jpg",
+     "hair": "Blue, Parted in Middle"
+    }
+   ]
+  }
+ },
+ "出会って5分は俺のもの！": {
+  "v23388": {
+   "n": 9,
+   "chars": [
+    {
+     "cid": "/c72521",
+     "latin": "Kurose Yuuma",
+     "kanji": "黒瀬 悠真",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/97/117597.jpg",
+     "hair": "Ahoge, Black, Short, Spiky Bangs, Straight, V Bangs"
+    },
+    {
+     "cid": "/c72526",
+     "latin": "Hiiragi Hakua",
+     "kanji": "柊 白亜",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/08/87808.jpg",
+     "hair": "Ahoge, Ankle Length, Braided Hair Loopies, Sidehair, Spiky Bangs, Straight, Twin Braids, V Bangs, White"
+    },
+    {
+     "cid": "/c72525",
+     "latin": "Kurebayashi Kanon",
+     "kanji": "紅林 花音",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/07/87807.jpg",
+     "hair": "Bob Cut, Claret, Long, Shoulder-length, Side Tail, Spiky Bangs"
+    },
+    {
+     "cid": "/c72523",
+     "latin": "Kurose Sakura",
+     "kanji": "黒瀬 桜良",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/05/87805.jpg",
+     "hair": "Black, Sidehair, Spiky Bangs, Straight, Twin Tails, V Bangs, Wavy"
+    },
+    {
+     "cid": "/c72522",
+     "latin": "Mitsui Ruri",
+     "kanji": "光井 瑠璃",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/04/87804.jpg",
+     "hair": "Ahoge, Blue, Braid, Parted to Side, Side Tail, Spiky Bangs, Twin Tails, Waist Length+"
+    },
+    {
+     "cid": "/c72524",
+     "latin": "Yamabuki Noa",
+     "kanji": "山吹 ノア",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/06/87806.jpg",
+     "hair": "Blond, Blunt Bangs, Shaggy, Side Tail, Waist Length+"
+    },
+    {
+     "cid": "/c72528",
+     "latin": "Abe Kurumi",
+     "kanji": "安部 胡桃",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/10/87810.jpg",
+     "hair": "Brown, Kemonomimi, Long, Parted in Middle, Short, Sidehair, Spiky Bangs, Straight"
+    },
+    {
+     "cid": "/c72527",
+     "latin": "Shinonome Azusa",
+     "kanji": "東雲 梓",
+     "sex": "Female",
+     "img": "https://t.vndb.org/ch/09/87809.jpg",
+     "hair": "Brown, Parted to Side, Shoulder-length, Twin Tails, Wavy"
+    },
+    {
+     "cid": "/c72529",
+     "latin": "Shirogane Kanato",
+     "kanji": "白銀 奏斗",
+     "sex": "Male",
+     "img": "https://t.vndb.org/ch/11/87811.jpg",
+     "hair": "Brown, Eye Covering, Parted to Side, Short, Straight, V Bangs"
+    }
+   ]
+  }
+ }
+}

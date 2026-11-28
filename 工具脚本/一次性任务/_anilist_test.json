@@ -1,0 +1,1 @@
+{"errors":[{"message":"Field \"media\" argument \"format\" requires type MediaFormat, found VISUAL_NOVEL.","status":400,"locations":[{"line":1,"column":78}]}],"data":null}

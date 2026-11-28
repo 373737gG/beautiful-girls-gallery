@@ -1,0 +1,62 @@
+{
+ "藤林杏": {
+  "series": "CLANNAD",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "坂上智代": {
+  "series": "CLANNAD",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "川澄舞": {
+  "series": "Kanon",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "泽渡真琴": {
+  "series": "Kanon",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "远野美凪": {
+  "series": "AIR",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "来谷唯湖": {
+  "series": "Little Busters!",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "神北小毬": {
+  "series": "Little Busters!",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "空门苍": {
+  "series": "Summer Pockets",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "紬·文德斯": {
+  "series": "Summer Pockets",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "久岛鸥": {
+  "series": "Summer Pockets",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "朝武芳乃": {
+  "series": "Senren Banka",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "常陆茉子": {
+  "series": "Senren Banka",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "丛雨": {
+  "series": "Senren Banka",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "绫地宁宁": {
+  "series": "Sabbat of the Witch",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "因幡巡": {
+  "series": "Sabbat of the Witch",
+  "error": "HTTP Error 400: Bad Request"
+ }
+}

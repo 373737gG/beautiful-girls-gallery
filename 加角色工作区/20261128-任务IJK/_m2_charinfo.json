@@ -1,0 +1,2324 @@
+{
+ "B10": {
+  "c90692": {
+   "cid": "c90692",
+   "kanji": "水神 蓮",
+   "cv_jp": [
+    "如月 たま",
+    "櫻 弥恵"
+   ],
+   "cv_latin": [
+    "Kisaragi Tama",
+    "Sakura Yae"
+   ],
+   "desc": "Specialty: Abacus, making sweets Hobby: Origami, sketching Likes: Siberia Dislikes: Omiai A girl raised in a downtown area who attends an all-girls school in Asakusa. Although she has a well-behaved personality, she is overflowed by curiosity in romance and opposite sex due to the current trends. Since she has no knowledge about foreign countries like Chief or Tooko, the presence of Tsukasa who came from the modern day extremely excites Ren. \"Oh, no... how disgraceful I am, wanting to see a boy's nether region.\"",
+   "img": "https://t.vndb.org/ch/12/109312.jpg",
+   "traits": {
+    "Hair": [
+     "Brown",
+     "Long",
+     "Ponytail",
+     "Sidehair",
+     "Spiky Bangs",
+     "Straight"
+    ],
+    "Eyes": [
+     "Brown"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Ankle Boots",
+     "Hair Ribbon",
+     "Hakama",
+     "Kimono",
+     "Skirt",
+     "Sweater"
+    ],
+    "Items": [
+     "Bicycle"
+    ],
+    "Personality": [
+     "Closet Pervert",
+     "Watashi"
+    ],
+    "Role": [
+     "High School Student",
+     "Pet Owner"
+    ],
+    "Engages in": [
+     "Painting"
+    ],
+    "Subject of": [
+     "Teasing"
+    ]
+   }
+  },
+  "c90691": {
+   "cid": "c90691",
+   "kanji": "メリッサ",
+   "cv_jp": [
+    "花宮 すい",
+    "栗坂 南美"
+   ],
+   "cv_latin": [
+    "Hanamiya Sui",
+    "Kurisaka Minami"
+   ],
+   "desc": "Specialty: Brewing black tea Hobby: None in particular Likes: Toys Dislikes: Ghost A maid employed in Tooko's mansion. She claims to be an orthodox Victorian maid and is a top-notch house keeper. Above all, her brewed black tea is a perfection that even Chief is made growl by it, but the only dish she can cook is Fish and Chips. \"Today's lunch is Herbal Tea and Fish and Chips. Please be glad to take a partake.\" &lt;hidden by spoiler settings&gt;",
+   "img": "https://t.vndb.org/ch/11/109311.jpg",
+   "traits": {
+    "Hair": [
+     "Pink",
+     "Shoulder-length",
+     "Twin Tails"
+    ],
+    "Eyes": [
+     "Pink"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Teen"
+    ],
+    "Clothes": [
+     "Dress",
+     "Hairpin",
+     "Kimono",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Ribbon Hair Tie"
+    ],
+    "Items": [
+     "Toy"
+    ],
+    "Personality": [
+     "Keigo",
+     "Loyal",
+     "Third Person",
+     "Watashi"
+    ],
+    "Role": [
+     "Maid"
+    ],
+    "Engages in": [
+     "Cooking"
+    ]
+   }
+  },
+  "c90689": {
+   "cid": "c90689",
+   "kanji": "所長",
+   "cv_jp": [
+    "猫田 みけ",
+    "優希 知冴"
+   ],
+   "cv_latin": [
+    "Nekota Mike",
+    "Yuuki Chisa"
+   ],
+   "desc": "Specialty: Baritsu, violin, swimming, pick-pocketing, golf, keepie uppie, lock picking, speaking without thinking, horsemanship, tennis Hobby: Counting revenues and expenditures Likes: Money, Sherlock Holmes series Dislikes: Unhygienic conditions​ A British woman who runs the \"Cherry Detective Office\" in the imperial capital. Although she undertakes various projects ranging from finding lost items to affairs investigation, the office's financial situation is always in dire. Although her peculiar appearance often stands out, she doesn't seem to care. \"Well now, let's start the Resolution Part, shall we.\" &lt;hidden by spoiler settings&gt;",
+   "img": "https://t.vndb.org/ch/09/109309.jpg",
+   "traits": {
+    "Hair": [
+     "Blond",
+     "Hair Beads",
+     "Sidehair",
+     "Spiky Bangs",
+     "Straight",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Blue"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Coat",
+     "Deerstalker",
+     "Loafers",
+     "Miniskirt",
+     "Necktie",
+     "Nightgown",
+     "Pantyhose",
+     "Pleated Skirt",
+     "Shirt",
+     "Torn Pantyhose (damaged)",
+     "Vest"
+    ],
+    "Items": [
+     "Lollipop"
+    ],
+    "Personality": [
+     "Blunt",
+     "Money Lover",
+     "Overconfident",
+     "Protective",
+     "Sly",
+     "Watashi"
+    ],
+    "Role": [
+     "British",
+     "Detective",
+     "Employer",
+     "Temporary Protagonist"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Drinking",
+     "Investigation",
+     "Martial Arts"
+    ],
+    "Subject of": [
+     "Debt"
+    ]
+   }
+  },
+  "c10746": {
+   "cid": "c10746",
+   "kanji": "天ヶ瀬 優希",
+   "cv_jp": [
+    "海乃 奏多"
+   ],
+   "cv_latin": [
+    "Umino Kanata"
+   ],
+   "desc": "The protagonist's classmate who is very popular, has good grades and is good at sports.",
+   "img": "https://t.vndb.org/ch/87/12087.jpg",
+   "traits": {
+    "Hair": [
+     "Curtained",
+     "Parted in Middle",
+     "Pink",
+     "Side Tail",
+     "Sidehair"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Cheerleading Uniform",
+     "Ribbon Hair Tie",
+     "Ribbon Tie",
+     "Sailor School Uniform",
+     "Sandals",
+     "School Uniform",
+     "Sport Bloomers",
+     "Thigh-high Stockings"
+    ],
+    "Items": [
+     "Microphone"
+    ],
+    "Personality": [
+     "Assertive",
+     "Curious",
+     "Energetic",
+     "Friendly",
+     "Ignorant",
+     "Naive",
+     "Pretending",
+     "Smart",
+     "Watashi"
+    ],
+    "Role": [
+     "Cheerleader",
+     "Classmate",
+     "Daughter",
+     "Eleventh Grader",
+     "Honor Student",
+     "Multilingual",
+     "Ojousama",
+     "Popular",
+     "Student Council Member"
+    ],
+    "Engages in": [
+     "Ballet",
+     "Singing"
+    ]
+   }
+  },
+  "c10748": {
+   "cid": "c10748",
+   "kanji": "犬吠埼 綾",
+   "cv_jp": [
+    "愛原 ちづる"
+   ],
+   "cv_latin": [
+    "Aihara Chizuru"
+   ],
+   "desc": "The protagonist's kouhai who always keeps her distance from the others.",
+   "img": "https://t.vndb.org/ch/88/12088.jpg",
+   "traits": {
+    "Hair": [
+     "Intake",
+     "Ponytail",
+     "Shoulder-length",
+     "Sidehair"
+    ],
+    "Eyes": [
+     "Brown",
+     "Tsurime"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Small Breasts",
+     "Teen"
+    ],
+    "Clothes": [
+     "Furisode",
+     "Pantyhose",
+     "Sailor School Uniform",
+     "Shirt",
+     "Short Shorts",
+     "Shorts",
+     "Sport Bloomers",
+     "Thigh-high Stockings"
+    ],
+    "Personality": [
+     "Antisocial",
+     "Competitive",
+     "Confident",
+     "Kuudere",
+     "Loner",
+     "Nature Lover",
+     "Taciturn",
+     "Watashi"
+    ],
+    "Role": [
+     "Gamer",
+     "Kouhai",
+     "Tenth Grader"
+    ]
+   }
+  },
+  "c10749": {
+   "cid": "c10749",
+   "kanji": "月岡 三朝",
+   "cv_jp": [
+    "まき いづみ"
+   ],
+   "cv_latin": [
+    "Maki Izumi"
+   ],
+   "desc": "The school's new PE teacher who is also the swimming club's adviser.",
+   "img": "https://t.vndb.org/ch/89/12089.jpg",
+   "traits": {
+    "Hair": [
+     "Blond",
+     "Sidehair",
+     "Spiky Bangs",
+     "Waist Length+",
+     "Wavy"
+    ],
+    "Eyes": [
+     "Tareme"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Low Alcohol Tolerance",
+     "Pale",
+     "Slim",
+     "Young-adult"
+    ],
+    "Clothes": [
+     "Ballerina Shoes",
+     "Blouse",
+     "Clothing with Ribbons",
+     "Cowboy Hat",
+     "Headband",
+     "Jacket",
+     "One Piece Swimsuit",
+     "Skirt",
+     "Tracksuit"
+    ],
+    "Personality": [
+     "Airhead",
+     "Assertive",
+     "Cheerful",
+     "Clumsy",
+     "Kind",
+     "Watashi"
+    ],
+    "Role": [
+     "Daughter",
+     "Kouhai",
+     "PE Teacher",
+     "Popular",
+     "Student Club Advisor",
+     "Volunteer Worker"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Cosplay",
+     "Drinking",
+     "Swimming"
+    ]
+   }
+  },
+  "c112138": {
+   "cid": "c112138",
+   "kanji": "セイラ",
+   "cv_jp": [
+    "花影 蛍"
+   ],
+   "cv_latin": [
+    "Hanakage Hotaru"
+   ],
+   "desc": "A maid in Haruto's dreams.",
+   "age": "21",
+   "img": "https://t.vndb.org/ch/56/164456.jpg",
+   "traits": {
+    "Hair": [
+     "Intake",
+     "Long",
+     "Twin Braids",
+     "Violet"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim"
+    ],
+    "Clothes": [
+     "Garter Belt Stockings",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Ribbon Hair Tie",
+     "Turtleneck Sweater"
+    ],
+    "Items": [
+     "Teacup",
+     "Tray"
+    ],
+    "Personality": [
+     "Kind",
+     "Shy"
+    ],
+    "Role": [
+     "Figment",
+     "Maid"
+    ],
+    "Engages in": [
+     "Cooking"
+    ]
+   }
+  },
+  "c169568": {
+   "cid": "c169568",
+   "kanji": "蒼桜 サヤ",
+   "cv_jp": [
+    "楠木 ともり"
+   ],
+   "cv_latin": [
+    "Kusunoki Tomori"
+   ],
+   "img": "https://t.vndb.org/ch/63/207563.jpg",
+   "traits": {
+    "Hair": [
+     "Long",
+     "White"
+    ],
+    "Clothes": [
+     "Bell (accessory)",
+     "Bracelet",
+     "Miko's Dress",
+     "Ribbon Hair Wrap",
+     "Sailor School Uniform",
+     "String Ribbon Tie"
+    ],
+    "Items": [
+     "Katana"
+    ],
+    "Personality": [
+     "Old-fashioned",
+     "Puffy",
+     "Sweets Lover"
+    ],
+    "Role": [
+     "Miko",
+     "Title Character"
+    ],
+    "Engages in": [
+     "Bad Cooking",
+     "Fighting"
+    ],
+    "Subject of": [
+     "Sealing"
+    ]
+   }
+  },
+  "c161702": {
+   "cid": "c161702",
+   "kanji": "夜乃 桜",
+   "cv_jp": [
+    "北大路 ゆき"
+   ],
+   "cv_latin": [
+    "Kitaooji Yuki"
+   ],
+   "desc": "The cool and isolated, \"Academy's\" strongest student council president. Because she possesses extraordinary, superhuman strength, others tend to keep distance from her. She struggles with understanding the feelings of others, so she has very few friends. Believing that if someone weak is going to get hurt, it should be her—the strong one—who takes the blow instead, she prefers to take on missions completely alone. She possesses an anti-reality internal organ known as the \"Indigo Heart\" (藍の心臓), and her life is being targeted by the Houzuki family of mages. B.E.G. Look Upon the Rubble (瓦礫を見ろ) &lt;Widow Maker&gt; A pile bunker that stops the time of any object it touches. Combined with Yoruno Sakura's already extraordinary physical capabilities, this is an ultimate \"strongest\" ability where even the slightest touch means checkmate for the opponent. [Translated from official website]",
+   "img": "https://t.vndb.org/ch/18/192618.jpg",
+   "traits": {
+    "Hair": [
+     "Pink",
+     "Waist Length+",
+     "White"
+    ],
+    "Eyes": [
+     "Teal"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Small Breasts",
+     "Teen"
+    ],
+    "Clothes": [
+     "Fishnet Thigh-high Stockings",
+     "School Uniform",
+     "Wedding Dress"
+    ],
+    "Role": [
+     "Student Council President"
+    ],
+    "Subject of": [
+     "Massage"
+    ]
+   }
+  },
+  "c161703": {
+   "cid": "c161703",
+   "kanji": "海漫 華淡",
+   "cv_jp": [
+    "みたか りん"
+   ],
+   "cv_latin": [
+    "Mitaka Rin"
+   ],
+   "desc": "An upbeat, high-tension, and proactively romantic kouhai girl. Her favorite things are romance reality TV shows. Her least favorite things are pill bugs. She is highly social and cooperative—a total monster when it comes to communication skills. Though she has never actually been in love before, a boy (Houzuki Enju) who perfectly matches her ideal image of \"If I were to date someone, I'd want a guy like this~\" just happened to move in next door. She is deeply interested in Enju and is eager to become close with him. However, she doesn't know yet what kind of secrets are hidden beneath his surface. B.E.G. Red Blade (赤刀) &lt;Trauma Core&gt; A chainsaw that tears targets into pieces and restores them back to their original state. The objects chopped to pieces suffer no actual harm, and their fundamental properties are preserved. She can even sever her own arm and control it remotely. [Trans",
+   "img": "https://t.vndb.org/ch/16/192616.jpg",
+   "traits": {
+    "Hair": [
+     "Expressive Ahoge",
+     "Long",
+     "Red",
+     "Twin Tails"
+    ],
+    "Eyes": [
+     "Red"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Choker",
+     "Garter Belt Stockings",
+     "Hairpin",
+     "Loose Socks",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Pajamas",
+     "Ribbon Hair Tie",
+     "Ribbon Tie",
+     "School Uniform",
+     "Wristband"
+    ],
+    "Items": [
+     "Chainsaw"
+    ],
+    "Personality": [
+     "Atashi",
+     "Energetic",
+     "Funny"
+    ],
+    "Role": [
+     "Kouhai",
+     "Neighbor",
+     "Part-time Worker",
+     "Student Council Member"
+    ],
+    "Engages in": [
+     "Massage"
+    ]
+   }
+  },
+  "c161704": {
+   "cid": "c161704",
+   "kanji": "ソフィア・ランカスター",
+   "cv_jp": [
+    "葉月 ひかり"
+   ],
+   "cv_latin": [
+    "Hazuki Hikari"
+   ],
+   "desc": "A proud young lady of noble birth. She possesses immense pride and hates to lose. She has a deeply caring nature with the disposition of an older sister. Once she takes a liking to someone, she just can't help but fuss over and take care of them. While she is a beautiful and elegant young woman, it seems there is some sort of secret regarding her family home...? If you follow her, you will likely never lose your way. She possesses a certain kind of charisma that draws people in. B.E.G. Covenant of the Rose (薔薇の盟約) &lt;Wet Job&gt; A homing rapier that multiplies as it takes more harm or damage. The longer a battle drags on, the stronger it becomes, executing both offense and defense flawlessly. An ability born from the sheer will to protect what is precious to her at all costs. [Translated from official website]",
+   "img": "https://t.vndb.org/ch/17/192617.jpg",
+   "traits": {
+    "Hair": [
+     "Blond",
+     "Long"
+    ],
+    "Eyes": [
+     "Green"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Garter Belt Stockings",
+     "Maid's Dress",
+     "Ribbon Hair Tie"
+    ],
+    "Personality": [
+     "Honorable",
+     "Kind"
+    ],
+    "Role": [
+     "Student Council Vice President"
+    ]
+   }
+  },
+  "c161705": {
+   "cid": "c161705",
+   "kanji": "崩月 水仙",
+   "cv_jp": [
+    "しましまはかせ"
+   ],
+   "cv_latin": [
+    "Shimashima Hakase"
+   ],
+   "desc": "Houzuki Enju's little sister. She is tall and boasts a model-like physique. Her primary role is acting as Enju's assistant, and she is constantly keeping an eye on him. While she completely lacked talent as a mage, her physical capabilities are high. Because she knows her older brother is bound to the Houzuki family on her account, she has firmly resolved to take Enju's side no matter what happens. She has an extreme brother complex, yet she never lets her romantic feelings for him leak out. She refers to herself as a \"little sister ninja maid\", but what exactly a ninja maid is supposed to be remains a mystery. Magic Tool Cursed Blade \"Zankyou\" (妖刀『残響』) In the era before humanity acquired B.E.G., a \"Cursed Blade\" was the primary means for warriors to combat monsters. It is a rusted weapon from a bygone era, but better than nothing at all. [Translated from official website]",
+   "img": "https://t.vndb.org/ch/15/192615.jpg",
+   "traits": {
+    "Hair": [
+     "Blue",
+     "Gradient Colored Hair",
+     "Grey",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Amber"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Role": [
+     "Maid",
+     "Ninja",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Cooking"
+    ]
+   }
+  },
+  "c30653": {
+   "cid": "c30653",
+   "kanji": "神宮 藍咲",
+   "cv_jp": [
+    "三代 眞子",
+    "米澤 円"
+   ],
+   "cv_latin": [
+    "Mishiro Mako",
+    "Yonezawa Madoka"
+   ],
+   "img": "https://t.vndb.org/ch/32/36832.jpg",
+   "traits": {
+    "Hair": [
+     "Blue",
+     "Long",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Green"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "School Uniform",
+     "Thigh-high Stockings",
+     "Towel"
+    ],
+    "Personality": [
+     "Atashi",
+     "Energetic",
+     "Funny",
+     "Idiot",
+     "Mischievous",
+     "Sweets Lover",
+     "Tomboy"
+    ],
+    "Role": [
+     "Bad Student",
+     "Butt Monkey",
+     "Classmate",
+     "Daughter",
+     "Eleventh Grader",
+     "Full Sister",
+     "Kouhai",
+     "Middle Sister",
+     "Older Sister",
+     "Senpai",
+     "Younger Sister"
+    ]
+   }
+  },
+  "c30654": {
+   "cid": "c30654",
+   "kanji": "神宮 実乃璃",
+   "cv_jp": [
+    "岡嶋 妙",
+    "遠野 そよぎ"
+   ],
+   "cv_latin": [
+    "Okajima Tae",
+    "Toono Soyogi"
+   ],
+   "img": "https://t.vndb.org/ch/33/36833.jpg",
+   "traits": {
+    "Hair": [
+     "Long",
+     "Multiple Tails",
+     "Pink",
+     "Twin Tails"
+    ],
+    "Eyes": [
+     "Brown"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Knee-high Socks",
+     "Pajamas",
+     "School Uniform",
+     "Swimsuit"
+    ],
+    "Personality": [
+     "Assertive",
+     "Classic Tsundere",
+     "Emotional",
+     "Rude",
+     "Shy"
+    ],
+    "Role": [
+     "Classmate",
+     "Daughter",
+     "Full Sister",
+     "Gamer",
+     "High School Student",
+     "Kouhai",
+     "Schoolmate",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Shopping"
+    ]
+   }
+  },
+  "c30652": {
+   "cid": "c30652",
+   "kanji": "神宮 巴",
+   "cv_jp": [
+    "桃山 いおん",
+    "長妻 樹里"
+   ],
+   "cv_latin": [
+    "Momoyama Ion",
+    "Nagatsuma Juri"
+   ],
+   "img": "https://t.vndb.org/ch/31/36831.jpg",
+   "traits": {
+    "Hair": [
+     "Sidehair",
+     "Waist Length+",
+     "White"
+    ],
+    "Eyes": [
+     "Brown",
+     "Pink"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Coat",
+     "Hair Flower",
+     "Haori",
+     "Miniskirt",
+     "Necklace",
+     "Over The Knee Socks",
+     "Pajamas",
+     "Pareo",
+     "Pendant Necklace",
+     "Ribbon Headband",
+     "School Uniform",
+     "Short Shorts",
+     "Strapless Swimsuit",
+     "Sweater",
+     "Thigh-high Boots"
+    ],
+    "Items": [
+     "Popsicle"
+    ],
+    "Personality": [
+     "Arrogant",
+     "Assertive",
+     "Blunt",
+     "Competitive",
+     "Confident",
+     "Dishonest",
+     "Haraguro",
+     "Manipulative",
+     "Money Lover",
+     "Selfish",
+     "Watashi"
+    ],
+    "Role": [
+     "Daughter",
+     "Full Sister",
+     "Older Sister",
+     "Popular",
+     "Rival",
+     "Senpai",
+     "Transfer Student",
+     "Twelfth Grader"
+    ],
+    "Engages in": [
+     "Manipulation",
+     "Seduction",
+     "Teasing"
+    ]
+   }
+  },
+  "c30650": {
+   "cid": "c30650",
+   "kanji": "喜多 境子",
+   "cv_jp": [
+    "春河 あかり"
+   ],
+   "cv_latin": [
+    "Harukawa Akari"
+   ],
+   "desc": "Chihaya's older twin sister. She calls him Chii-kun and is jealous of any girl who gets near her younger twin brother. Sometimes gets angry and lectures the Jinguu sisters.",
+   "img": "https://t.vndb.org/ch/29/36829.jpg",
+   "traits": {
+    "Hair": [
+     "Orange",
+     "Twin Tails",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Brown",
+     "Violet"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Small Breasts",
+     "Teen"
+    ],
+    "Clothes": [
+     "Hair Tie",
+     "One Piece Swimsuit",
+     "Pajamas",
+     "Pantyhose",
+     "School Uniform"
+    ],
+    "Personality": [
+     "Assertive",
+     "Brother Complex",
+     "Cheerful",
+     "Deredere",
+     "Friendly",
+     "Jealous",
+     "Stylish",
+     "Watashi"
+    ],
+    "Role": [
+     "Classmate",
+     "Daughter",
+     "Eleventh Grader",
+     "Full Sister",
+     "Kouhai",
+     "Older Sister",
+     "Roommate",
+     "Senpai",
+     "Twin Sister"
+    ],
+    "Engages in": [
+     "Daydreaming"
+    ]
+   }
+  }
+ },
+ "B11": {
+  "c146472": {
+   "cid": "c146472",
+   "kanji": "紅緒 祀",
+   "cv_jp": [
+    "石見 舞菜香"
+   ],
+   "cv_latin": [
+    "Iwami Manaka"
+   ],
+   "desc": "A girl born into the Benio Family, a powerful family of Maledict Exorcists, who is tightly bound by her family's curse. Due to an incident in the past, causing her to close off her heart, she doesn't speak and barely shows any emotion. Her eyes remain closed at all times, as if she wishes to isolate herself from the cruel world she lives in. Since she only moves when someone pulls her along by the hand, her demeanor evokes the image of a beautifully crafted doll. She is a Curse Bearer with the ability to give Maledicts form and use their powers freely.",
+   "img": "https://t.vndb.org/ch/92/171892.jpg",
+   "traits": {
+    "Hair": [
+     "White"
+    ],
+    "Eyes": [
+     "Itome"
+    ],
+    "Subject of": [
+     "Curse",
+     "Muteness",
+     "Split Personality"
+    ]
+   }
+  },
+  "c17620": {
+   "cid": "c17620",
+   "kanji": "加賀美 ヘキル",
+   "cv_jp": [
+    "北見 六花"
+   ],
+   "cv_latin": [
+    "Kitami Rikka"
+   ],
+   "desc": "\"Yuu. Can we have sex?\" A childhood friend of Yuuto's , younger by one year, and also Hikaru's older identical twin sister. Hekiru has beautiful, sapphire eyes, and is a gifted artist. She speaks in a monotone voice and marches to the beat of her own drum, sucking people in around her via her mysterious aura. She claims that she came to Japan to fulfill a certain promise... And her objective is—Yuuto's virginity?! [From NekoNyan]",
+   "img": "https://t.vndb.org/ch/51/22251.jpg",
+   "traits": {
+    "Hair": [
+     "Long",
+     "Sidehair",
+     "Spiky Bangs",
+     "Twin Tails",
+     "Wavy",
+     "White"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Mole",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Ankle Boots",
+     "Ankle Socks",
+     "Apron",
+     "Clothing with Ribbons",
+     "Hair Flower",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Mary Jane",
+     "Miniskirt",
+     "Pajamas",
+     "Pantyhose",
+     "Pinafore Dress",
+     "Pleated Skirt",
+     "Puffy Sleeves",
+     "Ribbon Hair Tie",
+     "School Uniform",
+     "String Ribbon Tie",
+     "Tracksuit",
+     "Turtleneck Sweater"
+    ],
+    "Items": [
+     "Notebook"
+    ],
+    "Personality": [
+     "Absentminded",
+     "Assertive",
+     "Deredere",
+     "Flustered",
+     "Honest",
+     "Ignorant",
+     "Kind",
+     "Mysterious",
+     "Naive",
+     "Relaxed",
+     "Sleepyhead",
+     "Watashi"
+    ],
+    "Role": [
+     "Childhood Friend",
+     "Kouhai",
+     "Older Sister",
+     "Painter",
+     "Schoolmate",
+     "Tenth Grader",
+     "Twin Sister"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Drawing",
+     "Painting"
+    ]
+   }
+  },
+  "c17621": {
+   "cid": "c17621",
+   "kanji": "加賀美 ヒカル",
+   "cv_jp": [
+    "北見 六花"
+   ],
+   "cv_latin": [
+    "Kitami Rikka"
+   ],
+   "desc": "\"Any guy can get lost. Hekiru belongs to me and no one else!\" A childhood friend of Yuuto's , younger by one year, and also Hekiru's younger identical twin sister. Hikaru boasts that she and Hekiru are \"mirror\" twins (with full bilateral symmetry.) She's a popular model with a slight boyish appeal. Her speech is calculated and glib, and she handles everything flawlessly in a matter-of-fact fashion. She's also a noted misandrist whose affection towards Hekiru transcends both sisterly and sexual boundaries. As such, she is often cold and unforgiving towards Yuuto. [From NekoNyan]",
+   "img": "https://t.vndb.org/ch/52/22252.jpg",
+   "traits": {
+    "Hair": [
+     "Braid Hair Tie",
+     "Braided Crown",
+     "Bun",
+     "Long",
+     "Sidehair",
+     "Spiky Bangs",
+     "Wavy",
+     "White"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Mole",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Ankle Boots",
+     "Ankle Socks",
+     "Clothing with Ribbons",
+     "Hair Flower",
+     "Hoodie",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Mary Jane",
+     "Miniskirt",
+     "Pajamas",
+     "Pantyhose",
+     "Pleated Skirt",
+     "School Uniform",
+     "Short Shorts",
+     "T-shirt",
+     "Thigh-high Stockings",
+     "Tracksuit",
+     "Turtleneck Sweater"
+    ],
+    "Personality": [
+     "Arrogant",
+     "Boku",
+     "Misandrist",
+     "Moody",
+     "Protective",
+     "Sister Complex",
+     "Tsundere"
+    ],
+    "Role": [
+     "Childhood Friend",
+     "Kouhai",
+     "Model",
+     "Schoolmate",
+     "Tenth Grader",
+     "Twin Sister",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Stalking",
+     "Teasing"
+    ]
+   }
+  },
+  "c17686": {
+   "cid": "c17686",
+   "kanji": "竜胆 つばめ",
+   "cv_jp": [
+    "遠野 そよぎ"
+   ],
+   "cv_latin": [
+    "Toono Soyogi"
+   ],
+   "desc": "\"Could we... stay like this?\" A member of the theater club and Torakichi's younger twin. Tsubame and Yuuto have always been in the same class at school, ever since they were little, and they're good friends because of that. She's always ready to help with her ingenuous smile, and is revered as an idol within the school due to her attractive assets. Unfortunately, due to her timid nature and lack of self-confidence, she has trouble fully expressing herself both on the stage and in front of the boy she likes. [From NekoNyan]",
+   "img": "https://t.vndb.org/ch/24/22324.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Curtained",
+     "Long",
+     "Parted to Side",
+     "Pink",
+     "Sidehair",
+     "Spiky Bangs",
+     "V Bangs",
+     "Wavy"
+    ],
+    "Eyes": [
+     "Green",
+     "Tareme"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Apron",
+     "Blouse",
+     "Clothing with Ribbons",
+     "Collar",
+     "Court Shoes",
+     "Crown",
+     "Evening Gloves",
+     "Mary Jane",
+     "Miniskirt",
+     "Necklace",
+     "Nightgown",
+     "Pantyhose",
+     "Pleated Skirt",
+     "Puffy Sleeves",
+     "Ribbon Hair Accessory",
+     "School Uniform",
+     "Sport Bloomers",
+     "Sports Uniform",
+     "Strapless Dress",
+     "Thigh-high Stockings",
+     "Turtleneck Sweater"
+    ],
+    "Personality": [
+     "Flustered",
+     "Friendly",
+     "Kansai-ben",
+     "Kind",
+     "Low Self-esteem",
+     "Uchi",
+     "Watashi"
+    ],
+    "Role": [
+     "Childhood Friend",
+     "Classmate",
+     "Eleventh Grader",
+     "Popular",
+     "School Drama Club Member",
+     "Twin Sister",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Athletics",
+     "Cooking",
+     "Teasing"
+    ]
+   }
+  },
+  "c17470": {
+   "cid": "c17470",
+   "kanji": "鷹倉 杏鈴",
+   "cv_jp": [
+    "桐谷 華"
+   ],
+   "cv_latin": [
+    "Kiritani Hana"
+   ],
+   "desc": "\"You want an adult sort of relationship with your little sister? No, that's wrong!\" Yuuto's adoptive sister, and Anri's older twin sister. She's half British and half Japanese, and has gorgeous, natural blonde hair. She's cheerful, emotionally expressive, and easy to get along with. Thanks to Yuuto's inspiration, she works hard doing volunteer work. She tends to blush easily when exposed to X-rated things. She loves Yuuto dearly as a brother... but maybe as more than just a brother? [From NekoNyan]",
+   "img": "https://t.vndb.org/ch/53/22253.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Blond",
+     "Ponytail",
+     "Sidehair",
+     "Spiky Bangs",
+     "Straight",
+     "V Bangs",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Kid",
+     "Pale",
+     "Slim",
+     "Small Breasts"
+    ],
+    "Clothes": [
+     "Beret",
+     "Blouse",
+     "Clothing with Ribbons",
+     "Court Shoes",
+     "Dress",
+     "Hair Tie",
+     "Hairpin",
+     "Kemonomimi Hat",
+     "Loafers",
+     "Lolita",
+     "Mary Jane",
+     "Miniskirt",
+     "Nightgown",
+     "No Panties",
+     "Pantyhose",
+     "Pleated Skirt",
+     "Puffy Sleeves",
+     "Ribbon Hair Accessory",
+     "Ribbon Tie",
+     "School Swimsuit",
+     "School Uniform",
+     "Sport Bloomers",
+     "T-shirt",
+     "Thigh-high Stockings",
+     "Turtleneck Sweater"
+    ],
+    "Items": [
+     "Book"
+    ],
+    "Personality": [
+     "Altruistic",
+     "Brother Complex",
+     "Curious",
+     "Emotional",
+     "Energetic",
+     "Kind",
+     "Naive",
+     "Shy",
+     "Sweets Lover",
+     "Watashi"
+    ],
+    "Role": [
+     "British",
+     "Daughter",
+     "Full Sister",
+     "Half-Japanese",
+     "Half-orphan",
+     "Non-blood-related Sister",
+     "Step Sister",
+     "Tenth Grader",
+     "Twin Sister",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Reading",
+     "Sports"
+    ],
+    "Subject of": [
+     "Teasing"
+    ]
+   }
+  },
+  "c17685": {
+   "cid": "c17685",
+   "kanji": "結橋 泉",
+   "cv_jp": [
+    "くすはら ゆい"
+   ],
+   "cv_latin": [
+    "Kusuhara Yui"
+   ],
+   "desc": "\"Shut up, Jerk! Go find some other girl to be your stupid pretend girlfriend or whatever!\" Tsubame's best friend, who works hard at her part-time job to provide for her family, since she was raised in a single-mother household. Izumi looks cute on the outside, but her personality, unfortunately, is anything but. She's rowdy and ostentatious, but always hides her true feelings. She's also quite cowardly and weak-willed, always clinging to others for help. She proclaims herself to be Yuuto's \"rival\" and always verbally harasses him, but to all outsiders, it only appears as though she's flirting with him. [From NekoNyan]",
+   "img": "https://t.vndb.org/ch/23/22323.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Brown",
+     "Shoulder-length",
+     "Spiky Bangs",
+     "Straight"
+    ],
+    "Eyes": [
+     "Brown",
+     "Tareme"
+    ],
+    "Body": [
+     "Fang",
+     "Medium Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Blouse",
+     "Clothing with Ribbons",
+     "Garter Belt Stockings",
+     "Hoodie",
+     "Knee-high Socks",
+     "Loafers",
+     "Maid's Dress",
+     "Maid's Headdress",
+     "Miniskirt",
+     "Pleated Skirt",
+     "Puffy Sleeves",
+     "Ribbon Headband",
+     "Rubber Band With Beads",
+     "School Uniform",
+     "Shorts",
+     "Sports Shoes",
+     "Sports Uniform",
+     "T-shirt",
+     "Tank Top",
+     "Thigh-high Stockings",
+     "Turtleneck Sweater"
+    ],
+    "Items": [
+     "Notebook"
+    ],
+    "Personality": [
+     "Atashi",
+     "Competitive",
+     "Confident",
+     "Flustered",
+     "Hard Worker",
+     "Loud",
+     "Modern Tsundere",
+     "Stubborn"
+    ],
+    "Role": [
+     "Childhood Friend",
+     "Classmate",
+     "Daughter",
+     "Eleventh Grader",
+     "Friend",
+     "Part-time Worker",
+     "Poor",
+     "Rival",
+     "Waitstaff"
+    ],
+    "Engages in": [
+     "Cleaning",
+     "Cooking",
+     "Shopping",
+     "Teasing"
+    ]
+   }
+  },
+  "c20133": {
+   "cid": "c20133",
+   "latin": "Kuraki Suzuna",
+   "kanji": "倉木 鈴菜",
+   "cv_jp": [
+    "こおろぎ さとみ",
+    "榊原 ゆい"
+   ],
+   "cv_latin": [
+    "Koorogi Satomi",
+    "Sakakibara Yui"
+   ],
+   "desc": "She is a delicate young woman who is training as a priestess; a job traditionally awarded to women of her lineage.",
+   "img": "https://t.vndb.org/ch/51/165051.jpg",
+   "traits": {
+    "Hair": [
+     "Black",
+     "Hime Cut",
+     "Ponytail"
+    ],
+    "Eyes": [
+     "Amber",
+     "Tareme"
+    ],
+    "Body": [
+     "Big Breasts"
+    ],
+    "Clothes": [
+     "Miko's Dress",
+     "Pajamas"
+    ],
+    "Items": [
+     "Stuffed Toy"
+    ],
+    "Role": [
+     "Betrothed",
+     "Miko"
+    ],
+    "Personality": [
+     "Hard Worker"
+    ]
+   }
+  },
+  "c20138": {
+   "cid": "c20138",
+   "latin": "Kuraki Yuriko",
+   "kanji": "倉木 由利子",
+   "cv_jp": [
+    "松田 美菜"
+   ],
+   "cv_latin": [
+    "Matsuda Mina"
+   ],
+   "desc": "A mysterious and voluptuous woman. She is Suzuna's biological mother.",
+   "img": "https://t.vndb.org/ch/52/165052.jpg",
+   "traits": {
+    "Hair": [
+     "Blond",
+     "Ponytail",
+     "Sidehair",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Hosome",
+     "Violet"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Young-adult"
+    ],
+    "Clothes": [
+     "Kimono",
+     "Ribbon Hair Tie"
+    ],
+    "Personality": [
+     "Friendly",
+     "Kind",
+     "Mature",
+     "Mysterious",
+     "Refined",
+     "Strict"
+    ],
+    "Role": [
+     "Head of Household",
+     "Mother",
+     "Widow",
+     "Yamato Nadeshiko"
+    ]
+   }
+  },
+  "c133160": {
+   "cid": "c133160",
+   "kanji": "近江 希未",
+   "cv_jp": [
+    "猫田 みけ"
+   ],
+   "cv_latin": [
+    "Nekota Mike"
+   ],
+   "desc": "\"Good morning, sunshiine!\" Nozomi is the perfect senpai, admired by everyone at Hoshikuzu Dormitory. Beneath the polished exterior, though, lies a girl with an unshakable will and a secret she's kept close to her heart: the dorm mother (male) changed her life when they were kids. Reunited under the same roof, her long-held gratitude transforms into something far more complicated... and she's determined to use her courage—and her curves—to finally make him notice her. [Description from Steam Page]",
+   "img": "https://t.vndb.org/ch/31/156731.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Braid",
+     "Pink",
+     "Shoulder-length"
+    ],
+    "Eyes": [
+     "Green"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Hairpin",
+     "Over The Knee Socks",
+     "School Uniform",
+     "Waitstaff Uniform"
+    ],
+    "Personality": [
+     "Airhead",
+     "Clumsy",
+     "Deredere",
+     "Food Lover",
+     "Friendly",
+     "Loud",
+     "Proactive"
+    ],
+    "Role": [
+     "Daughter",
+     "Girlfriend",
+     "High School Student",
+     "Part-time Worker",
+     "Twelfth Grader",
+     "Waitstaff"
+    ],
+    "Engages in": [
+     "Cooking"
+    ],
+    "Subject of": [
+     "Teasing"
+    ]
+   }
+  },
+  "c133161": {
+   "cid": "c133161",
+   "kanji": "八乙女 涼花",
+   "cv_jp": [
+    "森谷 こころ"
+   ],
+   "cv_latin": [
+    "Moriya Kokoro"
+   ],
+   "desc": "\"You don't need to baby me, Oniichan.\" After losing her home in a fire, Suzuka is set to be separated from her beloved Oniichan as she moves into Hoshikuzu Dormitory. Luckily for her, however, the dorm gets a new mother (male) and it happens to be... her brother?! A sweet girl who's also a bit of a brocon, Suzuka must learn to become independent and cope with her new environment. Will she learn to rely on her brother less, or will they bond grow ever stronger? [Description from Steam Page]",
+   "img": "https://t.vndb.org/ch/32/156732.jpg",
+   "traits": {
+    "Hair": [
+     "Blue",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Cyan",
+     "Tareme"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini Skirt",
+     "Hair Ribbon",
+     "Hairpin",
+     "Hoodie",
+     "Knee-high Socks",
+     "Ribbon Hair Tie",
+     "School Uniform",
+     "Waitstaff Uniform"
+    ],
+    "Personality": [
+     "Brother Complex",
+     "Jealous",
+     "Kind",
+     "Reserved",
+     "Sharp-tongued",
+     "Shy"
+    ],
+    "Role": [
+     "Daughter",
+     "Full Sister",
+     "Girlfriend",
+     "Half-orphan",
+     "High School Student",
+     "Part-time Worker",
+     "Roommate",
+     "Tenth Grader",
+     "Waitstaff",
+     "Younger Sister"
+    ]
+   }
+  },
+  "c133162": {
+   "cid": "c133162",
+   "kanji": "衣川 美卯",
+   "cv_jp": [
+    "葉月 ひかり"
+   ],
+   "cv_latin": [
+    "Hazuki Hikari"
+   ],
+   "desc": "\"How, do you really not know who I am?\" Miucha is the hottest up-and-coming influencer on Inshta, hoping to inspire young girls everywhere. Behind the filters and followers, however, she's secretly a needy, attention-starved brat with a fragile ego... and a burning desire to prove herself. The dorm mother (male) is entirely unimpressed with her antics. Can he knock some sense into her, or will they just drive each other insane? [Description from Steam Page]",
+   "img": "https://t.vndb.org/ch/33/156733.jpg",
+   "traits": {
+    "Hair": [
+     "Black",
+     "Kemonomimi",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Violet"
+    ],
+    "Body": [
+     "Fang",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Ankle Socks",
+     "Bikini",
+     "Blouse",
+     "Choker",
+     "Earrings",
+     "Jirai Kei",
+     "Mask",
+     "Ribbon Hair Accessory",
+     "School Uniform",
+     "Skirt",
+     "Sunglasses",
+     "Waitstaff Uniform",
+     "Wristband"
+    ],
+    "Personality": [
+     "Classic Tsundere",
+     "Curious",
+     "Overconfident",
+     "Tsundere"
+    ],
+    "Role": [
+     "Eleventh Grader",
+     "Famous",
+     "High School Student",
+     "Online Content Creator",
+     "Popular",
+     "Waitstaff"
+    ],
+    "Engages in": [
+     "Massage",
+     "Shopping"
+    ]
+   }
+  },
+  "c133163": {
+   "cid": "c133163",
+   "kanji": "寿 珠祈",
+   "cv_jp": [
+    "原 ぽぽ子"
+   ],
+   "cv_latin": [
+    "Hara Popoko"
+   ],
+   "desc": "\"Perseverance is admirable and all, but try to take it easy.\" Tamaki's the perfect president for Hoshikuzu Dormitory. She's diligent, well-mannered, and takes her responsibilities very seriously. However due to short stature and her babyface, many people treat her like a kid. She'd never admit it, but deep down, she doesn't mind being spoiled... and the dorm mother (male) is ready to dole out some pampering. [Description from Steam Page]",
+   "img": "https://t.vndb.org/ch/34/156734.jpg",
+   "traits": {
+    "Hair": [
+     "Ankle Length",
+     "Blond",
+     "Blunt Bangs",
+     "Braid"
+    ],
+    "Eyes": [
+     "Teal"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Choker",
+     "Pantyhose",
+     "School Uniform",
+     "Sundress",
+     "Towel",
+     "Waitstaff Uniform"
+    ],
+    "Personality": [
+     "Confident",
+     "Kind",
+     "Serious",
+     "Smart",
+     "Spoiled",
+     "Strict"
+    ],
+    "Role": [
+     "Daughter",
+     "Girlfriend",
+     "Granddaughter",
+     "High School Student",
+     "Roommate",
+     "Twelfth Grader",
+     "Waitstaff"
+    ]
+   }
+  },
+  "c133164": {
+   "cid": "c133164",
+   "kanji": "岡井 たんぽぽ",
+   "cv_jp": [
+    "月白 まひる"
+   ],
+   "cv_latin": [
+    "Tsukishiro Mahiru"
+   ],
+   "desc": "\"Just sit back and chillax! Mamarin's the pride of our cafe!\" Tanpopo is a carefree gyaru at Hoshikuzu Dormitory with a personality as easygoing as her smile. She's friendly with everyone, and a little bit silly, and doesn't bother with formalities—especially not with the dorm mother (male), whom she's dubbed \"Mamarin\". Her innocent, spacey nature makes her impossible to hate, but when Mamarin starts indulging her whims, things start spiraling out of control. After all, once Tanpopo decides something's \"fun\", there's no telling she'll take it next... [Description from Steam Page]",
+   "img": "https://t.vndb.org/ch/35/156735.jpg",
+   "traits": {
+    "Hair": [
+     "Antenna",
+     "Blue",
+     "Gradient Colored Hair",
+     "Long",
+     "Thick Eyebrows",
+     "Twin Tails",
+     "Violet"
+    ],
+    "Eyes": [
+     "Violet"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Blouse",
+     "Bracelet",
+     "Hair Tie",
+     "Lolita Hairband",
+     "Loose Socks",
+     "Necklace",
+     "School Uniform",
+     "Skirt",
+     "Sports Shoes",
+     "Waitstaff Uniform"
+    ],
+    "Personality": [
+     "Eccentric",
+     "Friendly",
+     "Gyaru Speech",
+     "Kind"
+    ],
+    "Role": [
+     "Daughter",
+     "Eleventh Grader",
+     "Friend",
+     "Girlfriend",
+     "High School Student",
+     "Waitstaff"
+    ]
+   }
+  },
+  "c66911": {
+   "cid": "c66911",
+   "kanji": "藤宮 凜音",
+   "cv_jp": [
+    "遥 そら"
+   ],
+   "cv_latin": [
+    "Haruka Sora"
+   ],
+   "desc": "\"How impure! I have absolutely ZERO interest in anything lewd!\" A serious, strait-laced class representative with long black hair. Whenever she witnesses Koiwai Sena's affectionate behavior, she always shouts \"Shameless!\" In truth, however, she's a closet romantic who fantasizes about various scenarios with the protagonist. Convinced that this flirtatious boy needs constant supervision, she's taken it upon herself to personally keep him in line. Class: Hinamori Academy, Class 2-1 Height: 157cm Birthday: February 7th Likes: Snack sticks, starry skies Dislikes: Eating alone, creatures with many legs [From Steam]",
+   "img": "https://t.vndb.org/ch/40/80540.jpg",
+   "traits": {
+    "Hair": [
+     "Black",
+     "Blunt Bangs",
+     "Intake",
+     "Kemonomimi",
+     "Long",
+     "Odango",
+     "Tiny Braid"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tsurime"
+    ],
+    "Body": [
+     "Mole",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Beret",
+     "Bikini",
+     "Blouse",
+     "Body Ribbon",
+     "Gym Shorts",
+     "Hair Tie",
+     "Hairpin",
+     "Mini-dress",
+     "Pantyhose",
+     "Ribbon Tie",
+     "School Swimsuit",
+     "School Uniform",
+     "Swimsuit",
+     "T-shirt",
+     "Thigh-high Stockings"
+    ],
+    "Personality": [
+     "Smart",
+     "Strict",
+     "Tsundere",
+     "Watashi"
+    ],
+    "Role": [
+     "Class President",
+     "High School Student",
+     "Student Club Member"
+    ]
+   }
+  },
+  "c66909": {
+   "cid": "c66909",
+   "kanji": "恋祝 星七",
+   "cv_jp": [
+    "花澤 さくら"
+   ],
+   "cv_latin": [
+    "Hanazawa Sakura"
+   ],
+   "desc": "\"Don’t worry. I’ll always be on your side, Sora-chan!\" The nurturing, doting, caretaker-type childhood friend and big-sister figure. In short, she absolutely adores the protagonist and can't help but spoil him rotten. Her housework is flawless, and at school she's adored as the ideal Onee-san. Unfortunately, she has a habit of getting way too touchy-feely and overprotective with the protagonist specifically, her one and only flaw. Class: Hinamori Academy, Class 3-2 Height: 161cm Birthday: June 2nd Likes: All housework (she's extremely skilled), unchanging daily routines Dislikes: Black-and-white thinking, police sirens [From Steam]",
+   "img": "https://t.vndb.org/ch/38/80538.jpg",
+   "traits": {
+    "Hair": [
+     "Braided Headband",
+     "Hair Loopies",
+     "Odango",
+     "Pink",
+     "Sidehair",
+     "Straight",
+     "V Bangs",
+     "Waist Length+",
+     "Wavy"
+    ],
+    "Eyes": [
+     "Blue",
+     "Tareme"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Blouse",
+     "Body Ribbon",
+     "Hairpin",
+     "Knee-high Socks",
+     "Mini-dress",
+     "Necklace",
+     "Nightgown",
+     "Pajamas",
+     "Ribbon Tie",
+     "School Uniform",
+     "Swimsuit",
+     "Unusual Hair Ornaments"
+    ],
+    "Personality": [
+     "Deredere",
+     "Kind",
+     "Possessive",
+     "Protective",
+     "Watashi"
+    ],
+    "Role": [
+     "Ane Act",
+     "Childhood Friend",
+     "High School Student",
+     "Neighbor",
+     "Student Club Member",
+     "Yamato Nadeshiko"
+    ],
+    "Engages in": [
+     "Cleaning",
+     "Cooking"
+    ]
+   }
+  },
+  "c66910": {
+   "cid": "c66910",
+   "kanji": "古坂 未依",
+   "cv_jp": [
+    "歩 サラ"
+   ],
+   "cv_latin": [
+    "Ayumi Sarah"
+   ],
+   "desc": "\"Do not misunderstand. I merely wish to prove you are unworthy of my Lady.\" An expressionless maid. She transfers to the school to investigate the target of her mistress Matsuri's affections. Unwilling to hand her over to anyone, she deliberately makes things difficult for the protagonist. However, driven by her devotion to do what’s best for her lady, she gradually warms up to him as she observes his behavior. She also appears to possess several secret tools known as the \"Seven Maid Treasures.\" Class: Hinamori Academy, Class 2-1 Height: 149cm Birthday: September 9th Likes: Her mistress, small animals (though she thinks she’s good at hiding this) Dislikes: Anyone who dares approach her lady with ill intentions [From Steam] &lt;hidden by spoiler settings&gt; &lt;hidden by spoiler settings&gt;",
+   "img": "https://t.vndb.org/ch/39/80539.jpg",
+   "traits": {
+    "Hair": [
+     "Antenna",
+     "Kemonomimi",
+     "Parted to Side",
+     "Sidehair",
+     "Straight",
+     "Twin Tails",
+     "V Bangs",
+     "Violet",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Amber",
+     "Tareme"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Small Breasts",
+     "Teen"
+    ],
+    "Clothes": [
+     "Body Ribbon",
+     "Choker",
+     "Cufflink",
+     "Hairpin",
+     "Maid's Dress",
+     "Ribbon Tie",
+     "School Uniform",
+     "Shawl",
+     "Thigh-high Stockings"
+    ],
+    "Personality": [
+     "Protective",
+     "Refined",
+     "Stoic"
+    ],
+    "Role": [
+     "High School Student",
+     "Maid"
+    ],
+    "Engages in": [
+     "Cooking",
+     "Stalking"
+    ]
+   }
+  },
+  "c66908": {
+   "cid": "c66908",
+   "kanji": "櫻井 詩央",
+   "cv_jp": [
+    "秋野 花"
+   ],
+   "cv_latin": [
+    "Akino Hana"
+   ],
+   "desc": "\"Ugh, gross. Don't you dare pull the 'big brother' card on me... Nii-san\" A girl who becomes the protagonist's stepsister after her mother remarries. Her cooking skills are catastrophically bad, described as extinction-level disasters. Deep down, she still remembers the marriage promise she made with the protagonist when they were kids. Part of her regrets that they've become family, yet another part is happy just to live under the same roof. Unable to sort out these contradictory feelings, she can never quite be honest whenever she faces the boy who's now her big brother. Class: Hinamori Academy, Class 2-1 Height: 154cm Birthday: August 29th Likes: The 5-minute snooze after turning off the alarm, shooting stars Dislikes: Cooking (hers is lethal-grade), pitch-black rooms [From Steam]",
+   "img": "https://t.vndb.org/ch/37/80537.jpg",
+   "traits": {
+    "Hair": [
+     "Intake",
+     "Orange",
+     "Shoulder-length",
+     "Straight",
+     "Twin Tails",
+     "V Bangs"
+    ],
+    "Eyes": [
+     "Green",
+     "Tsurime"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Beret",
+     "Bikini Skirt",
+     "Blouse",
+     "Body Ribbon",
+     "Choker",
+     "Hairpin",
+     "Hoodie",
+     "Mini-dress",
+     "Ribbon Hair Tie",
+     "Ribbon Tie",
+     "School Uniform",
+     "Skirt",
+     "Straw Hat",
+     "Thigh-high Stockings"
+    ],
+    "Personality": [
+     "Puffy",
+     "Watashi"
+    ],
+    "Role": [
+     "Childhood Friend",
+     "High School Student",
+     "Step Sister",
+     "Student Club Member",
+     "Transfer Student",
+     "Younger Sister"
+    ],
+    "Engages in": [
+     "Bad Cooking",
+     "Cooking",
+     "Swimming"
+    ]
+   }
+  },
+  "c72522": {
+   "cid": "c72522",
+   "kanji": "光井 瑠璃",
+   "cv_jp": [
+    "桃山 いおん"
+   ],
+   "cv_latin": [
+    "Momoyama Ion"
+   ],
+   "desc": "Yuuma's classmate and friend, she is the first person to become aware of the Atropos Watch after he uses it on her in order to grope her breasts. Is best friends with Kurumi.",
+   "img": "https://t.vndb.org/ch/04/87804.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Blue",
+     "Braid",
+     "Parted to Side",
+     "Side Tail",
+     "Spiky Bangs",
+     "Twin Tails",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Red",
+     "Tsurime"
+    ],
+    "Body": [
+     "Big Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bell (accessory)",
+     "Bikini",
+     "Bracelet",
+     "Choker",
+     "Cravat",
+     "Cufflink",
+     "Hair Tie",
+     "Knee-high Socks",
+     "Loafers",
+     "Miniskirt",
+     "Pleated Skirt",
+     "Sailor School Uniform",
+     "Shirt",
+     "Short Shorts",
+     "String Ribbon Tie"
+    ],
+    "Personality": [
+     "Cheerful",
+     "Competitive",
+     "Curious",
+     "Friendly",
+     "Proactive",
+     "Smart",
+     "Stubborn",
+     "Tsundere",
+     "Watashi"
+    ],
+    "Role": [
+     "Classmate",
+     "Daughter",
+     "Eleventh Grader",
+     "Friend",
+     "Honor Student",
+     "Kouhai",
+     "Popular",
+     "Senpai"
+    ],
+    "Engages in": [
+     "Time Stop"
+    ],
+    "Subject of": [
+     "Teasing"
+    ]
+   }
+  },
+  "c72524": {
+   "cid": "c72524",
+   "kanji": "山吹 ノア",
+   "cv_jp": [
+    "春乃 いろは"
+   ],
+   "cv_latin": [
+    "Haruno Iroha"
+   ],
+   "desc": "Noa is Sakura's best friend, and is nearly always by her side when not at home. Noa is especially attentive around Sakura, taking appropriate rest breaks and fending off guys who try to flirt with her. Has a slight tendency to blurt out phrases or words in English.",
+   "img": "https://t.vndb.org/ch/06/87806.jpg",
+   "traits": {
+    "Hair": [
+     "Blond",
+     "Blunt Bangs",
+     "Shaggy",
+     "Side Tail",
+     "Waist Length+"
+    ],
+    "Eyes": [
+     "Blue"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Ankle Socks",
+     "Cufflink",
+     "Miniskirt",
+     "Pleated Skirt",
+     "Ribbon Hair Tie",
+     "Ribbon Tie",
+     "Sailor School Uniform",
+     "Shirt",
+     "Sports Shoes",
+     "Unusual Hair Ornaments"
+    ],
+    "Items": [
+     "Mobile Phone"
+    ],
+    "Personality": [
+     "Desu",
+     "Kind",
+     "Loud",
+     "Optimist",
+     "Superstitious",
+     "Third Person"
+    ],
+    "Role": [
+     "Half-Japanese",
+     "Kouhai",
+     "Multilingual",
+     "Tenth Grader"
+    ]
+   }
+  },
+  "c72526": {
+   "cid": "c72526",
+   "kanji": "柊 白亜",
+   "cv_jp": [
+    "月野 きいろ"
+   ],
+   "cv_latin": [
+    "Tsukino Kiiro"
+   ],
+   "desc": "A third-year student who is classmates with Kanon. Hakua is the one who gives Yuuma the Atropos Watch at the beginning of the story.",
+   "img": "https://t.vndb.org/ch/08/87808.jpg",
+   "traits": {
+    "Hair": [
+     "Ahoge",
+     "Ankle Length",
+     "Braided Hair Loopies",
+     "Sidehair",
+     "Spiky Bangs",
+     "Straight",
+     "Twin Braids",
+     "V Bangs",
+     "White"
+    ],
+    "Eyes": [
+     "Amber",
+     "Tsurime"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Pale",
+     "Short",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Chain Jewellery",
+     "Cravat",
+     "Cross Design",
+     "Cufflink",
+     "Detached Sleeves",
+     "Forehead Necklace",
+     "Garter Belt Stockings",
+     "Habit",
+     "Kemonomimi Hat",
+     "Lace-up Shoes",
+     "Mary Jane",
+     "Mini-dress",
+     "Miniskirt",
+     "Over The Knee Socks",
+     "Patterned Thigh-high Stockings",
+     "Pendant Necklace",
+     "Pleated Skirt",
+     "Ribbon Hair Tie",
+     "Sailor School Uniform",
+     "Shirt",
+     "Thigh Band",
+     "Turtleneck Shirt",
+     "Unusual Hair Ornaments",
+     "Veil",
+     "Vest"
+    ],
+    "Personality": [
+     "Assertive",
+     "Funny",
+     "Mysterious",
+     "Pervert",
+     "Pretending",
+     "Watashi"
+    ],
+    "Role": [
+     "Classmate",
+     "Cousin",
+     "Fortune Teller",
+     "Roommate",
+     "Senpai",
+     "Twelfth Grader"
+    ],
+    "Engages in": [
+     "Flirting",
+     "Swimming",
+     "Teasing",
+     "Time Stop"
+    ]
+   }
+  },
+  "c72527": {
+   "cid": "c72527",
+   "kanji": "東雲 梓",
+   "cv_jp": [
+    "花園 めい"
+   ],
+   "cv_latin": [
+    "Hanazono Mei"
+   ],
+   "img": "https://t.vndb.org/ch/09/87809.jpg",
+   "traits": {
+    "Hair": [
+     "Brown",
+     "Parted to Side",
+     "Shoulder-length",
+     "Twin Tails",
+     "Wavy"
+    ],
+    "Eyes": [
+     "Green",
+     "Hosome"
+    ],
+    "Body": [
+     "Pale",
+     "Slim",
+     "Young-adult"
+    ],
+    "Clothes": [
+     "Apron",
+     "Bikini",
+     "Body Ribbon",
+     "Cufflink",
+     "Garter Belt Stockings",
+     "Hair Tie",
+     "Mary Jane",
+     "Mini-dress",
+     "Nurse Uniform",
+     "Nurse's Cap",
+     "Puffy Sleeves",
+     "Turtleneck Shirt"
+    ],
+    "Personality": [
+     "Kind",
+     "Mature",
+     "Smart"
+    ],
+    "Role": [
+     "Nurse"
+    ]
+   }
+  },
+  "c72523": {
+   "cid": "c72523",
+   "kanji": "黒瀬 桜良",
+   "cv_jp": [
+    "明羽 杏子"
+   ],
+   "cv_latin": [
+    "Akabane Kyouko"
+   ],
+   "desc": "Yuuma's younger sister is best friends with Noa. Sakura was involved in an accident several years prior which damaged her legs and in the process caused a trauma for the protagonist. Cannot run or walk for very long due to her legs. She met Azusa at the rehabilitation hospital sometime in the past, which she still visits from time to time.",
+   "img": "https://t.vndb.org/ch/05/87805.jpg",
+   "traits": {
+    "Hair": [
+     "Black",
+     "Sidehair",
+     "Spiky Bangs",
+     "Straight",
+     "Twin Tails",
+     "V Bangs",
+     "Wavy"
+    ],
+    "Eyes": [
+     "Pink"
+    ],
+    "Body": [
+     "Medium Breasts",
+     "Pale",
+     "Slim",
+     "Teen"
+    ],
+    "Clothes": [
+     "Bikini",
+     "Cufflink",
+     "Furisode",
+     "Hair Flower",
+     "Hair Tie",
+     "Hairpin",
+     "Loafers",
+     "Miniskirt",
+     "Over The Knee Socks",
+     "Pleated Skirt",
+     "Ribbon Tie",
+     "Sailor School Uniform",
+     "Shirt",
+     "Thigh-high Stockings"
+    ],
+    "Items": [
+     "Mobile Phone"
+    ],
+    "Personality": [
+     "Brother Complex",
+     "Deredere",
+     "Jealous",
+     "Keigo",
+     "Refined",
+     "Watashi"
+    ],
+    "Role": [
+     "Full Sister",
+     "Kouhai",
+     "Roommate",
+     "Tenth Grader",
+     "Yamato Nadeshiko",
+     "Younger Sister"
+    ],
+    "Subject of": [
+     "Accident",
+     "Hospitalization",
+     "Injury"
+    ]
+   }
+  }
+ }
+}
