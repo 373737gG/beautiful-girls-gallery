@@ -1,0 +1,33 @@
+{
+  "errors": [],
+  "m375_after": {
+    "headerH": 86,
+    "btnsH": 30,
+    "btnRows": 1
+  },
+  "fetchpriority_initial_first6": [
+    "high",
+    "high",
+    "high",
+    "high",
+    null,
+    null
+  ],
+  "fetchpriority_total_high_in_dom": 4,
+  "fetchpriority_total_high_after_loadMore": 4,
+  "cards_after_loadMore": 48,
+  "filter_cases": {
+    "爱丽丝": {
+      "n": 31,
+      "stats": "显示 31 / 1202 人"
+    },
+    "龙族_filter": {
+      "n": 1202
+    },
+    "不存在词": {
+      "n": 0,
+      "stats": "显示 0 / 1202 人"
+    }
+  },
+  "pass": true
+}

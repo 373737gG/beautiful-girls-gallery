@@ -56,6 +56,7 @@ button,input,select,textarea{font-family:inherit}
 .toolbar input::placeholder{color:var(--text2)}
 /* 手机端：向下滚动隐藏顶部工具栏，向上滚动显示（规则仅写在窄屏媒体查询里，桌面端不受影响） */
 @media (max-width:768px){
+  .header-btns{flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:2px}
   .header{transition:transform .3s ease}
   .header.header-hidden{transform:translateY(-110%)}
   /* 手机端滚动性能：视口外的卡片跳过渲染/绘制，快速长滚动不卡顿；auto 记忆真实尺寸避免滚动条跳动 */
@@ -2072,6 +2073,7 @@ function renderGridPage(){
   grid.className = listView ? 'grid list-view' : 'grid';
   grid.innerHTML = curFiltered.slice(0,shownCount).map(cardHtml).join('')
     + (shownCount<curFiltered.length ? '<div id="gridSentinel"></div>' : '');
+  grid.querySelectorAll('.card-img').forEach((im,i)=>{ if(i<4) im.setAttribute('fetchpriority','high'); });
   setupSentinel();
 }
 
