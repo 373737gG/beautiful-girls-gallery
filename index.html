@@ -269,6 +269,10 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 .bday-row .bd{font-size:12px;color:var(--star);font-weight:700;white-space:nowrap}
 .bday-row.today{border-color:var(--star)}
 .bday-row .bbadge{font-size:11px;color:#1f2328;background:var(--star);border-radius:999px;padding:1px 8px;font-weight:700;white-space:nowrap}
+mark{background:rgba(227,179,65,.38);color:inherit;padding:0 1px;border-radius:3px}
+body.light mark{background:rgba(255,200,0,.5);color:inherit}
+#backToTopBtn{position:fixed;right:66px;bottom:18px;width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--bg2);color:var(--text);font-size:16px;cursor:pointer;z-index:399;box-shadow:var(--shadow-sm);display:none;align-items:center;justify-content:center;transition:border-color .15s,color .15s}
+#backToTopBtn:hover{border-color:var(--accent);color:var(--accent)}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
 }
@@ -314,6 +318,7 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
     <option value="source">按出处</option>
     <option value="star">按收藏</option>
   </select>
+  <button type="button" class="btn btn-sm" id="resetFiltersBtn" style="display:none" onclick="resetFilters()">重置筛选</button>
   <span class="stats" id="stats"></span>
 </div>
 
@@ -373,6 +378,7 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 <div class="toast" id="toast"></div>
 
 <!-- 背景音乐播放器 -->
+<button type="button" id="backToTopBtn" title="回到顶部" aria-label="回到顶部" onclick="backToTop()">↑</button>
 <button class="music-fab" id="musicFab" onclick="musicTogglePanel()" title="背景音乐" aria-label="背景音乐">🎵</button>
 <div class="music-panel" id="musicPanel">
   <div class="music-head"><span>🎵 背景音乐</span><span class="music-count" id="musicCount"></span></div>
@@ -2029,6 +2035,8 @@ function render(reset){
      <span style="margin-left:auto;color:var(--text2)">提示：<kbd>/</kbd> 搜索 · <kbd>Esc</kbd> 关闭 · <kbd>←</kbd><kbd>→</kbd> 翻图</span>`;
 
   updateBdayBanner();
+  updateResetBtn(q,fs,ft,sort);
+  syncFilterHash();
   renderGridPage();
 }
 
@@ -2054,8 +2062,8 @@ function cardHtml(c){
       ${pc>1?`<span class="card-pcount">${pc}P</span>`:''}
     </div>
     <div class="card-info">
-      <div class="card-name">${c.name}</div>
-      <div class="card-source">${c.source}</div>
+      <div class="card-name">${hlText(c.name, document.getElementById('searchBox').value)}</div>
+      <div class="card-source">${hlText(c.source, document.getElementById('searchBox').value)}</div>
       ${bdayLine}
       <span class="card-type">${getRace(c)} · ${c.type}</span>
       <div class="card-tags">${tags}</div>
@@ -2988,7 +2996,15 @@ function toggleTheme(){
   document.body.classList.toggle('light');
   localStorage.setItem('dg_theme', document.body.classList.contains('light')?'light':'dark');
 }
-if(localStorage.getItem('dg_theme')==='light') document.body.classList.add('light');
+(function initTheme(){
+  const savedTheme=localStorage.getItem('dg_theme');
+  const mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: light)'):null;
+  const sysLight=mq?mq.matches:false;
+  if(savedTheme==='light' || (!savedTheme && sysLight)) document.body.classList.add('light');
+  if(mq && mq.addEventListener){
+    try{ mq.addEventListener('change', e=>{ if(!localStorage.getItem('dg_theme')) document.body.classList.toggle('light', e.matches); }); }catch(e){}
+  }
+})();
 
 // ===== 导入导出 =====
 function exportJSON(){
@@ -3126,6 +3142,82 @@ function musicVol(v){
   document.getElementById('musicAudio').volume=v/100;
   document.getElementById('musicVolVal').textContent=v+'%';
   localStorage.setItem('dg_music',JSON.stringify(musicState));
+}
+
+// ===== P5.6 功能增强 =====
+// 1 一键重置筛选（仅有筛选激活时显示）
+function hasActiveFilters(q,fs,ft,sort){
+  return !!(q || fs || ft || (sort && sort!=='id') || activeRace || activeSubType || activeTag || starFilter);
+}
+function updateResetBtn(q,fs,ft,sort){
+  const b=document.getElementById('resetFiltersBtn');
+  if(b) b.style.display=hasActiveFilters(q,fs,ft,sort)?'':'none';
+}
+function resetFilters(){
+  document.getElementById('searchBox').value='';
+  document.getElementById('filterSource').value='';
+  document.getElementById('filterType').value='';
+  document.getElementById('sortBy').value='id';
+  activeRace=''; activeSubType=''; activeTag=''; starFilter=false;
+  const sb=document.getElementById('starFilterBtn'); sb.style.background=''; sb.style.color='';
+  render();
+}
+// 3 回到顶部（滚过一屏浮现，避开右下音乐按钮与面板）
+function backToTop(){
+  const reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({top:0, behavior:reduce?'auto':'smooth'});
+}
+window.addEventListener('scroll', ()=>{
+  const b=document.getElementById('backToTopBtn');
+  if(b) b.style.display=window.scrollY>window.innerHeight?'flex':'none';
+}, {passive:true});
+// 4 搜索词高亮（先切分原文，再逐段 HTML 转义，杜绝 XSS 与实体截断）
+function hlEsc(s){
+  return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function hlText(s, q){
+  const str=String(s==null?'':s);
+  const term=String(q||'').toLowerCase();
+  if(!term) return hlEsc(str);
+  const escQ=term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  if(!escQ) return hlEsc(str);
+  const re=new RegExp('('+escQ+')','gi');
+  return str.split(re).map((part,i)=>i%2?'<mark>'+hlEsc(part)+'</mark>':hlEsc(part)).join('');
+}
+// 5 筛选写进 URL hash（replaceState 不刷历史；刷新 / 分享链接恢复）
+function syncFilterHash(){
+  try{
+    const p=new URLSearchParams();
+    const q=document.getElementById('searchBox').value;
+    const fs=document.getElementById('filterSource').value;
+    const ft=document.getElementById('filterType').value;
+    const sort=document.getElementById('sortBy').value;
+    if(q) p.set('q',q);
+    if(fs) p.set('fs',fs);
+    if(ft) p.set('ft',ft);
+    if(sort && sort!=='id') p.set('sort',sort);
+    if(activeRace) p.set('race',activeRace);
+    if(activeSubType) p.set('sub',activeSubType);
+    if(activeTag) p.set('tag',activeTag);
+    if(starFilter) p.set('star','1');
+    const qs=p.toString();
+    window.history.replaceState(null,'',location.pathname+location.search+(qs?'#'+qs:''));
+  }catch(e){}
+}
+function restoreFiltersFromHash(){
+  try{
+    if(!location.hash || location.hash.length<2) return;
+    const p=new URLSearchParams(location.hash.slice(1));
+    const setSel=(id,v)=>{ if(v==null) return; const el=document.getElementById(id); if(v && ![...el.options].some(o=>o.value===v)) el.appendChild(new Option(v,v)); el.value=v; };
+    if(p.has('q')) document.getElementById('searchBox').value=p.get('q')||'';
+    setSel('filterSource', p.get('fs'));
+    setSel('filterType', p.get('ft'));
+    setSel('sortBy', p.get('sort')||'id');
+    if(p.has('race')) activeRace=p.get('race')||'';
+    if(p.has('sub')) activeSubType=p.get('sub')||'';
+    if(p.has('tag')) activeTag=p.get('tag')||'';
+    if(p.get('star')==='1'){ starFilter=true; const sb=document.getElementById('starFilterBtn'); sb.style.background='var(--accent2)'; sb.style.color='#fff'; }
+  }catch(e){}
 }
 
 // ===== 快捷键 =====
@@ -3279,6 +3371,7 @@ window.addEventListener('scroll', updateHeaderOnScroll, {passive:true});
 
 // 首屏优化：先让骨架（顶栏/工具栏/搜索框）绘制一帧，再执行数据渲染，减少白屏等待
 requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  restoreFiltersFromHash();
   render();
   musicInit();
 }));

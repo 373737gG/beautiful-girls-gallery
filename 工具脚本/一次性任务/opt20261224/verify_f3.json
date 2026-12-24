@@ -1,0 +1,159 @@
+{
+  "regression": {
+    "1_filter_tab": true,
+    "2_search": true,
+    "3_pagination": true,
+    "4_detail_modal": true,
+    "5_fullscreen": true,
+    "6_carousel": true
+  },
+  "features": {
+    "1_reset": {
+      "visible": true,
+      "afterN": 1202,
+      "afterHidden": true,
+      "visRace": true,
+      "afterRace": "",
+      "hashAfterReset": "",
+      "ok": true
+    },
+    "3_back_to_top": {
+      "topHidden": true,
+      "disp": "flex",
+      "overlapMusicFab": false,
+      "y": 1826,
+      "yAfterClick": 3,
+      "ok": true
+    },
+    "4_highlight": {
+      "markCount": 11,
+      "sample": [
+        "爱丽丝",
+        "爱丽丝",
+        "爱丽丝",
+        "爱丽丝"
+      ],
+      "xss": {
+        "hasImgTag": false,
+        "hasMark": true,
+        "__xss": false,
+        "html": "&lt;img src=x onerror=window.__xssFired=1&gt;<mark>爱丽丝</mark>"
+      },
+      "marksWhenEmptyQuery": 0,
+      "ok": true
+    },
+    "5_url_filter": {
+      "hashAfterFilter": "#sort=source&race=%E7%B2%BE%E7%81%B5",
+      "afterReload": {
+        "race": "精灵",
+        "sort": "source",
+        "n": 41,
+        "activeTab": "精灵41"
+      },
+      "fsHashTest": {
+        "fs": "原神",
+        "n": 21,
+        "allMatch": true
+      },
+      "ok": true
+    },
+    "2_theme_system": {
+      "freshSysLight": {
+        "sysLight": true,
+        "bodyLight": true,
+        "saved": null
+      },
+      "afterManualToggle": {
+        "savedNow": "dark",
+        "bodyLight": false,
+        "saved": "dark"
+      },
+      "freshSysDark": {
+        "sysLight": false,
+        "bodyLight": false,
+        "saved": null
+      },
+      "ok": true
+    }
+  },
+  "matrix": {
+    "1440_亮": {
+      "themeLight": true,
+      "resetBtnVisible": true,
+      "resetWorks": true,
+      "toggleThemeWorks": true,
+      "marks": 11,
+      "backToTopShown": true,
+      "scroll_pos_after": {
+        "y": 1826,
+        "ih": 900,
+        "sh": 3522,
+        "disp": "flex"
+      },
+      "noHorizOverflow": true,
+      "hashSyncWorks": true,
+      "ok": true
+    },
+    "1440_暗": {
+      "themeLight": false,
+      "resetBtnVisible": true,
+      "resetWorks": true,
+      "toggleThemeWorks": true,
+      "marks": 11,
+      "backToTopShown": true,
+      "scroll_pos_after": {
+        "y": 1826,
+        "ih": 900,
+        "sh": 3522,
+        "disp": "flex"
+      },
+      "noHorizOverflow": true,
+      "hashSyncWorks": true,
+      "ok": true
+    },
+    "375_亮": {
+      "themeLight": true,
+      "resetBtnVisible": true,
+      "resetWorks": true,
+      "toggleThemeWorks": true,
+      "marks": 11,
+      "backToTopShown": true,
+      "scroll_pos_after": {
+        "y": 11826,
+        "ih": 812,
+        "sh": 12638,
+        "disp": "flex"
+      },
+      "noHorizOverflow": true,
+      "hashSyncWorks": true,
+      "ok": true
+    },
+    "375_暗": {
+      "themeLight": false,
+      "resetBtnVisible": true,
+      "resetWorks": true,
+      "toggleThemeWorks": true,
+      "marks": 11,
+      "backToTopShown": true,
+      "scroll_pos_after": {
+        "y": 11826,
+        "ih": 812,
+        "sh": 12638,
+        "disp": "flex"
+      },
+      "noHorizOverflow": true,
+      "hashSyncWorks": true,
+      "ok": true
+    }
+  },
+  "external_requests": [],
+  "screenshots": {
+    "s1": "D:\\zhumian\\工作区\\项目归档\\美少女图鉴\\规则手册/优化截图\\F3_1_改后_一键重置.png",
+    "s2": "D:\\zhumian\\工作区\\项目归档\\美少女图鉴\\规则手册/优化截图\\F3_2_改后_主题跟随系统.png",
+    "s3": "D:\\zhumian\\工作区\\项目归档\\美少女图鉴\\规则手册/优化截图\\F3_3_改后_回到顶部.png",
+    "s4": "D:\\zhumian\\工作区\\项目归档\\美少女图鉴\\规则手册/优化截图\\F3_4_改后_搜索高亮.png",
+    "s5": "D:\\zhumian\\工作区\\项目归档\\美少女图鉴\\规则手册/优化截图\\F3_5_改后_URL筛选.png"
+  },
+  "errors": [],
+  "pass": true
+}
