@@ -8,6 +8,16 @@
 
 | id | 角色 | 来源链接 |
 |---|---|---|
+| 432 | 古桥文乃 | https://zh.moegirl.org.cn/%E5%8F%A4%E6%A1%A5%E6%96%87%E4%B9%83 |
+| 434 | 桐须真冬 | https://zh.moegirl.org.cn/%E6%A1%90%E9%A1%BB%E7%9C%9F%E5%86%AC |
+| 435 | 天羽美羽 | https://zh.moegirl.org.cn/%E5%A4%A9%E7%BE%BD%E7%BE%8E%E7%BE%BD<br>https://www.themoviedb.org/tv/episode/924639 |
+| 437 | 椎名真昼 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%9C%9F%E6%98%BC |
+| 438 | 樱庭晴海 | https://baike.baidu.com/item/%E6%A8%B1%E5%BA%AD%E6%99%B4%E6%B5%B7/7955525<br>http://www.wikiwand.com/zh-hk/articles/%E4%B8%89%E5%9D%AA%E6%88%BF%E9%97%B4%E7%9A%84%E4%BE%B5%E7%95%A5%E8%80%85 |
+| 439 | 雨月忍 | https://baike.baidu.com/item/%E9%9B%A8%E6%9C%88%E5%BF%8D/65478889<br>http://www.wikiwand.com/zh-hk/articles/%E5%8D%88%E5%A4%9C%E7%9A%84%E5%82%BE%E5%BF%83%E6%97%8B%E5%BE%8B |
+| 440 | 读卖栞 | https://zh.moegirl.org.cn/%E8%AF%BB%E5%8D%96%E6%A0%9E |
+| 441 | 琴寄文乃 | https://zh.moegirl.org.cn/%E7%90%B4%E5%AF%84%E6%96%87%E4%B9%83 |
+| 443 | 朱雀院椿 | https://zh.moegirl.org.cn/%E6%9C%B1%E9%9B%80%E9%99%A2%E6%A4%BF |
+| 447 | 静流 | https://zh.moegirl.org.cn/%E6%98%9F%E9%87%8E%E9%9D%99%E6%B5%81 |
 
 ## 二、P2.2 补 CV 来源（共 7 条；id 92、93 按规则留空记入待确认清单 #242 / #241）
 
