@@ -18,6 +18,16 @@
 | 441 | 琴寄文乃 | https://zh.moegirl.org.cn/%E7%90%B4%E5%AF%84%E6%96%87%E4%B9%83 |
 | 443 | 朱雀院椿 | https://zh.moegirl.org.cn/%E6%9C%B1%E9%9B%80%E9%99%A2%E6%A4%BF |
 | 447 | 静流 | https://zh.moegirl.org.cn/%E6%98%9F%E9%87%8E%E9%9D%99%E6%B5%81 |
+| 449 | 蕾斯蒂亚·阿修道尔 | https://zh.moegirl.org.cn/%E8%95%BE%E6%96%AF%E8%92%82%E4%BA%9A%C2%B7%E9%98%BF%E4%BF%AE%E9%81%93%E5%B0%94 |
+| 450 | 艾斯特 | https://zh.moegirl.org.cn/%E6%8F%90%E9%9C%B2%E5%AF%86%E5%8A%AA%E6%96%AF%C2%B7%E8%89%BE%E6%96%AF%E7%89%B9 |
+| 451 | 卑弥呼 | https://baike.baidu.com/item/%E5%8D%91%E5%BC%A5%E5%91%BC/16373188 |
+| 454 | 朱雀院红叶 | https://zh.moegirl.org.cn/%E6%9C%B1%E9%9B%80%E9%99%A2%E7%BA%A2%E5%8F%B6 |
+| 1004 | 叶曦 | https://manga.bilibili.com/detail/mc30762<br>https://zh.moegirl.org.cn/%E5%8F%B6%E6%9B%A6 |
+| 1233 | 薙切爱丽丝 | https://zh.moegirl.org.cn/%E8%96%99%E5%88%87%E7%88%B1%E4%B8%BD%E4%B8%9D |
+| 1234 | 爱丽丝·伦德罗特 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E8%8E%B2%E5%BE%B7%E7%BD%97%E7%89%B9<br>https://baike.com/wikiid/4453592995949353719 |
+| 1237 | 爱丽丝·卡塔雷特 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E5%8D%A1%E5%A1%94%E9%9B%B7%E7%89%B9 |
+| 1238 | 爱丽丝 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%28Fate%29 |
+| 1239 | 瑞城爱丽丝 | https://lain.wiki/wiki/Alice_Mizuki |
 
 ## 二、P2.2 补 CV 来源（共 7 条；id 92、93 按规则留空记入待确认清单 #242 / #241）
 
