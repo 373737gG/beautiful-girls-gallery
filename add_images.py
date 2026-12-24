@@ -58,7 +58,7 @@ def main():
     for rel in refs:
         if rel.lower().endswith('.gif'): continue
         src = os.path.join(IMG, rel.replace('/', os.sep))
-        dst = os.path.join(THUMB, rel.replace('/', os.sep)[:-4] + '.webp')
+        dst = os.path.join(THUMB, os.path.splitext(rel.replace('/', os.sep))[0] + '.webp')
         if not os.path.exists(src): continue
         if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src): continue
         miss.append((rel, src, dst))

@@ -1,0 +1,48 @@
+{
+  "random10_ids": [
+    1048,
+    304,
+    554,
+    381,
+    1025,
+    901,
+    250,
+    932,
+    944,
+    1365
+  ],
+  "ok_cards": 10,
+  "ok_detail": 10,
+  "errors": [],
+  "eco": [
+    {
+      "p": "龙族/艾可_1.jpg",
+      "t": "images/thumbs/龙族/艾可_1.webp",
+      "d": "images/detail/龙族/艾可_1.webp"
+    },
+    {
+      "p": "龙族/4_1b.jpeg",
+      "t": "images/thumbs/龙族/4_1b.webp",
+      "d": "images/detail/龙族/4_1b.webp"
+    },
+    {
+      "p": "龙族/4_1.jpg",
+      "t": "images/thumbs/龙族/4_1.webp",
+      "d": "images/detail/龙族/4_1.webp"
+    },
+    {
+      "p": "龙族/4_2.jpg",
+      "t": "images/thumbs/龙族/4_2.webp",
+      "d": "images/detail/龙族/4_2.webp"
+    },
+    {
+      "p": "龙族/4_3.jpg",
+      "t": "images/thumbs/龙族/4_3.webp",
+      "d": "images/detail/龙族/4_3.webp"
+    }
+  ],
+  "orphans": {
+    "ok": true,
+    "orphans": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "orig_count_after_incl_underscore": 2631,
+  "orig_count_after_excl_underscore": 2630,
+  "dbl_orig": 525,
+  "dbl_deleted": 515,
+  "dbl_keep_smaller": 3,
+  "dbl_keep_missing": 7,
+  "dbl_after": 10,
+  "orph_thumb_deleted": 62,
+  "orph_normal_left": 0,
+  "normal_thumb_count": 2628,
+  "total_thumb_count": 2638,
+  "ref_nongif_unique": 2628,
+  "missing_normal_thumb": 0,
+  "detail_files": 2628,
+  "missing_detail": 0,
+  "kept_smaller_list": [
+    [
+      "thumbs/魔族/凛视_20261103_004929..webp",
+      "thumbs/魔族/凛视_20261103_004929.webp",
+      46552,
+      45882
+    ],
+    [
+      "thumbs/魔族/泥岩_20261103_004402..webp",
+      "thumbs/魔族/泥岩_20261103_004402.webp",
+      28170,
+      28150
+    ],
+    [
+      "thumbs/魔族/濯尘芙蓉_20261103_004547..webp",
+      "thumbs/魔族/濯尘芙蓉_20261103_004547.webp",
+      17776,
+      17770
+    ]
+  ],
+  "kept_missing_list": [
+    [
+      "thumbs/兽耳娘/琴柳_20261102_230958..webp",
+      null,
+      24116,
+      0
+    ],
+    [
+      "thumbs/兽耳娘/琴柳_20261102_231011..webp",
+      null,
+      20696,
+      0
+    ],
+    [
+      "thumbs/兽耳娘/琴柳_20261102_231025..webp",
+      null,
+      12946,
+      0
+    ],
+    [
+      "thumbs/兽耳娘/琴柳_20261102_231039..webp",
+      null,
+      13544,
+      0
+    ],
+    [
+      "thumbs/吸血鬼/莉莉丝_20261027_130341..webp",
+      null,
+      18262,
+      0
+    ],
+    [
+      "thumbs/魔女/140_3..webp",
+      null,
+      9926,
+      0
+    ],
+    [
+      "thumbs/魔女/44_戴安娜..webp",
+      null,
+      13906,
+      0
+    ]
+  ],
+  "tuolong_exists": true
+}
