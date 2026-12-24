@@ -1,0 +1,151 @@
+{
+  "checked": 5,
+  "passed": 5,
+  "all_pass": true,
+  "method": "实时 HTTP 抓取来源页（短 UA，直连失败回退代理 127.0.0.1:57621），解析 mw-parser-output 正文并核对 story 关键情节词命中情况",
+  "items": [
+    {
+      "id": 432,
+      "url": "https://zh.moegirl.org.cn/%E5%8F%A4%E6%A1%A5%E6%96%87%E4%B9%83",
+      "http_status": 200,
+      "source_chars": 2193,
+      "required_keys": [
+        "古桥文乃",
+        "85",
+        "离家出走",
+        "唯我",
+        "武元",
+        "天文"
+      ],
+      "hit_keys": [
+        "古桥文乃",
+        "85",
+        "离家出走",
+        "唯我",
+        "武元",
+        "天文"
+      ],
+      "miss_keys": [],
+      "extra_hit_keys": [
+        "母亲",
+        "做饭"
+      ],
+      "pass": true
+    },
+    {
+      "id": 441,
+      "url": "https://zh.moegirl.org.cn/%E7%90%B4%E5%AF%84%E6%96%87%E4%B9%83",
+      "http_status": 200,
+      "source_chars": 1989,
+      "required_keys": [
+        "琴寄文乃",
+        "仁浦",
+        "NLNS",
+        "狙击手",
+        "巡逻"
+      ],
+      "hit_keys": [
+        "琴寄文乃",
+        "仁浦",
+        "NLNS",
+        "狙击手",
+        "巡逻"
+      ],
+      "miss_keys": [],
+      "extra_hit_keys": [
+        "防人"
+      ],
+      "pass": true
+    },
+    {
+      "id": 449,
+      "url": "https://zh.moegirl.org.cn/%E8%95%BE%E6%96%AF%E8%92%82%E4%BA%9A%C2%B7%E9%98%BF%E4%BF%AE%E9%81%93%E5%B0%94",
+      "http_status": 200,
+      "source_chars": 2538,
+      "required_keys": [
+        "蕾斯蒂亚",
+        "神人",
+        "戒指",
+        "莲·阿修贝尔",
+        "精灵剑舞祭",
+        "精灵王"
+      ],
+      "hit_keys": [
+        "蕾斯蒂亚",
+        "神人",
+        "戒指",
+        "莲·阿修贝尔",
+        "精灵剑舞祭",
+        "精灵王"
+      ],
+      "miss_keys": [],
+      "extra_hit_keys": [
+        "劳伦弗洛斯特",
+        "巴哈姆特"
+      ],
+      "pass": true
+    },
+    {
+      "id": 1238,
+      "url": "https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%28Fate%29",
+      "http_status": 200,
+      "source_chars": 1263,
+      "required_keys": [
+        "爱丽丝",
+        "英国",
+        "Mooncell",
+        "童谣",
+        "白野"
+      ],
+      "hit_keys": [
+        "爱丽丝",
+        "英国",
+        "Mooncell",
+        "童谣",
+        "白野"
+      ],
+      "miss_keys": [],
+      "extra_hit_keys": [
+        "Last Encore"
+      ],
+      "pass": true
+    },
+    {
+      "id": 1255,
+      "url": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%AB%8B%E5%B8%8C",
+      "http_status": 200,
+      "source_chars": 10549,
+      "required_keys": [
+        "椎名立希",
+        "CRYCHIC",
+        "鼓手",
+        "祥子",
+        "灯"
+      ],
+      "hit_keys": [
+        "椎名立希",
+        "CRYCHIC",
+        "鼓手",
+        "祥子",
+        "灯"
+      ],
+      "miss_keys": [],
+      "extra_hit_keys": [
+        "MyGO"
+      ],
+      "pass": true
+    }
+  ],
+  "extra_baike_451_via_websearch": {
+    "id": 451,
+    "url": "https://baike.baidu.com/item/%E5%8D%91%E5%BC%A5%E5%91%BC/16373188",
+    "method": "WebSearch 实时检索百度百科词条正文（urllib 直连被反爬拦截返回 0）",
+    "confirmed_points": [
+      "黄泉比良坂最终修行险败龙脉被少年信长所救",
+      "雷属性神器以订下婚约形式传给织田信长成为未婚妻",
+      "对抗西之星亚瑟王与圆桌骑士",
+      "兰丸加入后一度视作情敌"
+    ],
+    "pass": true
+  }
+}
