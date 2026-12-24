@@ -38,6 +38,16 @@
 | 1248 | 爱丽丝·汪德兰 | https://anibase.net/zh-hans/character/4xD9k/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E6%B8%A9%E5%BE%B7%E5%85%B0<br>https://anihk.com/character/alice-wonderland-my-unique-skill-makes-me-op-even-at-level-1 |
 | 1250 | 黑羽爱丽丝 | https://shadowverse.fandom.com/wiki/Alice_Kurobane<br>https://en.namu.wiki/w/%EC%BF%A0%EB%A1%9C%EB%B0%94%EB%84%A4%20%EC%95%84%EB%A6%AC%EC%8A%A4 |
 | 1253 | 椎名日和 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%97%A5%E5%92%8C |
+| 1254 | 椎名枝里 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D |
+| 1255 | 椎名立希 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%AB%8B%E5%B8%8C |
+| 1257 | 椎名京 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E4%BA%AC |
+| 1258 | 椎名真冬 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%9C%9F%E5%86%AC |
+| 1259 | 椎名深夏 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%B7%B1%E5%A4%8F |
+| 1260 | 椎名紬 | https://whitecat2.pixnet.net/blog/post/70714333<br>https://anihk.com/character/tsumugi-shiina-liar-liar |
+| 1261 | 椎名杏子 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%9D%8F%E5%AD%90 |
+| 1262 | 椎名由夜 | https://baike.baidu.com/item/%E6%A4%8E%E5%90%8D%E7%94%B1%E5%A4%9C/6410806 |
+| 1263 | 椎名观月 | https://baike.baidu.com/item/%E6%A4%8E%E5%90%8D%E8%A7%82%E6%9C%88<br>https://baike.sogou.com/v147167.htm |
+| 1264 | 椎名樱子 | https://baike.baidu.com/view/980893.htm<br>https://magisternegimagi.fandom.com/wiki/%E6%A4%8E%E5%90%8D%E6%AB%BB%E5%AD%90 |
 
 ## 二、P2.2 补 CV 来源（共 7 条；id 92、93 按规则留空记入待确认清单 #242 / #241）
 
