@@ -349,7 +349,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 disk = set()
                 img_root = os.path.join(DIR, 'images')
                 for root, dirs, files in os.walk(img_root):
-                    dirs[:] = [d for d in dirs if d != 'thumbs']  # 缩略图是派生文件，不参与引用核对（防 2000+ 条孤儿误报淹没真问题）
+                    dirs[:] = [d for d in dirs if d not in ('thumbs', 'detail')]  # 缩略图/详情图是派生文件，不参与引用核对（防 2000+ 条孤儿误报淹没真问题）
                     for fn in files:
                         if fn.startswith('_'): continue
                         disk.add(os.path.relpath(os.path.join(root, fn), img_root).replace(os.sep, '/'))

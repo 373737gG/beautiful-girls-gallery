@@ -1,0 +1,18 @@
+{
+  "runs": [
+    {
+      "first_img_ms": 347.5,
+      "domcontentloaded_ms": 277.6
+    },
+    {
+      "first_img_ms": 348.9,
+      "domcontentloaded_ms": 288.7
+    },
+    {
+      "first_img_ms": 437,
+      "domcontentloaded_ms": 392.3
+    }
+  ],
+  "median_first_img": 348.9,
+  "median_dcl": 288.7
+}

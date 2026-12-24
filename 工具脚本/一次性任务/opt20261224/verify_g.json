@@ -1,0 +1,276 @@
+{
+  "errors": [],
+  "node_check": {
+    "returncode": 0,
+    "stderr": "",
+    "script_chars": 481183,
+    "pass": true
+  },
+  "script_tag_counts": {
+    "open": 1,
+    "close": 1,
+    "external_script_src": 0
+  },
+  "structure_before": {
+    "count": 1202,
+    "unique_ids": 1202,
+    "maxid": 1629,
+    "refs_total": 2630,
+    "refs_uniq": 2630,
+    "refs_nogif": 2628,
+    "zero_img": 0,
+    "dangling": 0
+  },
+  "structure_after": {
+    "count": 1202,
+    "unique_ids": 1202,
+    "maxid": 1629,
+    "refs_total": 2630,
+    "refs_uniq": 2630,
+    "refs_nogif": 2628,
+    "zero_img": 0,
+    "dangling": 0
+  },
+  "structure_matches_baseline_except_expected": true,
+  "field_diff_summary": {
+    "cv": {
+      "count": 7,
+      "ids": [
+        15,
+        29,
+        37,
+        48,
+        52,
+        54,
+        58
+      ]
+    },
+    "desc": {
+      "count": 2,
+      "ids": [
+        54,
+        89
+      ]
+    },
+    "images": {
+      "count": 1,
+      "ids": [
+        4
+      ]
+    },
+    "story": {
+      "count": 42,
+      "ids": [
+        432,
+        434,
+        435,
+        437,
+        438,
+        439,
+        440,
+        441,
+        443,
+        447,
+        449,
+        450,
+        451,
+        454,
+        1004,
+        1233,
+        1234,
+        1236,
+        1237,
+        1238,
+        1239,
+        1240,
+        1241,
+        1242,
+        1243,
+        1244,
+        1245,
+        1246,
+        1248,
+        1249,
+        1250,
+        1253,
+        1254,
+        1255,
+        1257,
+        1258,
+        1259,
+        1260,
+        1261,
+        1262,
+        1263,
+        1264
+      ]
+    },
+    "tags": {
+      "count": 8,
+      "ids": [
+        36,
+        57,
+        59,
+        108,
+        228,
+        229,
+        1297,
+        1332
+      ]
+    }
+  },
+  "unauthorized_changes": [],
+  "non_empty_name_changes": 0,
+  "name_source_type_race_star_birth_changes": 0,
+  "filter_predicate_block_identical": true,
+  "page_size_before_after": [
+    [
+      "PAGE_SIZE = 16"
+    ],
+    [
+      "PAGE_SIZE = 16"
+    ]
+  ],
+  "loadMore_fn_identical": true,
+  "forbidden_words_base_vs_cur": {
+    "待确认": [
+      0,
+      0
+    ],
+    "存疑": [
+      1,
+      1
+    ],
+    "未核实": [
+      0,
+      0
+    ],
+    "TODO": [
+      0,
+      0
+    ]
+  },
+  "disk": {
+    "orig_excl_underscore": 2630,
+    "tuolong_exists": true,
+    "detail_files_on_disk": 2628,
+    "detail_expected_targets_uniq": 2628,
+    "detail_stem_collisions": {},
+    "missing_detail_count": 0,
+    "thumb_total_on_disk": 2638,
+    "thumb_double_dot_left": 10,
+    "thumb_normal_stems_uniq": 2628,
+    "thumb_normal_stems_duplicate": 0,
+    "detail_p95_kb": 209.8,
+    "detail_max_kb": 411.3,
+    "gt3_orig_count_matched": 88,
+    "gt3_detail_max_kb": 357.6,
+    "gt3_detail_over400": 0
+  },
+  "record_files_diff_lines": 0,
+  "sample20_count": 20,
+  "exp_first_img_after_ms": 495.4,
+  "exp_domcontentloaded_after_ms": 426,
+  "selfcheck": {
+    "http_ok": true,
+    "ok": true,
+    "issues_count": 0,
+    "raw_full": "{\"ok\": true, \"issues\": []}"
+  },
+  "orphans": {
+    "ok": true,
+    "orphans": [],
+    "raw_full": "{\"ok\": true, \"orphans\": []}"
+  },
+  "detail_fallback_test": {
+    "loaded": true,
+    "isOriginal": true,
+    "src": "http://127.0.0.1:8899/images/%E6%9C%BA%E5%A8%98/%E8%89%BE%E6%8B%89_2.jpg",
+    "fbk": "1"
+  },
+  "console_3_states": {
+    "home_new_errors": 0,
+    "detail_new_errors": 0,
+    "fs_new_errors": 0,
+    "js_errors": [],
+    "console_non_resource_errors": [],
+    "http_404_urls": [
+      "http://127.0.0.1:8899/images/detail/not_exist_g_test_99999.webp",
+      "http://127.0.0.1:8899/tag-groups"
+    ]
+  },
+  "detail_375_after_fresh": {
+    "111": {
+      "ms": 34,
+      "src": "http://127.0.0.1:8899/images/detail/吸血鬼/41_华法琳.webp",
+      "nw": 1131,
+      "nh": 1600,
+      "isDetail": true
+    },
+    "51": {
+      "ms": 38.2,
+      "src": "http://127.0.0.1:8899/images/detail/龙族/风笛_1.webp",
+      "nw": 780,
+      "nh": 1103,
+      "isDetail": true
+    },
+    "224": {
+      "ms": 36.8,
+      "src": "http://127.0.0.1:8899/images/detail/机娘/洛天依_1.webp",
+      "nw": 447,
+      "nh": 447,
+      "isDetail": true
+    }
+  },
+  "heaviest_single_after_fresh": [
+    {
+      "rel": "机娘/169_1.jpeg",
+      "id": 169,
+      "name": "艾拉",
+      "idx": 5,
+      "orig_mb": 11.93,
+      "ms": 91.3,
+      "src": "http://127.0.0.1:8899/images/机娘/169_1.jpeg",
+      "nw": 6794,
+      "nh": 5943,
+      "final_after_ms": 7.9,
+      "final_src": "http://127.0.0.1:8899/images/detail/机娘/169_1.webp",
+      "final_nw": 1600,
+      "final_nh": 1400,
+      "isDetail": true
+    },
+    {
+      "rel": "魔女/119_3.jpg",
+      "id": 119,
+      "name": "莎缇拉",
+      "idx": 5,
+      "orig_mb": 11.87,
+      "ms": 70.7,
+      "src": "http://127.0.0.1:8899/images/魔女/119_3.jpg",
+      "nw": 3240,
+      "nh": 5760,
+      "final_after_ms": 17.7,
+      "final_src": "http://127.0.0.1:8899/images/detail/魔女/119_3.webp",
+      "final_nw": 900,
+      "final_nh": 1600,
+      "isDetail": true
+    },
+    {
+      "rel": "机娘/200_3.jpg",
+      "id": 200,
+      "name": "布偶熊·觅语",
+      "idx": 1,
+      "orig_mb": 11.15,
+      "ms": 79.9,
+      "src": "http://127.0.0.1:8899/images/机娘/200_3.jpg",
+      "nw": 5000,
+      "nh": 2857,
+      "final_after_ms": 15.4,
+      "final_src": "http://127.0.0.1:8899/images/detail/机娘/200_3.webp",
+      "final_nw": 1600,
+      "final_nh": 914,
+      "isDetail": true
+    }
+  ],
+  "pass": true
+}
