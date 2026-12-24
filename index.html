@@ -2152,7 +2152,7 @@ function imgRetry(el){
   delete el.dataset.retry;
   imgFail(el);
 }
-// ===== 缩略图体系（2026-11-05）：列表用 thumbs/ 小图，详情/全屏/轮播/拼图永远原图 =====
+// ===== 图片分级：列表用 thumbs/ 小图，详情/全屏/轮播用 detail/ 中图（失败回退原图），拼图仍用原图 =====
 // 缩略图路径：thumbs/ 镜像原路径结构，扩展名统一 .webp；外链/gif 直接用原图
 function thumbURL(p){
   if(!p) return '';
@@ -2165,6 +2165,25 @@ function thumbFail(el){
   const full=el.dataset.full;
   if(full && el.src!==full && el.getAttribute('src')!==full){ el.src=full; return; }
   imgFail(el);
+}
+function detailURL(p){
+  if(!p) return '';
+  if(p.startsWith('http')||p.startsWith('data:')||/\.gif$/i.test(p)) return resolveImg(p);
+  const raw=p.replace(/^images\//,'');
+  return 'images/detail/'+raw.replace(/\.[^.]+$/,'')+'.webp';
+}
+// detail 失败 → 回退原图（data-full），原图也挂 → imgRetry
+function detailFail(el){
+  const full=el.dataset.full;
+  if(full && !el.dataset.fbk){ el.dataset.fbk='1'; el.src=full; return; }
+  imgRetry(el);
+}
+// 全屏专用：detail 失败先回退原图，再沿用原有 2 次重试
+function fsImgFail(el){
+  const full=el.dataset.full;
+  if(full && !el.dataset.fbk){ el.dataset.fbk='1'; el.src=full; return; }
+  const n=+(el.dataset.retry||0);
+  if(n<2){ el.dataset.retry=n+1; const base=el.src.split('?')[0]; setTimeout(()=>{ el.src=base+'?r='+(n+1); },350); }
 }
 // 高频标签：被 ≥2 个角色使用的标签（筛选区只列这些；纯统计，不动数据）
 function highFreqTags(){
@@ -2344,7 +2363,7 @@ function renderView(id){
   const c=data.find(x=>x.id===id);
   const idx=currentImgIdx[id]||0;
   const n=c.images?c.images.length:0;
-  const img=n>0?resolveImg(c.images[idx]):'';
+  const img=n>0?detailURL(c.images[idx]):'';
   const tags=(c.tags||[]).map(t=>`<span class="card-tag">${t}</span>`).join('');
   const histItems=history.slice(-6).filter(h=>h!==id).map(h=>{
     const ch=data.find(x=>x.id===h); if(!ch) return '';
@@ -2355,7 +2374,7 @@ function renderView(id){
   }).join('');
 
   document.getElementById('viewContent').innerHTML=`
-    ${img?`<img class="modal-img" src="${img}" decoding="async" onclick="openFS(${id},${idx})" onerror="imgRetry(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
+    ${img?`<img class="modal-img" src="${img}" data-full="${resolveImg(c.images[idx])}" decoding="async" onclick="openFS(${id},${idx})" onerror="detailFail(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
     ${n>1?`<div class="modal-nav">
       <button class="btn" onclick="navImg(${id},-1)">← 上一张</button>
       <span style="color:var(--text2)">${idx+1} / ${n}</span>
@@ -2400,7 +2419,7 @@ function prefetchImgs(id){
   const idx=currentImgIdx[id]||0;
   [idx+1,idx-1].forEach(i=>{
     const im=new Image();
-    im.src=resolveImg(c.images[((i%c.images.length)+c.images.length)%c.images.length]);
+    im.src=detailURL(c.images[((i%c.images.length)+c.images.length)%c.images.length]);
   });
 }
 
@@ -2472,8 +2491,10 @@ function carouselShow(){
   const e=carouselList[carouselIdx]; if(!e) return;
   const c=e.c;
   const ci=document.getElementById('carouselImg');
-  ci.src=resolveImg(c.images[e.idx]);
-  ci.onerror=function(){this.style.opacity=.2};
+  ci.dataset.full=resolveImg(c.images[e.idx]);
+  delete ci.dataset.fbk;
+  ci.src=detailURL(c.images[e.idx]);
+  ci.onerror=function(){ if(this.dataset.fbk){this.style.opacity=.2;return;} this.dataset.fbk='1'; this.src=this.dataset.full; };
   ci.onload=function(){this.style.opacity=1};
   document.getElementById('carouselName').textContent=c.name;
   document.getElementById('carouselSub').textContent=`${getRace(c)} · ${c.source} · ${c.images.length}P${carouselAllImgs?` · 第${e.idx+1}张`:''}`;
@@ -2926,8 +2947,10 @@ function openFS(id,idx){
   const c=data.find(x=>x.id===id);
   const fimg=document.getElementById('fsImg');
   fimg.dataset.retry=0;
-  fimg.onerror=function(){ const n=+(this.dataset.retry||0); if(n<2){ this.dataset.retry=n+1; const base=this.src.split('?')[0]; setTimeout(()=>{ this.src=base+'?r='+(n+1); },350); } };
-  fimg.src=resolveImg(c.images[idx]);
+  delete fimg.dataset.fbk;
+  fimg.dataset.full=resolveImg(c.images[idx]);
+  fimg.onerror=function(){ fsImgFail(this); };
+  fimg.src=detailURL(c.images[idx]);
   openModalTracked('fsView');
 }
 function closeFS(){document.getElementById('fsView').style.display='none';fsCharId=null;restoreScroll()}
@@ -2938,7 +2961,9 @@ function fsNav(d,e){
   currentImgIdx[fsCharId]=idx;
   const fimg=document.getElementById('fsImg');
   fimg.dataset.retry=0;
-  fimg.src=resolveImg(c.images[idx]);
+  delete fimg.dataset.fbk;
+  fimg.dataset.full=resolveImg(c.images[idx]);
+  fimg.src=detailURL(c.images[idx]);
   prefetchImgs(fsCharId);
 }
 
@@ -3011,7 +3036,7 @@ function cleanOrphans(){
   if(!isServerMode()){toast('请用「启动图鉴.bat」服务器模式打开后再清理');return}
   fetch('/orphans').then(r=>r.json()).then(res=>{
     if(!res.ok){toast('读取失败：'+(res.error||'未知错误'));return}
-    const orphans=res.orphans.filter(rel=>!rel.startsWith('thumbs/')); // 双保险：缩略图是派生文件，绝不可当孤儿清理
+    const orphans=res.orphans.filter(rel=>!rel.startsWith('thumbs/')&&!rel.startsWith('detail/')); // 双保险：缩略图/详情图是派生文件，绝不可当孤儿清理
     if(!orphans.length){toast('没有孤儿图片，很干净 ✨');return}
     const preview=orphans.slice(0,10).join('\n')+(orphans.length>10?`\n……共 ${orphans.length} 张`:'');
     if(!confirm(`发现 ${orphans.length} 张未被任何角色引用的孤儿图片：\n${preview}\n\n确定全部删除？`)) return;

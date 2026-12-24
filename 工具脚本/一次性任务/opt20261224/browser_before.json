@@ -1,0 +1,52 @@
+{
+  "first_img_after_nav_ms": 409.9,
+  "domcontentloaded_ms": 332.6,
+  "detail_375": {
+    "111": {
+      "ms": 17.3,
+      "src": "http://127.0.0.1:8899/images/%E5%90%B8%E8%A1%80%E9%AC%BC/41_%E5%8D%8E%E6%B3%95%E7%90%B3.jpg",
+      "nw": 1600,
+      "nh": 2263,
+      "imgBytes": 274827,
+      "page_errors": []
+    },
+    "51": {
+      "ms": 45.7,
+      "src": "http://127.0.0.1:8899/images/%E9%BE%99%E6%97%8F/%E9%A3%8E%E7%AC%9B_1.jpg",
+      "nw": 780,
+      "nh": 1103,
+      "imgBytes": 138700,
+      "page_errors": []
+    },
+    "224": {
+      "ms": 35.3,
+      "src": "http://127.0.0.1:8899/images/%E6%9C%BA%E5%A8%98/%E6%B4%9B%E5%A4%A9%E4%BE%9D_1.jpg",
+      "nw": 447,
+      "nh": 447,
+      "imgBytes": 21915,
+      "page_errors": []
+    }
+  },
+  "p56_before_states": {
+    "s1": {
+      "hasReset": false,
+      "q": "爱丽丝"
+    },
+    "s3": {
+      "y": 617,
+      "btn": false
+    },
+    "s4": {
+      "marks": 0
+    },
+    "s5": {
+      "hash": "",
+      "count": 0
+    },
+    "s2": {
+      "sysLight": true,
+      "bodyLight": false,
+      "saved": null
+    }
+  }
+}

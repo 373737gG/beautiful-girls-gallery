@@ -1,0 +1,16 @@
+{
+  "non_gif_refs": 2628,
+  "missing_detail": 0,
+  "missing_list": [],
+  "detail_files_on_disk": 2627,
+  "p95_kb_dec": 210.5,
+  "p95_kib": 205.6,
+  "max_kb_dec": 411.3,
+  "max_kib": 401.6,
+  "over400_dec_count": 3,
+  "over800_dec_count": 0,
+  "over1600_px": [],
+  "gt3_count": 88,
+  "gt3_max_kb_dec": 357.6,
+  "gt3_over400": []
+}

@@ -157,7 +157,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 orphans = []
                 img_root = os.path.join(DIR, 'images')
                 for root, dirs, files in os.walk(img_root):
-                    dirs[:] = [d for d in dirs if d != 'thumbs']  # 缩略图是派生文件，永不进数据引用，不参与孤儿审计（防「清理孤儿图」误删）
+                    dirs[:] = [d for d in dirs if d not in ('thumbs', 'detail')]  # 缩略图/详情图是派生文件，永不进数据引用，不参与孤儿审计（防「清理孤儿图」误删）
                     for fn in files:
                         if fn.startswith('_'):
                             continue

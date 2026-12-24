@@ -1,0 +1,149 @@
+{
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "checks": {
+    "modal": {
+      "src": "images/detail/机娘/169_1.webp",
+      "full": "images/机娘/169_1.jpeg"
+    },
+    "prefetch": [
+      "images/detail/机娘/169_4.webp",
+      "images/detail/机娘/艾拉_4.webp"
+    ],
+    "fs_open": {
+      "src": "images/detail/机娘/169_1.webp",
+      "full": "images/机娘/169_1.jpeg",
+      "nw": 1600
+    },
+    "fs_nav": {
+      "src": "images/detail/机娘/169_4.webp",
+      "full": "images/机娘/169_4.jpg"
+    },
+    "carousel": {
+      "src": "images/detail/龙族/02_1.webp",
+      "full": "images/龙族/02_1.jpg"
+    },
+    "fallback": {
+      "ok": false
+    },
+    "fallback_detail_attr": true
+  },
+  "heavy5_375_detail_open": {
+    "111": {
+      "ms": 28,
+      "src": "http://127.0.0.1:8899/images/detail/吸血鬼/41_华法琳.webp",
+      "nw": 1131,
+      "nh": 1600
+    },
+    "51": {
+      "ms": 18.3,
+      "src": "http://127.0.0.1:8899/images/detail/龙族/风笛_1.webp",
+      "nw": 780,
+      "nh": 1103
+    },
+    "224": {
+      "ms": 23.4,
+      "src": "http://127.0.0.1:8899/images/detail/机娘/洛天依_1.webp",
+      "nw": 447,
+      "nh": 447
+    },
+    "119": {
+      "ms": 14,
+      "src": "http://127.0.0.1:8899/images/detail/魔女/莎缇拉_1.webp",
+      "nw": 1500,
+      "nh": 1500
+    },
+    "194": {
+      "ms": 17.8,
+      "src": "http://127.0.0.1:8899/images/detail/机娘/赛琳娜_1.webp",
+      "nw": 1200,
+      "nh": 503
+    }
+  },
+  "heavy5_single_after": [
+    {
+      "rel": "机娘/169_1.jpeg",
+      "id": 169,
+      "name": "艾拉",
+      "idx": 5,
+      "orig_mb": 11.93,
+      "ms": 91.3,
+      "src": "http://127.0.0.1:8899/images/机娘/169_1.jpeg",
+      "nw": 6794,
+      "nh": 5943,
+      "after_ms": 30.6,
+      "after_nw": 1600,
+      "after_nh": 1400,
+      "after_src": "http://127.0.0.1:8899/images/detail/机娘/169_1.webp",
+      "after_px": 2240000
+    },
+    {
+      "rel": "魔女/119_3.jpg",
+      "id": 119,
+      "name": "莎缇拉",
+      "idx": 5,
+      "orig_mb": 11.87,
+      "ms": 70.7,
+      "src": "http://127.0.0.1:8899/images/魔女/119_3.jpg",
+      "nw": 3240,
+      "nh": 5760,
+      "after_ms": 10.2,
+      "after_nw": 900,
+      "after_nh": 1600,
+      "after_src": "http://127.0.0.1:8899/images/detail/魔女/119_3.webp",
+      "after_px": 1440000
+    },
+    {
+      "rel": "机娘/200_3.jpg",
+      "id": 200,
+      "name": "布偶熊·觅语",
+      "idx": 1,
+      "orig_mb": 11.15,
+      "ms": 79.9,
+      "src": "http://127.0.0.1:8899/images/机娘/200_3.jpg",
+      "nw": 5000,
+      "nh": 2857,
+      "after_ms": 16.6,
+      "after_nw": 1600,
+      "after_nh": 914,
+      "after_src": "http://127.0.0.1:8899/images/detail/机娘/200_3.webp",
+      "after_px": 1462400
+    },
+    {
+      "rel": "吸血鬼/111_3.jpg",
+      "id": 111,
+      "name": "华法琳",
+      "idx": 3,
+      "orig_mb": 10.85,
+      "ms": 60.1,
+      "src": "http://127.0.0.1:8899/images/吸血鬼/111_3.jpg",
+      "nw": 4320,
+      "nh": 7680,
+      "after_ms": 36.6,
+      "after_nw": 900,
+      "after_nh": 1600,
+      "after_src": "http://127.0.0.1:8899/images/detail/吸血鬼/111_3.webp",
+      "after_px": 1440000
+    },
+    {
+      "rel": "机娘/224_3.jpg",
+      "id": 224,
+      "name": "洛天依",
+      "idx": 7,
+      "orig_mb": 10.64,
+      "ms": 67.8,
+      "src": "http://127.0.0.1:8899/images/机娘/224_3.jpg",
+      "nw": 7200,
+      "nh": 4050,
+      "after_ms": 8.9,
+      "after_nw": 1600,
+      "after_nh": 900,
+      "after_src": "http://127.0.0.1:8899/images/detail/机娘/224_3.webp",
+      "after_px": 1440000
+    }
+  ]
+}
