@@ -28,6 +28,16 @@
 | 1237 | 爱丽丝·卡塔雷特 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E5%8D%A1%E5%A1%94%E9%9B%B7%E7%89%B9 |
 | 1238 | 爱丽丝 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%28Fate%29 |
 | 1239 | 瑞城爱丽丝 | https://lain.wiki/wiki/Alice_Mizuki |
+| 1240 | 爱丽丝·布兰奇 | https://baike.baidu.com/view/6015713.htm |
+| 1241 | 爱丽丝·斯塔尔吉亚 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E5%8F%B2%E5%A1%94%E5%90%89%E4%BA%9A |
+| 1242 | 希里爱丽丝 | https://zh.moegirl.org.cn/%E5%B8%8C%E9%87%8C%E7%88%B1%E4%B8%BD%E4%B8%9D |
+| 1243 | 四叶爱丽丝 | https://zh.moegirl.org.cn/%E5%9B%9B%E5%8F%B6%E7%88%B1%E4%B8%BD%E4%B8%9D |
+| 1244 | 爱丽丝·盖哈比奇 | https://www.wikiwand.com/zh-hans/articles/%E7%88%86%E4%B8%B8%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8<br>https://baike.baidu.com/item/%E7%88%B1%E4%B8%BD%E4%B8%9D%E4%BA%9A%E5%B0%94 |
+| 1245 | 爱丽丝·L·马尔维恩 | https://zhm.100ke.info/wiki/%E9%9D%9E%E6%88%B0%E7%89%B9%E6%94%BB%E9%9A%8A |
+| 1246 | 爱丽丝·利德尔 | https://baike.baidu.com/item/%E5%BF%83%E4%B9%8B%E5%9B%BD%E7%9A%84%E7%88%B1%E4%B8%BD%E4%B8%9D<br>http://aliceinwonderland.wikia.com/wiki/Alice_in_the_Country_of_the_Heart~Wonderful_Wonder_World~ |
+| 1248 | 爱丽丝·汪德兰 | https://anibase.net/zh-hans/character/4xD9k/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E6%B8%A9%E5%BE%B7%E5%85%B0<br>https://anihk.com/character/alice-wonderland-my-unique-skill-makes-me-op-even-at-level-1 |
+| 1250 | 黑羽爱丽丝 | https://shadowverse.fandom.com/wiki/Alice_Kurobane<br>https://en.namu.wiki/w/%EC%BF%A0%EB%A1%9C%EB%B0%94%EB%84%A4%20%EC%95%84%EB%A6%AC%EC%8A%A4 |
+| 1253 | 椎名日和 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%97%A5%E5%92%8C |
 
 ## 二、P2.2 补 CV 来源（共 7 条；id 92、93 按规则留空记入待确认清单 #242 / #241）
 
