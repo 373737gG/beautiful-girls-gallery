@@ -267,6 +267,9 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 .bday-row .bd{font-size:12px;color:var(--star);font-weight:700;white-space:nowrap}
 .bday-row.today{border-color:var(--star)}
 .bday-row .bbadge{font-size:11px;color:#1f2328;background:var(--star);border-radius:999px;padding:1px 8px;font-weight:700;white-space:nowrap}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
+}
 </style>
 </head>
 <body>
@@ -317,35 +320,35 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 <div class="grid" id="grid"></div>
 
 <!-- 详情弹窗 -->
-<div class="modal-overlay" id="viewModal" onclick="if(event.target===this)closeModal('viewModal')">
+<div class="modal-overlay" id="viewModal" role="dialog" aria-modal="true" aria-label="角色详情" onclick="if(event.target===this)closeModal('viewModal')">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal('viewModal')">×</button>
+    <button class="modal-close" aria-label="关闭弹窗" onclick="closeModal('viewModal')">×</button>
     <div id="viewContent"></div>
   </div>
 </div>
 
 <!-- 生日弹窗 -->
-<div class="modal-overlay" id="bdayModal" onclick="if(event.target===this)closeModal('bdayModal')">
+<div class="modal-overlay" id="bdayModal" role="dialog" aria-modal="true" aria-label="生日面板" onclick="if(event.target===this)closeModal('bdayModal')">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal('bdayModal')">×</button>
+    <button class="modal-close" aria-label="关闭弹窗" onclick="closeModal('bdayModal')">×</button>
     <h3 style="color:var(--text)">🎂 生日面板 <span id="bdayTotal" style="font-size:12px;color:var(--text2);font-weight:normal;margin-left:6px"></span></h3>
     <div id="bdayModalBody"></div>
   </div>
 </div>
 
 <!-- 编辑弹窗 -->
-<div class="modal-overlay" id="editModal" onclick="if(event.target===this)closeModal('editModal')">
+<div class="modal-overlay" id="editModal" role="dialog" aria-modal="true" aria-label="编辑角色" onclick="if(event.target===this)closeModal('editModal')">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal('editModal')">×</button>
+    <button class="modal-close" aria-label="关闭弹窗" onclick="closeModal('editModal')">×</button>
     <h3 id="editTitle" style="color:var(--text);margin-bottom:16px">编辑角色</h3>
     <div id="editForm"></div>
   </div>
 </div>
 
 <!-- 标签分组管理弹窗（仅服务器模式入口） -->
-<div class="modal-overlay" id="groupModal" onclick="if(event.target===this)closeModal('groupModal')">
+<div class="modal-overlay" id="groupModal" role="dialog" aria-modal="true" aria-label="标签分组管理" onclick="if(event.target===this)closeModal('groupModal')">
   <div class="modal">
-    <button class="modal-close" onclick="closeModal('groupModal')">×</button>
+    <button class="modal-close" aria-label="关闭弹窗" onclick="closeModal('groupModal')">×</button>
     <h3 style="color:var(--text);margin-bottom:12px">⚙️ 标签分组管理</h3>
     <div id="gmBody"></div>
     <div class="gm-actions">
@@ -358,33 +361,33 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 </div>
 
 <!-- 全屏看图 -->
-<div class="fs-view" id="fsView" onclick="if(event.target===this)closeFS()">
-  <span class="fs-close" onclick="closeFS()">×</span>
-  <span class="fs-nav fs-prev" onclick="fsNav(-1,event)">‹</span>
-  <img id="fsImg">
-  <span class="fs-nav fs-next" onclick="fsNav(1,event)">›</span>
+<div class="fs-view" id="fsView" role="dialog" aria-modal="true" aria-label="全屏看图" onclick="if(event.target===this)closeFS()">
+  <span class="fs-close" role="button" aria-label="关闭全屏" onclick="closeFS()">×</span>
+  <span class="fs-nav fs-prev" role="button" aria-label="上一张图" onclick="fsNav(-1,event)">‹</span>
+  <img id="fsImg" alt="">
+  <span class="fs-nav fs-next" role="button" aria-label="下一张图" onclick="fsNav(1,event)">›</span>
 </div>
 
 <div class="toast" id="toast"></div>
 
 <!-- 背景音乐播放器 -->
-<button class="music-fab" id="musicFab" onclick="musicTogglePanel()" title="背景音乐">🎵</button>
+<button class="music-fab" id="musicFab" onclick="musicTogglePanel()" title="背景音乐" aria-label="背景音乐">🎵</button>
 <div class="music-panel" id="musicPanel">
   <div class="music-head"><span>🎵 背景音乐</span><span class="music-count" id="musicCount"></span></div>
   <div class="music-track" id="musicTrack">加载中…</div>
   <div class="music-controls">
-    <button onclick="musicNext(-1)" title="上一首">⏮</button>
-    <button id="musicPlayBtn" onclick="musicTogglePlay()" title="播放/暂停">▶</button>
-    <button onclick="musicNext(1)" title="下一首">⏭</button>
+    <button onclick="musicNext(-1)" title="上一首" aria-label="上一首">⏮</button>
+    <button id="musicPlayBtn" onclick="musicTogglePlay()" title="播放/暂停" aria-label="播放/暂停">▶</button>
+    <button onclick="musicNext(1)" title="下一首" aria-label="下一首">⏭</button>
   </div>
   <div class="music-vol">🔈<input type="range" min="0" max="100" value="60" oninput="musicVol(this.value)"><span id="musicVolVal">60%</span></div>
   <audio id="musicAudio" preload="none" onended="musicLoad(musicCur+1);document.getElementById('musicAudio').play().catch(()=>{})"></audio>
 </div>
 
 <!-- 轮播鉴赏模式 -->
-<div class="carousel" id="carousel">
-  <span class="carousel-exit" onclick="stopCarousel()">×</span>
-  <img id="carouselImg" src="">
+<div class="carousel" id="carousel" role="dialog" aria-modal="true" aria-label="轮播鉴赏">
+  <span class="carousel-exit" role="button" aria-label="退出轮播" onclick="stopCarousel()">×</span>
+  <img id="carouselImg" src="" alt="">
   <div class="carousel-info" id="carouselName"></div>
   <div class="carousel-sub" id="carouselSub"></div>
   <div class="carousel-dots" id="carouselDots"></div>
@@ -397,7 +400,7 @@ kbd{background:var(--bg2);border:1px solid var(--border);border-bottom-width:2px
 </div>
 
 <!-- 拼图模式 -->
-<div class="modal-overlay" id="collageModal" onclick="if(event.target===this)closeModal('collageModal')">
+<div class="modal-overlay" id="collageModal" role="dialog" aria-modal="true" aria-label="拼图选最爱" onclick="if(event.target===this)closeModal('collageModal')">
   <div class="collage-modal">
     <div class="collage-topbar">
       <button class="btn" onclick="closeModal('collageModal')">✕ 关闭</button>
@@ -1910,7 +1913,7 @@ function renderBdayModal(){
     html+='<div class="bday-rows">'+rows.map(c=>{
       const img=c.images&&c.images.length?resolveImg(c.images[0]):'';
       const today=isBdayToday(c);
-      const av=img?`<img src="${thumbURL(img)}" data-full="${resolveImg(img)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`
+      const av=img?`<img src="${thumbURL(img)}" data-full="${resolveImg(img)}" alt="" role="presentation" loading="lazy" decoding="async" onerror="thumbFail(this)">`
         :'<div style="width:40px;height:40px;border-radius:8px;background:var(--border);flex-shrink:0"></div>';
       return `<div class="bday-row ${today?'today':''}" onclick="closeModal('bdayModal');openView(${c.id})">
         ${av}
@@ -2044,8 +2047,8 @@ function cardHtml(c){
   const bdayLine = birthParts(c) ? `<div class="card-bday ${bToday?'is-today':''}">生日：${fmtBirth(c)}${bToday?' · 今天生日！🎂':''}</div>` : '';
   return `<div class="card ${missing?'missing':''} ${bToday?'today-card':''}" data-cid="${c.id}" onclick="openView(${c.id})">
     <div class="card-img-wrap">
-      ${img?`<img class="card-img" src="${thumbURL(img)}" data-full="${resolveImg(img)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div class="img-fallback">无图</div>'}
-      <button class="card-star ${c.star?'on':''}" data-star-id="${c.id}" onclick="event.stopPropagation();toggleStar(${c.id})">${c.star?'★':'☆'}</button>
+      ${img?`<img class="card-img" src="${thumbURL(img)}" data-full="${resolveImg(img)}" alt="${esc(c.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div class="img-fallback">无图</div>'}
+      <button class="card-star ${c.star?'on':''}" aria-label="${c.star?'取消收藏':'收藏'}" data-star-id="${c.id}" onclick="event.stopPropagation();toggleStar(${c.id})">${c.star?'★':'☆'}</button>
       ${pc>1?`<span class="card-pcount">${pc}P</span>`:''}
     </div>
     <div class="card-info">
@@ -2369,12 +2372,12 @@ function renderView(id){
     const ch=data.find(x=>x.id===h); if(!ch) return '';
     const hi=ch.images&&ch.images.length?resolveImg(ch.images[0]):'';
     return `<div class="history-item" onclick="openView(${ch.id})">
-      ${hi?`<img src="${thumbURL(hi)}" data-full="${resolveImg(hi)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
+      ${hi?`<img src="${thumbURL(hi)}" data-full="${resolveImg(hi)}" alt="${esc(ch.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
       <span>${ch.name}</span></div>`;
   }).join('');
 
   document.getElementById('viewContent').innerHTML=`
-    ${img?`<img class="modal-img" src="${img}" data-full="${resolveImg(c.images[idx])}" decoding="async" onclick="openFS(${id},${idx})" onerror="detailFail(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
+    ${img?`<img class="modal-img" src="${img}" data-full="${resolveImg(c.images[idx])}" alt="${esc(c.name)} 第${idx+1}张，共${n}张" decoding="async" onclick="openFS(${id},${idx})" onerror="detailFail(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
     ${n>1?`<div class="modal-nav">
       <button class="btn" onclick="navImg(${id},-1)">← 上一张</button>
       <span style="color:var(--text2)">${idx+1} / ${n}</span>
@@ -2383,7 +2386,7 @@ function renderView(id){
       <button class="btn btn-sm" style="color:var(--danger)" onclick="deleteImage(${id},${idx})">删此图</button>
     </div>`:''}
     <div class="modal-name">${c.name}
-      <button class="card-star ${c.star?'on':''}" style="background:none;border:none;font-size:22px;cursor:pointer" onclick="toggleStar(${c.id})">${c.star?'★':'☆'}</button>
+      <button class="card-star ${c.star?'on':''}" aria-label="${c.star?'取消收藏':'收藏'}" style="background:none;border:none;font-size:22px;cursor:pointer" onclick="toggleStar(${c.id})">${c.star?'★':'☆'}</button>
     </div>
     <div class="modal-meta">${getRace(c)} · ${c.source} · ${c.type}${c.cv?` · 🎙 ${c.cv}`:''}${n>1?` · ${n}张图`:''}
       <div class="card-tags" style="margin-top:6px">${tags}</div>
@@ -2494,6 +2497,7 @@ function carouselShow(){
   ci.dataset.full=resolveImg(c.images[e.idx]);
   delete ci.dataset.fbk;
   ci.src=detailURL(c.images[e.idx]);
+  ci.alt=`${c.name} 第${e.idx+1}张，共${c.images.length}张`;
   ci.onerror=function(){ if(this.dataset.fbk){this.style.opacity=.2;return;} this.dataset.fbk='1'; this.src=this.dataset.full; };
   ci.onload=function(){this.style.opacity=1};
   document.getElementById('carouselName').textContent=c.name;
@@ -2589,7 +2593,7 @@ function renderCollageGrid(){
         const selIdx=collageSelected.indexOf(url);
         return `<div class="collage-item ${selIdx>=0?'selected':''}" data-num="${selIdx+1||''}"
           onclick="toggleCollageImg('${url.replace(/'/g,"\\'")}')">
-          <img src="${url}" loading="lazy" onerror="this.parentElement.classList.add('collage-fail')">
+          <img src="${url}" alt="${esc(c.name)} 第${i+1}张，共${c.images.length}张" loading="lazy" onerror="this.parentElement.classList.add('collage-fail')">
         </div>`;
       }).join('');
       updateCollageCount();
@@ -2608,7 +2612,7 @@ function renderCollageGrid(){
     const selN=c.images.filter(u=>collageSelected.includes(resolveImg(u))).length;
     return `<div class="collage-item ${selN?'selected':''}" title="${esc(c.name)}（${n}张图）"
       onclick="openCollageChar(${c.id})">
-      <img src="${cover}" loading="lazy" onerror="this.parentElement.classList.add('collage-fail')">
+      <img src="${cover}" alt="${esc(c.name)}" loading="lazy" onerror="this.parentElement.classList.add('collage-fail')">
       <span class="collage-badge">${selN?selN+'·':''}${n}</span>
     </div>`;
   }).join('');
@@ -2951,6 +2955,7 @@ function openFS(id,idx){
   fimg.dataset.full=resolveImg(c.images[idx]);
   fimg.onerror=function(){ fsImgFail(this); };
   fimg.src=detailURL(c.images[idx]);
+  fimg.alt=`${c.name} 第${idx+1}张，共${c.images.length}张`;
   openModalTracked('fsView');
 }
 function closeFS(){document.getElementById('fsView').style.display='none';fsCharId=null;restoreScroll()}
@@ -2964,6 +2969,7 @@ function fsNav(d,e){
   delete fimg.dataset.fbk;
   fimg.dataset.full=resolveImg(c.images[idx]);
   fimg.src=detailURL(c.images[idx]);
+  fimg.alt=`${c.name} 第${idx+1}张，共${c.images.length}张`;
   prefetchImgs(fsCharId);
 }
 

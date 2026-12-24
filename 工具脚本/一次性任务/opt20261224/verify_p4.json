@@ -1,0 +1,69 @@
+{
+  "errors": [],
+  "resource_404_urls": [
+    "http://127.0.0.1:8899/tag-groups"
+  ],
+  "checks": {
+    "home_imgs": {
+      "total": 34,
+      "with_alt_attr": 34,
+      "nonempty_alt": 32,
+      "empty_alt_decorative": 0,
+      "missing_alt_sample": []
+    },
+    "dialog_role_count_dom": 7,
+    "pure_symbol_btns_without_aria": [],
+    "modal_img_alt": "艾拉 第1张，共7张",
+    "modal_role_aria": {
+      "role": "dialog",
+      "ariaModal": "true"
+    },
+    "esc_closes_viewModal": true,
+    "fs_alt_open_and_nav": [
+      "艾拉 第1张，共7张",
+      "艾拉 第2张，共7张"
+    ],
+    "esc_closes_fsView": true,
+    "carousel_alt": "02（零二） 第1张，共5张",
+    "esc_closes_carousel": true,
+    "bday_imgs": {
+      "total": 74,
+      "with_alt_attr": 74,
+      "nonempty_alt": 35,
+      "empty_alt_decorative": 39,
+      "missing_alt_sample": []
+    },
+    "bday_row_role": {
+      "alt": "",
+      "role": "presentation"
+    },
+    "collage_cover_imgs": {
+      "total": 1276,
+      "with_alt_attr": 1276,
+      "nonempty_alt": 1237,
+      "empty_alt_decorative": 39,
+      "missing_alt_sample": []
+    },
+    "collage_sub_imgs": {
+      "total": 81,
+      "with_alt_attr": 81,
+      "nonempty_alt": 42,
+      "empty_alt_decorative": 39,
+      "missing_alt_sample": []
+    },
+    "collage_img_alt_sample": "艾拉 第1张，共7张",
+    "history_imgs": {
+      "n": 1,
+      "allAlt": true
+    },
+    "reduced_motion_transition_ms": "1e-05s",
+    "mobile_375_imgs": {
+      "total": 18,
+      "with_alt_attr": 18,
+      "nonempty_alt": 16,
+      "empty_alt_decorative": 0,
+      "missing_alt_sample": []
+    }
+  },
+  "pass": true
+}
