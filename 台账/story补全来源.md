@@ -25,6 +25,7 @@
 | 1004 | 叶曦 | https://manga.bilibili.com/detail/mc30762<br>https://zh.moegirl.org.cn/%E5%8F%B6%E6%9B%A6 |
 | 1233 | 薙切爱丽丝 | https://zh.moegirl.org.cn/%E8%96%99%E5%88%87%E7%88%B1%E4%B8%BD%E4%B8%9D |
 | 1234 | 爱丽丝·伦德罗特 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E8%8E%B2%E5%BE%B7%E7%BD%97%E7%89%B9<br>https://baike.com/wikiid/4453592995949353719 |
+| 1236 | 如月爱丽丝 | https://zh.moegirl.org.cn/%E5%A6%82%E6%9C%88%E7%88%B1%E4%B8%BD%E4%B8%9D |
 | 1237 | 爱丽丝·卡塔雷特 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E5%8D%A1%E5%A1%94%E9%9B%B7%E7%89%B9 |
 | 1238 | 爱丽丝 | https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D%28Fate%29 |
 | 1239 | 瑞城爱丽丝 | https://lain.wiki/wiki/Alice_Mizuki |
@@ -36,6 +37,7 @@
 | 1245 | 爱丽丝·L·马尔维恩 | https://zhm.100ke.info/wiki/%E9%9D%9E%E6%88%B0%E7%89%B9%E6%94%BB%E9%9A%8A |
 | 1246 | 爱丽丝·利德尔 | https://baike.baidu.com/item/%E5%BF%83%E4%B9%8B%E5%9B%BD%E7%9A%84%E7%88%B1%E4%B8%BD%E4%B8%9D<br>http://aliceinwonderland.wikia.com/wiki/Alice_in_the_Country_of_the_Heart~Wonderful_Wonder_World~ |
 | 1248 | 爱丽丝·汪德兰 | https://anibase.net/zh-hans/character/4xD9k/%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E6%B8%A9%E5%BE%B7%E5%85%B0<br>https://anihk.com/character/alice-wonderland-my-unique-skill-makes-me-op-even-at-level-1 |
+| 1249 | 爱丽丝蕾特·德拉库尔 | https://m.gamer.com.tw/forum/C.php?bsn=60037&page=5&snA=80599<br>https://uptogo.com.tw/?p=1595320 |
 | 1250 | 黑羽爱丽丝 | https://shadowverse.fandom.com/wiki/Alice_Kurobane<br>https://en.namu.wiki/w/%EC%BF%A0%EB%A1%9C%EB%B0%94%EB%84%A4%20%EC%95%84%EB%A6%AC%EC%8A%A4 |
 | 1253 | 椎名日和 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%97%A5%E5%92%8C |
 | 1254 | 椎名枝里 | https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D |

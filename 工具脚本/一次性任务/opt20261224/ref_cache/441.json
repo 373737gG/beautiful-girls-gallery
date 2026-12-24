@@ -1,0 +1,30 @@
+{
+  "id": 441,
+  "name": "琴寄文乃",
+  "source": "拔作岛",
+  "vndb": [
+    {
+      "aliases": [
+        "ドスケベジャンヌ・ダルク",
+        "Dosukebe Jeanne d'Arc"
+      ],
+      "description": "A member of the NLNS campaign who assists the [url=/c71526]protagonist[/url] from a distance with her sniping skills.",
+      "id": "c81733",
+      "name": "Kotoyose Fumino",
+      "original": "琴寄 文乃",
+      "vns": [
+        {
+          "id": "v23741",
+          "role": "primary",
+          "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka? 2"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E7%90%B4%E5%AF%84%E6%96%87%E4%B9%83",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

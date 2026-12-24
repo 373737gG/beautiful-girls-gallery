@@ -1,0 +1,197 @@
+{
+  "id": 447,
+  "name": "静流",
+  "source": "公主连结",
+  "vndb": [
+    {
+      "aliases": [
+        "Shizu-chan"
+      ],
+      "description": "[url=/c267]Kotarou's[/url] kouhai. She has a reserved and honest disposition. Even if she doesn't speak, she is able to convey herself through her behavior; she has rich facial expressions. Although a member of the Disciplinary Committeee, she rarely acts like one, besides as a pretext for looking after Kotarou. She fawns over her favorite dish, saury.",
+      "id": "c270",
+      "name": "Nakatsu Shizuru",
+      "original": "中津 静流",
+      "vns": [
+        {
+          "id": "v751",
+          "role": "primary",
+          "title": "Rewrite"
+        },
+        {
+          "id": "v8020",
+          "role": "primary",
+          "title": "Rewrite Harvest festa!"
+        },
+        {
+          "id": "v19611",
+          "role": "side",
+          "title": "Rewrite: Oka-ken Katsudou Kiroku Gaiden"
+        },
+        {
+          "id": "v21644",
+          "role": "appears",
+          "title": "Rewrite: Cradles Tale"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "Shii-Chan"
+      ],
+      "description": "“Hehehe, I drove down the price. So this is what bargaining is?”\n\nThe daughter of a business rivaling that of the Kanemoto Group. She’s the kind of person who can’t help but involve herself when she sees somebody in trouble, but without having had any experience with men, she’s extremely shy as well. Though callow when it comes to common living, she holds an appreciation for the ways of the lower classes.\n\n[From [url=http://theoxfordcommaissuperiorsubs.com/characters/]The Oxford Comma is Superior Subs[/url]]",
+      "id": "c788",
+      "name": "Masamune Shizuru",
+      "original": "正宗 静流",
+      "vns": [
+        {
+          "id": "v4806",
+          "role": "primary",
+          "title": "Noble ☆ Works"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c1126",
+      "name": "Misaki Shizuru",
+      "original": "岬 静流",
+      "vns": [
+        {
+          "id": "v2473",
+          "role": "primary",
+          "title": "Gakuto!"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c1775",
+      "name": "Alice Shizuru Corleone",
+      "original": "アリーチェ・静流・コルレオーネ",
+      "vns": [
+        {
+          "id": "v1473",
+          "role": "primary",
+          "title": "Colorful Heart ~12 ko no Kyururun♪~"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c2192",
+      "name": "Mikado Shizuru",
+      "original": "御門 静流",
+      "vns": [
+        {
+          "id": "v1123",
+          "role": "primary",
+          "title": "~Momiji~ \"Watashi... Ningyou ja Arimasen...\""
+        },
+        {
+          "id": "v13590",
+          "role": "primary",
+          "title": "Momiji Happy Story"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c5649",
+      "name": "Miyatsuji Shizuru",
+      "original": "宮辻 静流",
+      "vns": [
+        {
+          "id": "v612",
+          "role": "side",
+          "title": "Silvery White ~Kimi to Deatta Wake~"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": "The older sister of [url=/c11625]Hotaru[/url], Shizuru is in her third year in University. She is especially good at making deserts which Hotaru loves to eat. She has an interest in and is good at professional wrestling. She also has a habit of spoiling and caring about Hotaru, helping her out with her troubles with [url=/c11635]Ken[/url]. She is a kind-hearted person in nature. \n\n[Taken From [url=http://en.wikipedia.org/wiki/Memories_Off_2nd]Wikipedia[/url].]\n\nIn \"Omoide ni Kawaru Kimi ~Memories Off~\" :\n[url=/c7874]Shougo[/url]'s senior at the university, a fourth-year student of the Literature Department. Shizuru still has a passion for wrestling and is training her techniques on both [url=/c7883]Koyomi[/url] and Shougo.\n\nShe also is a secondary character in Memories Off ~Sorekara~, working as the deputy manager at the same restaurant as [url=/c11657]Isshu[/url].\n\n[Translated from the [url=http://ja.wikipedia.org/wiki/%E6%83%B3%E3%81%84%E5%87%BA%E3%81%AB%E3%81%8B%E3%82%8F%E3%82%8B%E5%90%9B_%E3%80%9CMemories_Off%E3%80%9C#.E7.99.BB.E5.A0.B4.E3.82.AD.E3.83.A3.E3.83.A9.E3.82.AF.E3.82.BF.E3.83.BC]Japanese Wikipedia[/url].]",
+      "id": "c11630",
+      "name": "Shirakawa Shizuru",
+      "original": "白河 静流",
+      "vns": [
+        {
+          "id": "v1153",
+          "role": "primary",
+          "title": "Memories Off 2nd"
+        },
+        {
+          "id": "v1170",
+          "role": "side",
+          "title": "Omoide ni Kawaru Kimi ~Memories Off~"
+        },
+        {
+          "id": "v1171",
+          "role": "side",
+          "title": "Memories Off ~Sorekara~"
+        },
+        {
+          "id": "v1331",
+          "role": "side",
+          "title": "Memories Off After Rain"
+        },
+        {
+          "id": "v27682",
+          "role": "primary",
+          "title": "MemOff Mix"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c18228",
+      "name": "Shizuru",
+      "original": "静流",
+      "vns": [
+        {
+          "id": "v15266",
+          "role": "primary",
+          "title": "Fushigi na Daisan Wakusei"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c18773",
+      "name": "Shizuru",
+      "original": "静流",
+      "vns": [
+        {
+          "id": "v7901",
+          "role": "primary",
+          "title": "Cherry Works ~Boku ga Imouto o Daita Riyuu~"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": "A symbol of the school whom everyone respects.\nResolute and composed. She practices kyudo.\nThe chairman’s daughter.\nHowever, she doesn’t get along with her father, the chairman.\nShe’s quite beautiful, but because she gives off a cool, unapproachable vibe at first glance,\nHardly any boys try to hit on her.\nShe doesn’t socialize much.\nAnd she doesn’t like to talk about herself.\nAoi’s friend (though it’s really just Aoi who\nunilaterally considers her a friend).\nWhile retaining her nobility, her body descends into the depths of pleasure.\n\n[Translated from the [url=https://web.archive.org/web/20120113233718if_/http://www.luchs.jp/psychs/reigaku/chara02.html]official site, archived[/url]]",
+      "id": "c25485",
+      "name": "Takamiya Shizuru",
+      "original": "鷹宮 静流",
+      "vns": [
+        {
+          "id": "v5251",
+          "role": "primary",
+          "title": "Reijou Gakuen ~Rengoku no Gakusha~"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E9%9D%99%E6%B5%81",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

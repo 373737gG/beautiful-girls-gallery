@@ -1,0 +1,72 @@
+{
+  "id": 1238,
+  "name": "爱丽丝",
+  "source": "Fate/EXTRA Last Encore",
+  "vndb": [
+    {
+      "aliases": [],
+      "description": "Alice is a young succubus who has lived an isolated life. She knows little about the human world, and often worries that she doesn’t fit in.\n\nAlice finds it difficult to express herself and she’s incredibly awkward. Her anxieties make her a tricky succubus to manage, but she’s incredibly affectionate, and she’ll stop at nothing to ensure [url=/c92024/]Hiroki[/url] knows just how much she adores him.\n\n[From [url=https://store.steampowered.com/app/2487490/Sakura_Succubus_8/]Steam[/url]]",
+      "id": "c135992",
+      "name": "Alice",
+      "original": null,
+      "vns": [
+        {
+          "id": "v43053",
+          "role": "primary",
+          "title": "Sakura Succubus 7"
+        },
+        {
+          "id": "v48444",
+          "role": "primary",
+          "title": "Sakura Succubus 8"
+        },
+        {
+          "id": "v52214",
+          "role": "primary",
+          "title": "Sakura Succubus 9"
+        },
+        {
+          "id": "v62097",
+          "role": "appears",
+          "title": "Sakura Succubus 10"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "アリス・トム"
+      ],
+      "description": "Judging from her apparel, you'll think she'd be a knight from the church. For most of the time, she only watches from afar and stay away from it all. It's hard to tell what's on her mind and what the power behind her looks for. Recently she is often seen [spoiler]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/spoiler], which is a bit worrying.",
+      "id": "c137395",
+      "name": "Alice Thom",
+      "original": "爱丽丝·索姆",
+      "vns": [
+        {
+          "id": "v50263",
+          "role": "primary",
+          "title": "Shen Zui Jiang Lin"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c149700",
+      "name": "Alice",
+      "original": "爱丽丝",
+      "vns": [
+        {
+          "id": "v55087",
+          "role": "main",
+          "title": "Yuandong Siji Gushi: Hello World"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E7%88%B1%E4%B8%BD%E4%B8%9D",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

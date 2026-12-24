@@ -1,0 +1,93 @@
+{
+  "id": 451,
+  "name": "卑弥呼",
+  "source": "愚者信长",
+  "vndb": [
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c41247",
+      "name": "Himiko",
+      "original": "卑弥呼",
+      "vns": [
+        {
+          "id": "v3821",
+          "role": "primary",
+          "title": "Chou Jikuu Bakuren Monogatari ~Door☆Pi☆Chu~"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c56828",
+      "name": "Himiko",
+      "original": "卑弥呼",
+      "vns": [
+        {
+          "id": "v4752",
+          "role": "side",
+          "title": "Kidou Houshinki"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c102073",
+      "name": "Himiko",
+      "original": "卑弥呼",
+      "vns": [
+        {
+          "id": "v4964",
+          "role": "primary",
+          "title": "Mission of Murder"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c104130",
+      "name": "Himiko",
+      "original": "卑弥呼",
+      "vns": [
+        {
+          "id": "v18649",
+          "role": "appears",
+          "title": "Shin Koihime † Musou -Kakumei- Souten no Haou"
+        },
+        {
+          "id": "v20591",
+          "role": "appears",
+          "title": "Shin Koihime † Musou -Kakumei- Son Go no Ketsumyaku"
+        },
+        {
+          "id": "v20592",
+          "role": "appears",
+          "title": "Shin Koihime † Musou -Kakumei- Ryuuki no Taimou"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c128106",
+      "name": "Gokurakuin Himiko",
+      "original": "極楽院 卑弥呼",
+      "vns": [
+        {
+          "id": "v18036",
+          "role": "primary",
+          "title": "Hana Monogatari - Natsu"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E5%8D%91%E5%BC%A5%E5%91%BC",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

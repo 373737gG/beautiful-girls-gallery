@@ -1,0 +1,56 @@
+{
+  "id": 443,
+  "name": "朱雀院椿",
+  "source": "牵绊闪耀的恋之伊吕波",
+  "vndb": [
+    {
+      "aliases": [],
+      "description": "Romance: An older wife (年上女房)",
+      "id": "c62574",
+      "name": "Suzakuin Tsubaki",
+      "original": "朱雀院 椿",
+      "vns": [
+        {
+          "id": "v21465",
+          "role": "primary",
+          "title": "Kizuna Kirameku Koi Iroha"
+        },
+        {
+          "id": "v23744",
+          "role": "primary",
+          "title": "Kizuna Kirameku Koi Iroha -Tsubaki Renka-"
+        },
+        {
+          "id": "v28537",
+          "role": "primary",
+          "title": "Tsubaki to One Room -Kizuna Kirameku Koi Iroha SS-"
+        },
+        {
+          "id": "v55293",
+          "role": "primary",
+          "title": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c92971",
+      "name": "Suzakuin Tsubaki",
+      "original": "朱雀院 椿",
+      "vns": [
+        {
+          "id": "v28712",
+          "role": "side",
+          "title": "Akatsuki Yureru Koi Akari"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E6%9C%B1%E9%9B%80%E9%99%A2%E6%A4%BF",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

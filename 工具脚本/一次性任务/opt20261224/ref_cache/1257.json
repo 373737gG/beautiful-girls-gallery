@@ -1,0 +1,78 @@
+{
+  "id": 1257,
+  "name": "椎名京",
+  "source": "认真和我谈恋爱！",
+  "vndb": [
+    {
+      "aliases": [
+        "Shiinacchi",
+        "または",
+        "Mataha",
+        "直江 京",
+        "Naoe Miyako"
+      ],
+      "description": "Miyako was the last member to join the original Kazama Family, and is introduced as the girl that constantly professes love for the protagonist. Outwardly, Miyako comes off as a cool-headed, soft-spoken girl that sometimes \"breaks character\" by partaking in certain jokes involving the cast (or making jokes of her own). In reality, she's actually very passionate about the friendship she has with the other members of the family, and is specially fond of [url=/c3885]Yamato[/url].\n\n[spoiler]As revealed in her route, Miyako has always had family issues. Her mother was a promiscouous woman that eventually left her and father, only to die of an illness sometime later. The rumors about her own mother have followed Miyako around for most of her life, and led to her being picked on at school a lot. Yamato eventually sticks up for her and, as any young boy would, promises to be there to protect her (which she took as a kokuhaku).\n\nOut of the original group, Miyako is the only one that wishes to always be together with everyone. Yamato begins to have problems with her when he realizes he is the only important thing in Miyako's life, and orders her to find her own path. Things get a little more complicated when the rumors about Miyako's mother resurface, only now insinuating that Miyako herself is sleeping around.[/spoiler]\n\nMiyako's virtue of Bushido is Jin (Benevolence, or 仁).\n\n[From [url=https://moroboshiyuumei.livejournal.com/26544.html?thread=54448]LiveJournal[/url]]",
+      "id": "c3509",
+      "name": "Shiina Miyako",
+      "original": "椎名 京",
+      "vns": [
+        {
+          "id": "v1143",
+          "role": "primary",
+          "title": "Maji de Watashi ni Koi Shinasai!"
+        },
+        {
+          "id": "v6245",
+          "role": "primary",
+          "title": "Maji de Watashi ni Koishinasai! S"
+        },
+        {
+          "id": "v16539",
+          "role": "primary",
+          "title": "\"Maji de Watashi ni Koishinasai!\" Drama CD"
+        },
+        {
+          "id": "v20598",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A-1"
+        },
+        {
+          "id": "v20599",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A-2"
+        },
+        {
+          "id": "v20600",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A-3"
+        },
+        {
+          "id": "v20601",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A-4"
+        },
+        {
+          "id": "v20602",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A-5"
+        },
+        {
+          "id": "v20604",
+          "role": "side",
+          "title": "Maji de Watashi ni Koishinasai! A Plus Disk"
+        },
+        {
+          "id": "v21122",
+          "role": "appears",
+          "title": "Minato Carnival FD"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E4%BA%AC",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

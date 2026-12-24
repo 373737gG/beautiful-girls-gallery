@@ -1,0 +1,29 @@
+{
+  "id": 1255,
+  "name": "椎名立希",
+  "source": "BanG Dream! It's MyGO!!!!!",
+  "vndb": [
+    {
+      "aliases": [
+        "Rikki"
+      ],
+      "description": null,
+      "id": "c162105",
+      "name": "Shiina Taki",
+      "original": "椎名 立希",
+      "vns": [
+        {
+          "id": "v53634",
+          "role": "main",
+          "title": "Gushou Yuming Shi Ri Tan"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%AB%8B%E5%B8%8C",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

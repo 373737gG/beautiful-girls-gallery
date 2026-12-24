@@ -1,0 +1,32 @@
+{
+  "id": 1258,
+  "name": "椎名真冬",
+  "source": "学生会的一己之见",
+  "vndb": [
+    {
+      "aliases": [],
+      "description": "A freshman who is the student council treasurer and also [url=/c67837]Minatsu's[/url] younger who has a deep interest in BL and video games. Mafuyu extremely passive and keeps a lot to herself, having a weak, kind and shy appearance, but she will show her real self and her real feelings if she feels comfortable. She also runs a popular website called 'Internal Organs Explode' where she sells BL.\n\n[Edited from [url=https://en.wikipedia.org/wiki/Student_Council%27s_Discretion]Wikipedia[/url]]",
+      "id": "c67836",
+      "name": "Shiina Mafuyu",
+      "original": "椎名 真冬",
+      "vns": [
+        {
+          "id": "v3209",
+          "role": "primary",
+          "title": "Seitokai no Ichizon - DS Suru Seitokai"
+        },
+        {
+          "id": "v26748",
+          "role": "primary",
+          "title": "Seitokai no Ichizon Lv.2 Portable"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E7%9C%9F%E5%86%AC",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

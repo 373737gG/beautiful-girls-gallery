@@ -1,0 +1,32 @@
+{
+  "id": 1259,
+  "name": "椎名深夏",
+  "source": "学生会的一己之见",
+  "vndb": [
+    {
+      "aliases": [],
+      "description": "Ken's classmate who is the student council vice president. Minatsu is a tomboy who is always ready to take action, especially when it has something to do with (shounen) anime or manga. She is surprisingly good in math, which Ken considers to be uncharacteristic of her. Minatsu is also very protective of her little sister [url=/c67836]Mafuyu[/url] and despises anyone who tries to hurt her.\n\n[Edited from [url=https://en.wikipedia.org/wiki/Student_Council%27s_Discretion]Wikipedia[/url]]",
+      "id": "c67837",
+      "name": "Shiina Minatsu",
+      "original": "椎名 深夏",
+      "vns": [
+        {
+          "id": "v3209",
+          "role": "primary",
+          "title": "Seitokai no Ichizon - DS Suru Seitokai"
+        },
+        {
+          "id": "v26748",
+          "role": "primary",
+          "title": "Seitokai no Ichizon Lv.2 Portable"
+        }
+      ]
+    }
+  ],
+  "moegirl": {
+    "url": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8D%E6%B7%B1%E5%A4%8F",
+    "title": "",
+    "text": "",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}
