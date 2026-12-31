@@ -1,4 +1,4 @@
-# Simple workflow for deploying static content to GitHub Pages
+# Deploy static site files to GitHub Pages (build + deploy split)
 name: Deploy static content to Pages
 
 on:
@@ -22,22 +22,46 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Assemble only the files the site actually serves (about 240MB), never the whole repo.
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Assemble site payload
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site/images
+          cp index.html tag-groups.json _site/
+          cp -r assets _site/assets
+          cp -r images/thumbs _site/images/thumbs
+          cp -r images/detail _site/images/detail
+          find images -mindepth 2 -maxdepth 2 -type f -iname '*.gif' | while read -r f; do
+            mkdir -p "_site/$(dirname "$f")"
+            cp "$f" "_site/$f"
+          done
+          test -f _site/index.html
+          test -f _site/tag-groups.json
+          test -f _site/assets/music/playlist.json
+          du -sh _site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          name: github-pages-${{ github.run_attempt }}
+          path: _site
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

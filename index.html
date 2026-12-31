@@ -1920,7 +1920,7 @@ function renderBdayModal(){
     html+='<div class="bday-rows">'+rows.map(c=>{
       const img=c.images&&c.images.length?resolveImg(c.images[0]):'';
       const today=isBdayToday(c);
-      const av=img?`<img src="${thumbURL(img)}" data-full="${resolveImg(img)}" alt="" role="presentation" loading="lazy" decoding="async" onerror="thumbFail(this)">`
+      const av=img?`<img src="${thumbURL(img)}" data-full="${detailURL(img)}" alt="" role="presentation" loading="lazy" decoding="async" onerror="thumbFail(this)">`
         :'<div style="width:40px;height:40px;border-radius:8px;background:var(--border);flex-shrink:0"></div>';
       return `<div class="bday-row ${today?'today':''}" onclick="closeModal('bdayModal');openView(${c.id})">
         ${av}
@@ -2056,7 +2056,7 @@ function cardHtml(c){
   const bdayLine = birthParts(c) ? `<div class="card-bday ${bToday?'is-today':''}">生日：${fmtBirth(c)}${bToday?' · 今天生日！🎂':''}</div>` : '';
   return `<div class="card ${missing?'missing':''} ${bToday?'today-card':''}" data-cid="${c.id}" onclick="openView(${c.id})">
     <div class="card-img-wrap">
-      ${img?`<img class="card-img" src="${thumbURL(img)}" data-full="${resolveImg(img)}" alt="${esc(c.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div class="img-fallback">无图</div>'}
+      ${img?`<img class="card-img" src="${thumbURL(img)}" data-full="${detailURL(img)}" alt="${esc(c.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div class="img-fallback">无图</div>'}
       <button class="card-star ${c.star?'on':''}" aria-label="${c.star?'取消收藏':'收藏'}" data-star-id="${c.id}" onclick="event.stopPropagation();toggleStar(${c.id})">${c.star?'★':'☆'}</button>
       ${pc>1?`<span class="card-pcount">${pc}P</span>`:''}
     </div>
@@ -2165,7 +2165,7 @@ function imgRetry(el){
   delete el.dataset.retry;
   imgFail(el);
 }
-// ===== 图片分级：列表用 thumbs/ 小图，详情/全屏/轮播用 detail/ 中图（失败回退原图），拼图仍用原图 =====
+// ===== 图片分级：列表用 thumbs/ 小图，详情/全屏/轮播/拼图用 detail/ 中图（失败回退 detail） =====
 // 缩略图路径：thumbs/ 镜像原路径结构，扩展名统一 .webp；外链/gif 直接用原图
 function thumbURL(p){
   if(!p) return '';
@@ -2382,12 +2382,12 @@ function renderView(id){
     const ch=data.find(x=>x.id===h); if(!ch) return '';
     const hi=ch.images&&ch.images.length?resolveImg(ch.images[0]):'';
     return `<div class="history-item" onclick="openView(${ch.id})">
-      ${hi?`<img src="${thumbURL(hi)}" data-full="${resolveImg(hi)}" alt="${esc(ch.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
+      ${hi?`<img src="${thumbURL(hi)}" data-full="${detailURL(hi)}" alt="${esc(ch.name)}" loading="lazy" decoding="async" onerror="thumbFail(this)">`:'<div style="width:60px;height:60px;background:var(--bg);border-radius:6px"></div>'}
       <span>${ch.name}</span></div>`;
   }).join('');
 
   document.getElementById('viewContent').innerHTML=`
-    ${img?`<img class="modal-img" src="${img}" data-full="${resolveImg(c.images[idx])}" alt="${esc(c.name)} 第${idx+1}张，共${n}张" decoding="async" onclick="openFS(${id},${idx})" onerror="detailFail(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
+    ${img?`<img class="modal-img" src="${img}" data-full="${detailURL(c.images[idx])}" alt="${esc(c.name)} 第${idx+1}张，共${n}张" decoding="async" onclick="openFS(${id},${idx})" onerror="detailFail(this)">`:'<div class="img-fallback" style="height:200px;border-radius:10px;margin-bottom:12px">无图片</div>'}
     ${n>1?`<div class="modal-nav">
       <button class="btn" onclick="navImg(${id},-1)">← 上一张</button>
       <span style="color:var(--text2)">${idx+1} / ${n}</span>
@@ -2504,7 +2504,7 @@ function carouselShow(){
   const e=carouselList[carouselIdx]; if(!e) return;
   const c=e.c;
   const ci=document.getElementById('carouselImg');
-  ci.dataset.full=resolveImg(c.images[e.idx]);
+  ci.dataset.full=detailURL(c.images[e.idx]);
   delete ci.dataset.fbk;
   ci.src=detailURL(c.images[e.idx]);
   ci.alt=`${c.name} 第${e.idx+1}张，共${c.images.length}张`;
@@ -2599,7 +2599,7 @@ function renderCollageGrid(){
     else{
       backBtn.style.display=''; pickName.style.display=''; pickName.textContent=c.name;
       document.getElementById('collageGrid').innerHTML=c.images.map((img,i)=>{
-        const url=resolveImg(img);
+        const url=detailURL(img);
         const selIdx=collageSelected.indexOf(url);
         return `<div class="collage-item ${selIdx>=0?'selected':''}" data-num="${selIdx+1||''}"
           onclick="toggleCollageImg('${url.replace(/'/g,"\\'")}')">
@@ -2617,9 +2617,9 @@ function renderCollageGrid(){
   if(collageRaceFilter) withImgs=withImgs.filter(c=>getRace(c)===collageRaceFilter);
 
   document.getElementById('collageGrid').innerHTML=withImgs.map(c=>{
-    const cover=resolveImg(c.images[0]);
+    const cover=detailURL(c.images[0]);
     const n=c.images.length;
-    const selN=c.images.filter(u=>collageSelected.includes(resolveImg(u))).length;
+    const selN=c.images.filter(u=>collageSelected.includes(detailURL(u))).length;
     return `<div class="collage-item ${selN?'selected':''}" title="${esc(c.name)}（${n}张图）"
       onclick="openCollageChar(${c.id})">
       <img src="${cover}" alt="${esc(c.name)}" loading="lazy" onerror="this.parentElement.classList.add('collage-fail')">
@@ -2962,7 +2962,7 @@ function openFS(id,idx){
   const fimg=document.getElementById('fsImg');
   fimg.dataset.retry=0;
   delete fimg.dataset.fbk;
-  fimg.dataset.full=resolveImg(c.images[idx]);
+  fimg.dataset.full=detailURL(c.images[idx]);
   fimg.onerror=function(){ fsImgFail(this); };
   fimg.src=detailURL(c.images[idx]);
   fimg.alt=`${c.name} 第${idx+1}张，共${c.images.length}张`;
@@ -2977,7 +2977,7 @@ function fsNav(d,e){
   const fimg=document.getElementById('fsImg');
   fimg.dataset.retry=0;
   delete fimg.dataset.fbk;
-  fimg.dataset.full=resolveImg(c.images[idx]);
+  fimg.dataset.full=detailURL(c.images[idx]);
   fimg.src=detailURL(c.images[idx]);
   fimg.alt=`${c.name} 第${idx+1}张，共${c.images.length}张`;
   prefetchImgs(fsCharId);
